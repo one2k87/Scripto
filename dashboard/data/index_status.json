@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T13:45:14",
+ "updated_at": "2026-11-29T11:42:05",
  "site": "https://wontheland.com",
  "checked": 1,
  "indexed": 1,
@@ -17,12 +17,6 @@
   }
  ],
  "history": [
-  {
-   "d": "2026-11-08",
-   "posts": 30,
-   "indexed": 12,
-   "checked": 30
-  },
   {
    "d": "2026-11-09",
    "posts": 30,
@@ -97,6 +91,12 @@
   },
   {
    "d": "2026-11-28",
+   "posts": 0,
+   "indexed": 1,
+   "checked": 1
+  },
+  {
+   "d": "2026-11-29",
    "posts": 0,
    "indexed": 1,
    "checked": 1

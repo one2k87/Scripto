@@ -2079,6 +2079,19 @@
       "intent": "evergreen",
       "date": "2026-11-28",
       "series_id": ""
+    },
+    {
+      "title": "구글 비밀번호 찾기 본인확인 오류, 번호 바뀌었을 때 5분 만에 끝내는 복구법",
+      "slug": "google-account-recovery-parent-phone",
+      "url": "",
+      "post_id": null,
+      "status": "폐기",
+      "kind": "long",
+      "keyword": "부모님 휴대폰 구글 비밀번호 찾기 본인확인 안 될 때 해결 방법",
+      "category": "시니어 디지털",
+      "intent": "evergreen",
+      "date": "2026-11-29",
+      "series_id": ""
     }
   ],
   "rebased_at": "2026-09-07T13:39:30"
