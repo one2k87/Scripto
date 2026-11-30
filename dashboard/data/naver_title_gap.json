@@ -1,5 +1,5 @@
 {
- "at": "2026-11-26 09:56",
+ "at": "2026-11-30 11:58",
  "site": "wontheland.com",
  "seed_collected": "2026-11-26 (서치어드바이저 11/25 갱신분, 사용자 캡처)",
  "posts": [
@@ -48,9 +48,9 @@
    "gap_share": 0.51
   },
   {
-   "post_id": 3213,
-   "title": "갤럭시 A15 화면 캡쳐, 3초 만에 끝내는 3단계",
-   "link": "https://wontheland.com/galaxy-a15-screen-capture-senior-guide/",
+   "post_id": 3787,
+   "title": "아이폰 13 소리 조절 안됨, 센터 방문 대신 집에서 끝내는 4단계 점검법",
+   "link": "https://wontheland.com/iphone13-sound-control-fix/",
    "impr": 60,
    "clicks": 1,
    "gap_impr": 60,
@@ -58,7 +58,7 @@
     {
      "keyword": "혼자서끝내는법",
      "impr": 60,
-     "cover": 0.33,
+     "cover": 0.5,
      "missing": [
       "혼자서끝내는법"
      ]
@@ -284,12 +284,12 @@
    "keyword": "혼자서끝내는법",
    "impr": 60,
    "clicks": 1,
-   "post_id": 3213,
+   "post_id": 3787,
    "matched": "추정",
-   "title": "갤럭시 A15 화면 캡쳐, 3초 만에 끝내는 3단계",
-   "link": "https://wontheland.com/galaxy-a15-screen-capture-senior-guide/",
-   "cover": 0.33,
-   "verdict": "제목에 없음",
+   "title": "아이폰 13 소리 조절 안됨, 센터 방문 대신 집에서 끝내는 4단계 점검법",
+   "link": "https://wontheland.com/iphone13-sound-control-fix/",
+   "cover": 0.5,
+   "verdict": "일부만",
    "missing": [
     "혼자서끝내는법"
    ]
