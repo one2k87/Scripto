@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-11-29T12:49:42",
+ "updated_at": "2026-11-30T12:06:06",
  "site": "https://wontheland.com",
  "checked": 30,
  "indexed": 21,
  "ghosts": [],
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-11-26T12:51:36\",\"link\":\"https:\\/\\/wontheland.com\\/iphone13-sound-control-fix\\/\"},{\"modified\":\"2026-11"
+  "body_head": "[{\"modified\":\"2026-11-30T12:02:06\",\"link\":\"https:\\/\\/wontheland.com\\/mobile-id-issuance-guide\\/\"},{\"modified\":\"2026-11-2"
  },
  "posts_n": 30,
  "results": [
@@ -15,6 +15,18 @@
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-11-24"
+  },
+  {
+   "url": "https://wontheland.com/mobile-id-issuance-guide/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
+   "url": "https://wontheland.com/senior-smartphone-google-account-password-reset/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-11-19"
   },
   {
    "url": "https://wontheland.com/iphone13-sound-control-fix/",
@@ -167,12 +179,6 @@
    "lastCrawl": "2026-11-21"
   },
   {
-   "url": "https://wontheland.com/senior-smartphone-google-account-password-reset/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-19"
-  },
-  {
    "url": "https://wontheland.com/senior-smartphone-notification-important-call-setting/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
@@ -183,21 +189,9 @@
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-11-23"
-  },
-  {
-   "url": "https://wontheland.com/smartphone-photo-google-photos-backup-senior/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
   }
  ],
  "history": [
-  {
-   "d": "2026-11-09",
-   "posts": 30,
-   "indexed": 11,
-   "checked": 30
-  },
   {
    "d": "2026-11-10",
    "posts": 30,
@@ -272,6 +266,12 @@
   },
   {
    "d": "2026-11-29",
+   "posts": 30,
+   "indexed": 21,
+   "checked": 30
+  },
+  {
+   "d": "2026-11-30",
    "posts": 30,
    "indexed": 21,
    "checked": 30
