@@ -2105,6 +2105,19 @@
       "intent": "evergreen",
       "date": "2026-11-30",
       "series_id": ""
+    },
+    {
+      "title": "구글 비밀번호 찾기 본인확인 인증 번호 막혔을 때 3단계 점검법",
+      "slug": "google-account-recovery-verification-guide",
+      "url": "https://wontheland.com/google-account-recovery-verification-guide/",
+      "post_id": 3798,
+      "status": "게시됨",
+      "kind": "long",
+      "keyword": "부모님 구글 비밀번호 찾기 본인확인 안 될 때 해결하는 방법",
+      "category": "시니어 디지털",
+      "intent": "evergreen",
+      "date": "2026-12-01",
+      "series_id": ""
     }
   ],
   "rebased_at": "2026-09-07T13:39:30"
