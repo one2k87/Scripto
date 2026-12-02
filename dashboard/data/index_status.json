@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T02:09:52",
+ "updated_at": "2026-12-03T03:18:46",
  "site": "https://wontheland.com",
  "checked": 30,
  "indexed": 22,
@@ -37,7 +37,7 @@
   {
    "url": "https://wontheland.com/iphone13-sound-control-fix/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -61,7 +61,7 @@
   {
    "url": "https://wontheland.com/galaxy-s24-phone-call-error-network-reset/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -133,7 +133,7 @@
   {
    "url": "https://wontheland.com/senior-kakaotalk-videocall-troubleshooting/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
