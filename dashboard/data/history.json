@@ -2118,6 +2118,19 @@
       "intent": "evergreen",
       "date": "2026-12-01",
       "series_id": ""
+    },
+    {
+      "title": "갤럭시 인물사진 모드 배경흐리게, 수치 7로 올리면 안경 테두리 날아갑니다",
+      "slug": "galaxy-s24-portrait-mode-blur-settings",
+      "url": "",
+      "post_id": null,
+      "status": "폐기",
+      "kind": "long",
+      "keyword": "갤럭시 s24 사진 배경 흐리게 인물사진 모드 설정 방법 부모님 사진 예쁘게 찍기",
+      "category": "시니어 디지털",
+      "intent": "evergreen",
+      "date": "2026-12-03",
+      "series_id": ""
     }
   ],
   "rebased_at": "2026-09-07T13:39:30"

@@ -1,24 +1,26 @@
 {
-  "updated_at": "2026-12-01T19:15:37+09:00",
+  "updated_at": "2026-12-03T02:05:56+09:00",
   "last_run": {
-    "at": "2026-12-01T19:15:37+09:00",
+    "at": "2026-12-03T02:05:56+09:00",
     "ok": true,
     "articles": 1,
-    "published": 1,
+    "published": 0,
     "draft": 0,
-    "held": 0,
+    "held": 1,
     "failed": 0,
-    "duration_s": 156,
+    "duration_s": 135,
     "cost": {
       "month_krw": 0,
-      "llm_calls": 11
+      "llm_calls": 20
     },
-    "health_bad": [],
+    "health_bad": [
+      "wordpress"
+    ],
     "image_errors": []
   },
   "health": {
     "gemini": {
-      "last_ok": "2026-12-01T19:15:13+09:00"
+      "last_ok": "2026-12-03T02:05:53+09:00"
     },
     "wordpress": {
       "last_ok": "2026-12-01T19:15:31+09:00"
@@ -27,14 +29,14 @@
       "last_ok": "2026-12-01T19:15:37+09:00"
     },
     "naver": {
-      "last_ok": "2026-12-01T19:13:25+09:00"
+      "last_ok": "2026-12-03T02:04:07+09:00"
     }
   },
   "usage": {
     "month": "2026-12",
-    "llm_calls": 11,
+    "llm_calls": 20,
     "image_paid": 0,
-    "image_free": 2,
-    "llm_today": 11
+    "image_free": 4,
+    "llm_today": 9
   }
 }

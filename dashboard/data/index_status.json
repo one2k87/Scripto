@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-01T20:52:03",
+ "updated_at": "2026-12-03T02:09:52",
  "site": "https://wontheland.com",
  "checked": 30,
- "indexed": 21,
+ "indexed": 22,
  "ghosts": [],
  "posts_diag": {
   "http": 200,
@@ -14,13 +14,13 @@
    "url": "https://wontheland.com/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-24"
+   "lastCrawl": "2026-12-02"
   },
   {
    "url": "https://wontheland.com/google-account-recovery-verification-guide/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-12-01"
   },
   {
    "url": "https://wontheland.com/mobile-id-issuance-guide/",
@@ -32,7 +32,7 @@
    "url": "https://wontheland.com/senior-smartphone-google-account-password-reset/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-19"
+   "lastCrawl": "2026-12-02"
   },
   {
    "url": "https://wontheland.com/iphone13-sound-control-fix/",
@@ -86,7 +86,7 @@
    "url": "https://wontheland.com/senior-pass-app-installation-guide/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-18"
+   "lastCrawl": "2026-12-02"
   },
   {
    "url": "https://wontheland.com/senior-smartphone-document-pdf-send-method/",
@@ -115,7 +115,7 @@
   {
    "url": "https://wontheland.com/iphone-call-drop-remote-fix-senior/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -158,7 +158,7 @@
    "url": "https://wontheland.com/mobile-id-card-issuance-senior-guide/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-30"
+   "lastCrawl": "2026-12-02"
   },
   {
    "url": "https://wontheland.com/galaxy-s24-wifi-disconnect-network-reset/",
@@ -192,12 +192,6 @@
   }
  ],
  "history": [
-  {
-   "d": "2026-11-11",
-   "posts": 30,
-   "indexed": 10,
-   "checked": 30
-  },
   {
    "d": "2026-11-12",
    "posts": 30,
@@ -275,7 +269,13 @@
    "posts": 30,
    "indexed": 21,
    "checked": 30
+  },
+  {
+   "d": "2026-12-03",
+   "posts": 30,
+   "indexed": 22,
+   "checked": 30
   }
  ],
- "post_indexed": 20
+ "post_indexed": 21
 }
