@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T06:18:25",
+ "updated_at": "2026-12-04T07:11:13",
  "site": "https://wontheland.com",
  "checked": 27,
  "indexed": 18,
@@ -31,13 +31,13 @@
   {
    "url": "https://wontheland.com/galaxy-quantum4-update-freeze-fix/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://wontheland.com/iphone13-sound-control-fix/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -67,7 +67,7 @@
   {
    "url": "https://wontheland.com/galaxy-s24-phone-call-error-network-reset/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -127,13 +127,13 @@
   {
    "url": "https://wontheland.com/senior-low-cost-phone-usim-change/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://wontheland.com/senior-kakaotalk-videocall-troubleshooting/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
