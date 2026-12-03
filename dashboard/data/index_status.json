@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-03T03:18:46",
+ "updated_at": "2026-12-04T06:18:25",
  "site": "https://wontheland.com",
- "checked": 30,
- "indexed": 22,
+ "checked": 27,
+ "indexed": 18,
  "ghosts": [],
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-01T19:15:27\",\"link\":\"https:\\/\\/wontheland.com\\/google-account-recovery-verification-guide\\/\"},{\"mo"
+  "body_head": "[{\"modified\":\"2026-12-04T06:14:34\",\"link\":\"https:\\/\\/wontheland.com\\/iphone-13-notification-fix-guide\\/\"},{\"modified\":\"2"
  },
  "posts_n": 30,
  "results": [
@@ -17,28 +17,40 @@
    "lastCrawl": "2026-12-02"
   },
   {
+   "url": "https://wontheland.com/iphone-13-notification-fix-guide/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
+   "url": "https://wontheland.com/iphone-13-passcode-reset-without-data-loss/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-12-03"
+  },
+  {
+   "url": "https://wontheland.com/galaxy-quantum4-update-freeze-fix/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
+   "url": "https://wontheland.com/iphone13-sound-control-fix/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
    "url": "https://wontheland.com/google-account-recovery-verification-guide/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-12-01"
-  },
-  {
-   "url": "https://wontheland.com/mobile-id-issuance-guide/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-30"
+   "lastCrawl": "2026-12-03"
   },
   {
    "url": "https://wontheland.com/senior-smartphone-google-account-password-reset/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-12-02"
-  },
-  {
-   "url": "https://wontheland.com/iphone13-sound-control-fix/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
   },
   {
    "url": "https://wontheland.com/galaxy-s24-lockscreen-clock-size-setting/",
@@ -51,12 +63,6 @@
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-11-28"
-  },
-  {
-   "url": "https://wontheland.com/galaxy-quantum4-update-freeze-fix/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
   },
   {
    "url": "https://wontheland.com/galaxy-s24-phone-call-error-network-reset/",
@@ -119,12 +125,6 @@
    "lastCrawl": ""
   },
   {
-   "url": "https://wontheland.com/iphone-13-passcode-reset-without-data-loss/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-24"
-  },
-  {
    "url": "https://wontheland.com/senior-low-cost-phone-usim-change/",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
@@ -171,33 +171,9 @@
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-11-20"
-  },
-  {
-   "url": "https://wontheland.com/senior-train-ticket-app-reservation/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-18"
-  },
-  {
-   "url": "https://wontheland.com/senior-express-bus-app-destination-check-2026/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-21"
-  },
-  {
-   "url": "https://wontheland.com/senior-smartphone-notification-important-call-setting/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-28"
   }
  ],
  "history": [
-  {
-   "d": "2026-11-12",
-   "posts": 30,
-   "indexed": 8,
-   "checked": 30
-  },
   {
    "d": "2026-11-13",
    "posts": 30,
@@ -275,7 +251,13 @@
    "posts": 30,
    "indexed": 22,
    "checked": 30
+  },
+  {
+   "d": "2026-12-04",
+   "posts": 30,
+   "indexed": 18,
+   "checked": 27
   }
  ],
- "post_indexed": 21
+ "post_indexed": 17
 }
