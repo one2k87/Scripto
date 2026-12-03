@@ -423,8 +423,8 @@ def _article_prompt(keyword, kind, category, links, related, insert_ads, competi
    독자가 돈을 쓰거나 요금제·서비스·제품·업체를 '고르기 직전'에 검색하는 순간을
    제목·첫문단·본문에 자연스럽게 담는다. 비용은 범위+기준 시점으로.
 ③ 타이밍/시의성: '지금 뜨는'보다 '이제 뜰' 주제를 완결성 있게 정리(검색 반영에 1~2주 걸림).
-④ 체류시간: 첫 문장은 3초 안에 붙잡는 질문형/공감형으로 시작
-   (예: "왜 내 글은 수익이 안 날까요?", "매달 이런 고민 해보셨나요?"). 서론은 짧게, 핵심을 바로 전달.
+④ 체류시간: 첫 문장은 정답 경로 그 자체로 시작한다(질문형·공감형 도입 금지 — 2026-12-03).
+   (예: "설정 > 디스플레이 > 글자 크기에서 오른쪽으로 끌면 됩니다."). 서론 없이 핵심을 바로 전달.
    중간중간 이미지·요약표로 시선을 붙잡는다.
 ⑤ 카테고리 반복수익: '함께 보면 좋은 글' 내부링크는 **시스템이 글 끝에 자동으로 붙인다** — 본문에 직접 쓰지 말 것(주소를 지어내면 404가 된다). 본문 안 링크는 [참고 자료]에 준 실제 주소만 쓴다.
 
@@ -451,7 +451,7 @@ def _article_prompt(keyword, kind, category, links, related, insert_ads, competi
       {_banned_line}
       ⚠️ 검색어 자체에 이 말이 들어 있어도 제목에서는 반드시 바꿔 써라.
       ("…정리하는 방법" → "…이렇게 정리하세요" / "한 번에" → "한꺼번에" / "제대로" → "빠짐없이")
-2. hook(첫 문장): 3초 안에 이탈을 막는 질문형 또는 공감형 한 문장. (예: "대출 이자 부담, 조금이라도 줄일 방법 없을까요?")
+2. hook(첫 문장): 검색한 사람이 바로 따라 할 수 있는 정답 경로 한 문장. 물음표·공감 표현·"부모님/어르신" 같은 대상어 금지. (예: "설정 > 연결 > 비행기 탑승 모드를 껐다 켜면 대부분 다시 연결됩니다.")
 3. 첫 문단에서 검색 의도에 바로 답하고 핵심 키워드를 1회 자연스럽게 포함.
 4. 키워드를 제목·첫문단·본문 중반·마지막 문단에 나눠서 자연스러운 회화체로 배치.
 {ad_rule}
@@ -540,7 +540,7 @@ def _article_prompt(keyword, kind, category, links, related, insert_ads, competi
 본문은 JSON이 아니라 그냥 HTML이므로 따옴표를 이스케이프하지 마세요.
 
 ===META===
-{{"title":"클릭 유도형 제목","title_options":["후보1","후보2","후보3"],"meta":"120~155자 메타설명(키워드 포함)","slug":"english-hyphen-slug","focus_keyword":"{keyword}","tags":["태그1","태그2","태그3","태그4","태그5"],"hook":"3초 후킹 첫 문장","gain":"{_gain_key}","tldr":[],"checklist":[],"summary_table":{{"headers":[],"rows":[]}},"faqs":[]}}
+{{"title":"클릭 유도형 제목","title_options":["후보1","후보2","후보3"],"meta":"120~155자 메타설명(키워드 포함)","slug":"english-hyphen-slug","focus_keyword":"{keyword}","tags":["태그1","태그2","태그3","태그4","태그5"],"hook":"정답 경로 한 문장(물음표 금지)","gain":"{_gain_key}","tldr":[],"checklist":[],"summary_table":{{"headers":[],"rows":[]}},"faqs":[]}}
 (위 tldr·checklist·summary_table·faqs는 '배정된 것만' 채우고, 배정되지 않은 항목은 위처럼 빈 채로 두세요)
 ===BODY===
 <p>첫 문단(검색 의도에 바로 답, 키워드 포함)</p>
@@ -841,7 +841,7 @@ def _byline_html(author, bio=""):
     a = html_mod.escape(author or "편집부")
     # 2026-11-13: 첫 화면은 이름·날짜 한 줄만(독자가 답을 먼저 보게). 소개는 글 끝 author-box로.
     return (f'<p class="byline" style="font-size:12px;color:#98a2b3;margin:2px 0 12px">'
-            f'✍️ {a} · {d.year}년 {d.month}월 {d.day}일 확인·정리</p>')
+            f'✍️ {a} · 정리일 {d.isoformat()}</p>')
 
 
 def _author_box_html(author, bio=""):
@@ -1116,6 +1116,10 @@ def _assemble(data, related, blog_url, insert_ads, resolver=None, series_nav="",
     toc = ""
     summary = _summary_table_html(data.get("summary_table"))
     hook = data.get("hook", "")
+    # 2026-12-03: 질문형·공감형·대상어 hook은 버린다(프롬프트를 어겨도 첫 화면에 안 나가게)
+    if hook and (("?" in hook) or any(w in hook for w in _TARGET + ("겪어보", "답답", "당황", "철렁"))):
+        print(f"[hook] 규칙 위반 hook 제거: {hook[:30]}")
+        hook = ""
     hook_html = f'<p class="hook" style="font-size:17px;font-weight:600">{html_mod.escape(hook)}</p>' if hook else ""
     byline = _byline_html(author, author_bio)            # 작성자·소개·최종수정일
     ai_notice = _ai_notice_html(author)                  # AI 기본법 제31조 의무 표기(항상 포함, v2026-10-10: 글 끝)
