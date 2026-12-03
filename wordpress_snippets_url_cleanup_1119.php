@@ -8,6 +8,7 @@ add_action('template_redirect', function () {
     $map301 = array(
         'mobile-id-bank-confusion-2026' => 'mobile-id-card-issuance-senior-guide',
         'hospital-pharmacy-kiosk-payment-guide' => 'senior-hospital-kiosk-registration',
+        'mobile-id-issuance-guide' => 'mobile-id-card-issuance-senior-guide',  // 2026-12-03 #3793 중복 → #3526
         'mvno-data-usage-check-after-switch' => '2026-september-senior-data-usage-check',
         'senior-mobile-drivers-license-guide' => 'mobile-id-card-issuance-senior-guide',
         'mobile-id-screen-instead-of-photo' => 'mobile-id-card-issuance-senior-guide',
