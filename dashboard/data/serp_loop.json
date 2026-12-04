@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T19:55",
+ "updated_at": "2026-12-04T20:37",
  "window": [
   "2026-11-05",
   "2026-12-02"
@@ -271,13 +271,6 @@
    "ctr": 0.0,
    "pos": 9.8,
    "top_queries": [
-    [
-     "패스 앱 설치",
-     1
-    ]
-   ],
-   "action": "qa",
-   "missing": [
     [
      "패스 앱 설치",
      1
@@ -556,29 +549,7 @@
   }
  ],
  "gaps": [],
- "acted": [
-  {
-   "post_id": 2580,
-   "url": "https://wontheland.com/senior-pass-app-installation-guide",
-   "type": "qa",
-   "at": "2026-12-04T19:55",
-   "before": {
-    "impr": 11,
-    "clicks": 0,
-    "ctr": 0.0,
-    "pos": 9.8
-   },
-   "queries": [
-    [
-     "패스 앱 설치",
-     1
-    ]
-   ],
-   "added_qa": [
-    "패스 앱 설치"
-   ]
-  }
- ],
+ "acted": [],
  "evaluated": 0,
  "experiments": {
   "total": 4,
