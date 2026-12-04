@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-04T07:11:13",
+ "updated_at": "2026-12-04T19:53:44",
  "site": "https://wontheland.com",
- "checked": 27,
- "indexed": 18,
+ "checked": 24,
+ "indexed": 15,
  "ghosts": [],
  "posts_diag": {
   "http": 200,
@@ -19,7 +19,7 @@
   {
    "url": "https://wontheland.com/iphone-13-notification-fix-guide/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -67,7 +67,7 @@
   {
    "url": "https://wontheland.com/galaxy-s24-phone-call-error-network-reset/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -121,7 +121,7 @@
   {
    "url": "https://wontheland.com/iphone-call-drop-remote-fix-senior/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -133,7 +133,7 @@
   {
    "url": "https://wontheland.com/senior-kakaotalk-videocall-troubleshooting/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -153,24 +153,6 @@
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-11-22"
-  },
-  {
-   "url": "https://wontheland.com/mobile-id-card-issuance-senior-guide/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-12-02"
-  },
-  {
-   "url": "https://wontheland.com/galaxy-s24-wifi-disconnect-network-reset/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-24"
-  },
-  {
-   "url": "https://wontheland.com/galaxy-s24-screen-capture-button-guide/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-20"
   }
  ],
  "history": [
@@ -255,9 +237,9 @@
   {
    "d": "2026-12-04",
    "posts": 30,
-   "indexed": 18,
-   "checked": 27
+   "indexed": 15,
+   "checked": 24
   }
  ],
- "post_indexed": 17
+ "post_indexed": 14
 }

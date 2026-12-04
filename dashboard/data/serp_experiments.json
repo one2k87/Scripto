@@ -92,5 +92,26 @@
    "구글 비밀번호 찾기 디시",
    "구글 계정 비번 찾기"
   ]
+ },
+ {
+  "post_id": 2580,
+  "url": "https://wontheland.com/senior-pass-app-installation-guide",
+  "type": "qa",
+  "at": "2026-12-04T19:55",
+  "before": {
+   "impr": 11,
+   "clicks": 0,
+   "ctr": 0.0,
+   "pos": 9.8
+  },
+  "queries": [
+   [
+    "패스 앱 설치",
+    1
+   ]
+  ],
+  "added_qa": [
+   "패스 앱 설치"
+  ]
  }
 ]
