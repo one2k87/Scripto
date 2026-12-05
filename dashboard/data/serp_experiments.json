@@ -113,5 +113,26 @@
   "added_qa": [
    "패스 앱 설치"
   ]
+ },
+ {
+  "post_id": 3127,
+  "url": "https://wontheland.com/senior-smartphone-google-account-main-setting",
+  "type": "qa",
+  "at": "2026-12-05T12:13",
+  "before": {
+   "impr": 16,
+   "clicks": 0,
+   "ctr": 0.0,
+   "pos": 8.2
+  },
+  "queries": [
+   [
+    "구글 가족설정",
+    1
+   ]
+  ],
+  "added_qa": [
+   "구글 가족설정"
+  ]
  }
 ]

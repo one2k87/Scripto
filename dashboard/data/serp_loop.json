@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-04T20:37",
+ "updated_at": "2026-12-05T12:13",
  "window": [
-  "2026-11-05",
-  "2026-12-02"
+  "2026-11-06",
+  "2026-12-03"
  ],
- "pages_with_impr": 45,
+ "pages_with_impr": 44,
  "queries": 61,
- "total_impr": 741,
+ "total_impr": 740,
  "total_clicks": 14,
  "plan": [
   {
@@ -467,19 +467,19 @@
    "id": 3243,
    "url": "https://wontheland.com/galaxy-s24-phone-call-error-network-reset",
    "title": "갤럭시 S24 전화 안됨·끊김, 모바일 네트워크 설정 초기화 순서",
-   "age": 32
+   "age": 33
   },
   {
    "id": 3134,
    "url": "https://wontheland.com/senior-low-cost-phone-usim-change",
    "title": "알뜰폰 유심 교체 후 등록하는 법, 새 휴대폰에 혼자서 3단계로",
-   "age": 46
+   "age": 47
   },
   {
    "id": 3116,
    "url": "https://wontheland.com/senior-kakaotalk-videocall-troubleshooting",
    "title": "카톡 영상통화 안될 때 방법, 화면 안 나옴·끊김부터 확인할 설정",
-   "age": 48
+   "age": 49
   },
   {
    "id": 3107,
@@ -509,7 +509,7 @@
    "id": 2706,
    "url": "https://wontheland.com/senior-smartphone-photo-tips",
    "title": "핸드폰 사진이 흔들릴 때, 선명하게 찍는 방법",
-   "age": 59
+   "age": 60
   },
   {
    "id": 2682,
@@ -521,7 +521,7 @@
    "id": 2646,
    "url": "https://wontheland.com/senior-smartphone-document-pdf-send-method",
    "title": "핸드폰으로 서류 PDF 보내는 방법",
-   "age": 68
+   "age": 69
   },
   {
    "id": 2640,
@@ -539,7 +539,7 @@
    "id": 2602,
    "url": "https://wontheland.com/senior-express-bus-app-destination-check-2026",
    "title": "고속버스 예매 앱으로 표 끊고 목적지까지 확인하는 순서",
-   "age": 74
+   "age": 75
   },
   {
    "id": 2596,
@@ -549,10 +549,32 @@
   }
  ],
  "gaps": [],
- "acted": [],
+ "acted": [
+  {
+   "post_id": 3127,
+   "url": "https://wontheland.com/senior-smartphone-google-account-main-setting",
+   "type": "qa",
+   "at": "2026-12-05T12:13",
+   "before": {
+    "impr": 16,
+    "clicks": 0,
+    "ctr": 0.0,
+    "pos": 8.2
+   },
+   "queries": [
+    [
+     "구글 가족설정",
+     1
+    ]
+   ],
+   "added_qa": [
+    "구글 가족설정"
+   ]
+  }
+ ],
  "evaluated": 0,
  "experiments": {
-  "total": 4,
+  "total": 5,
   "improved": 0,
   "reverted": 0
  }
