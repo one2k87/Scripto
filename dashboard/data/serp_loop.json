@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T12:13",
+ "updated_at": "2026-12-05T13:26",
  "window": [
   "2026-11-06",
   "2026-12-03"
@@ -431,7 +431,7 @@
    "id": 3470,
    "url": "https://wontheland.com/iphone-13-wifi-fix",
    "title": "아이폰 13 와이파이 연결 안됨, 순서대로 확인할 해결 방법 3가지",
-   "age": 28
+   "age": 29
   },
   {
    "id": 3458,
@@ -443,7 +443,7 @@
    "id": 3456,
    "url": "https://wontheland.com/iphone-15-data-error-senior-guide",
    "title": "아이폰 15 데이터 안됨 증상, 무작정 통신사 전화부터 하면 안 되는 이유",
-   "age": 29
+   "age": 30
   },
   {
    "id": 3444,
@@ -455,7 +455,7 @@
    "id": 3430,
    "url": "https://wontheland.com/galaxy-folder-phone-kakaotalk-install",
    "title": "폴더폰에서 카톡이 사라질까 봐 걱정되시나요, 갤럭시 폴더폰 카톡 설치와 연동하는 실전 순서",
-   "age": 31
+   "age": 32
   },
   {
    "id": 3246,
@@ -485,19 +485,19 @@
    "id": 3107,
    "url": "https://wontheland.com/senior-smartphone-photo-backup-google-naver-2026",
    "title": "구글 포토 vs 네이버 MYBOX, 스마트폰 사진 백업 어디가 나을까",
-   "age": 49
+   "age": 50
   },
   {
    "id": 2965,
    "url": "https://wontheland.com/senior-digital-photo-print-organize-202610",
    "title": "스마트폰에 쌓인 사진, 쉽고 안전하게 인화하고 정리하는 법",
-   "age": 54
+   "age": 55
   },
   {
    "id": 2739,
    "url": "https://wontheland.com/senior-smartphone-joint-certificate-2026-11",
    "title": "스마트폰으로 공동인증서 발급, 더 간편해진 방법",
-   "age": 56
+   "age": 57
   },
   {
    "id": 2725,
@@ -527,7 +527,7 @@
    "id": 2640,
    "url": "https://wontheland.com/smartphone-photo-google-photos-backup-senior",
    "title": "스마트폰 사진, 구글 포토에 자동 백업하는 방법",
-   "age": 69
+   "age": 70
   },
   {
    "id": 2620,
@@ -545,33 +545,11 @@
    "id": 2596,
    "url": "https://wontheland.com/senior-train-ticket-app-reservation",
    "title": "기차표 예매 앱, 도움 없이 혼자 예매하는 방법",
-   "age": 75
+   "age": 76
   }
  ],
  "gaps": [],
- "acted": [
-  {
-   "post_id": 3127,
-   "url": "https://wontheland.com/senior-smartphone-google-account-main-setting",
-   "type": "qa",
-   "at": "2026-12-05T12:13",
-   "before": {
-    "impr": 16,
-    "clicks": 0,
-    "ctr": 0.0,
-    "pos": 8.2
-   },
-   "queries": [
-    [
-     "구글 가족설정",
-     1
-    ]
-   ],
-   "added_qa": [
-    "구글 가족설정"
-   ]
-  }
- ],
+ "acted": [],
  "evaluated": 0,
  "experiments": {
   "total": 5,

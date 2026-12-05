@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-05T12:11:54",
+ "updated_at": "2026-12-05T13:25:01",
  "site": "https://wontheland.com",
- "checked": 25,
- "indexed": 15,
+ "checked": 26,
+ "indexed": 16,
  "ghosts": [],
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-05T12:08:24\",\"link\":\"https:\\/\\/wontheland.com\\/iphone-sound-suddenly-changes-attention-aware\\/\"},{"
+  "body_head": "[{\"modified\":\"2026-12-05T12:13:19\",\"link\":\"https:\\/\\/wontheland.com\\/senior-smartphone-google-account-main-setting\\/\"},{"
  },
  "posts_n": 30,
  "results": [
@@ -15,6 +15,12 @@
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-12-04"
+  },
+  {
+   "url": "https://wontheland.com/senior-smartphone-google-account-main-setting/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-11-20"
   },
   {
    "url": "https://wontheland.com/iphone-sound-suddenly-changes-attention-aware/",
@@ -243,9 +249,9 @@
   {
    "d": "2026-12-05",
    "posts": 30,
-   "indexed": 15,
-   "checked": 25
+   "indexed": 16,
+   "checked": 26
   }
  ],
- "post_indexed": 14
+ "post_indexed": 15
 }
