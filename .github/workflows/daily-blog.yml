@@ -328,6 +328,7 @@ jobs:
           git config user.name "blog-bot"
           git config user.email "bot@users.noreply.github.com"
           git add dashboard/data/*.json dashboard/data/originality/*.json dashboard/data/kit_gate.tsv 2>/dev/null || true
+          git add data/repair_attempts.json 2>/dev/null || true   # 2026-12-07 코드리뷰 #11
           git commit -m "자동 생성: $(date -u '+%Y-%m-%d %H:%M')" || { echo "변경 없음"; exit 0; }
           # push 경쟁 재시도 루프(2026-09-01): '1회 rebase 후 push || echo'는 rebase나 push가
           # 실패하면 결과가 조용히 사라졌다(#100에서 재현 — 사용자 push와 경쟁해 점검 결과 유실).

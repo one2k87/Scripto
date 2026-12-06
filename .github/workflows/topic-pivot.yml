@@ -39,7 +39,7 @@ jobs:
           python - <<'EOF'
           import json, os
           cfg = {"llm": {}, "wordpress": {
-              "enabled": os.getenv("WP_ENABLED","true").lower()=="true",
+              "enabled": os.getenv("WP_ENABLED","true").lower() in ("1","true","yes"),
               "site_url": os.getenv("WP_SITE",""),
               "username": os.getenv("WP_USER",""),
               "app_password": os.getenv("WP_APP_PASSWORD","")}}

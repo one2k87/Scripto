@@ -252,6 +252,8 @@ def collect_lane(cfg, cat, lane, n_slots, exclude):
 
 
 IMG_ERRS = []   # 이미지 생성 실패 사유 수집(관측용)
+import threading as _threading
+_IMG_LOCK = _threading.Lock()   # 2026-12-07 코드리뷰 #10
 
 def make_image_resolver(cfg, auto_publish, category="", budget=None):
     """[[IMG:설명]] → 실제 이미지 자동 생성 후 <figure> 반환하는 콜백(카테고리별).
@@ -271,17 +273,21 @@ def make_image_resolver(cfg, auto_publish, category="", budget=None):
         return None
 
     def resolver(desc, idx):
-        if budget is not None and budget.get("used", 0) >= budget.get("max", 10 ** 9):
-            return None                      # 비용 상한 초과 → 자리표시로 대체
-        path = images.generate_image(desc, imgcfg, out, idx, category=category)
-        if not path:
-            err = getattr(images, "LAST_ERR", "")
-            if err:
-                IMG_ERRS.append(err[:180])
-            return None
-        if budget is not None:
-            budget["used"] = budget.get("used", 0) + 1
-        alt = getattr(images, "LAST_DESC", "") or desc   # 스타일 태그 뗀 순수 묘사
+        # 2026-12-07 코드리뷰 #10: 병렬 생성 시 images 모듈 전역값(LAST_*)과 예산 차감이 글끼리 섞이지 않게
+        # 생성~전역값 읽기를 잠금 안에서 한 번에 처리한다(이미지 생성만 직렬화, 글 생성은 계속 병렬).
+        with _IMG_LOCK:
+            if budget is not None and budget.get("used", 0) >= budget.get("max", 10 ** 9):
+                return None                      # 비용 상한 초과 → 자리표시로 대체
+            path = images.generate_image(desc, imgcfg, out, idx, category=category)
+            if not path:
+                err = getattr(images, "LAST_ERR", "")
+                if err:
+                    IMG_ERRS.append(err[:180])
+                return None
+            if budget is not None:
+                budget["used"] = budget.get("used", 0) + 1
+            alt = getattr(images, "LAST_DESC", "") or desc   # 스타일 태그 뗀 순수 묘사
+            _style, _kind = getattr(images, "LAST_STYLE", ""), getattr(images, "LAST_KIND", "")
         src = None
         if auto_publish and wp_cfg.get("enabled"):
             src = upload_media(path, wp_cfg, alt=alt)
@@ -292,8 +298,7 @@ def make_image_resolver(cfg, auto_publish, category="", budget=None):
                   "illust": "내용을 표현한 일러스트입니다",
                   "photo": "AI로 연출한 참고 이미지입니다",
                   "object": "AI로 연출한 참고 이미지입니다"}
-        note = (_notes.get(getattr(images, "LAST_STYLE", ""), None)
-                if getattr(images, "LAST_KIND", "") == "ai" else None)
+        note = (_notes.get(_style, None) if _kind == "ai" else None)
         return images.figure_html(src, alt, note)
 
     return resolver

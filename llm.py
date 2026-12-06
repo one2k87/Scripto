@@ -16,6 +16,8 @@ import time
 _RETRYABLE = ("rate limit", "429", "resource has been exhausted", "unavailable",
               "overloaded", "timeout", "deadline", "503", "500", "temporarily")
 _exhausted = set()   # 오늘 한도 소진·모델 없음으로 판명된 (모델, 키)
+import threading as _th
+_EX_LOCK = _th.Lock()   # 2026-12-07 코드리뷰 #9: 병렬 생성 스레드가 같이 쓰므로 잠금
 
 
 def _keys(cfg, model):
@@ -27,6 +29,11 @@ def _keys(cfg, model):
         if k and k not in out:
             out.append(k)
     return out or [""]
+
+
+def _ex_add(model, key):
+    with _EX_LOCK:
+        _exhausted.add((model, key))
 
 
 def _who(cfg, key):
@@ -101,11 +108,11 @@ def chat(prompt, cfg, system=None, max_tokens=4000, temperature=0.7, retries=3):
                         raise
                     if kind == "model":                       # 없는/종료된 모델(키마다 다를 수 있음)
                         print(f"[llm] '{model}' {who} 키로 사용 불가(모델 없음/종료) → 다음 키/모델로 전환")
-                        _exhausted.add((model, key))
+                        _ex_add(model, key)
                         break
                     if _is_daily_quota(msg):                  # 일일 한도 → 다음 키/모델로
                         print(f"[llm] '{model}' {who} 키 오늘 한도 소진 → 다음 키/모델로 전환")
-                        _exhausted.add((model, key))
+                        _ex_add(model, key)
                         break
                     if low[:3] in ("401", "403"):             # 키 문제
                         if more:
@@ -121,9 +128,10 @@ def chat(prompt, cfg, system=None, max_tokens=4000, temperature=0.7, retries=3):
                         print(f"[llm] '{model}' {who} 키 지속 오류 → 다음 키/모델로 전환: {msg[:80]}")
                         break
                     raise
-    if last is None:                                      # 전부 소진 표시뿐이면 표시를 비우고 한 번 더
-        _exhausted.clear()
-        return chat(prompt, cfg, system, max_tokens, temperature, retries)
+    if last is None:
+        # 2026-12-07 코드리뷰 #9: 예전엔 표시를 비우고 재귀 재시도 → 소진된 키로 매 호출 과금 요청이 반복됐다.
+        # 이제 이번 실행에서는 바로 실패시킨다(다음 실행 때 새 프로세스로 초기화).
+        raise RuntimeError("모든 모델·키가 이번 실행에서 소진됨(한도 초과·모델 없음)")
     raise last
 
 

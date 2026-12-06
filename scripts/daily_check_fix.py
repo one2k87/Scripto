@@ -133,8 +133,8 @@ if _force:
             _by[_id]["issues"] = ["본문이 중간에 잘려 있음(문장을 끝까지 완성하고 빠진 뒷부분을 채울 것)"] + _by[_id]["issues"]
             _forced.append(_by[_id])
     fails = _forced + [x for x in fails if x not in _forced]   # 잘린 글이 하루 캡(5편)을 먼저 쓴다
-    AUTO_REPAIR = True
-    print(f"[check] 본문 잘림 재작성 대상 {len(_forced)}편 (하루 {REPAIR_CAP}편씩)")
+    # 2026-12-07 코드리뷰 #11: 사이트 설정 auto_repair=false 를 덮어쓰지 않는다(공개 글을 동의 없이 재작성하지 않음).
+    print(f"[check] 본문 잘림 재작성 대상 {len(_forced)}편 (auto_repair={AUTO_REPAIR}; 꺼져 있으면 보고만)")
 avg = round(sum(x["score"] for x in scored) / len(scored)) if scored else 0
 print(f"[check] {len(scored)}편 채점 — 평균 {avg}점 · 미달 {len(fails)}편")
 
@@ -159,7 +159,20 @@ if AUTO_REPAIR and fails:
 10. 광고 자리(<div class="ad-slot">…</div>)와 기존 이미지·링크는 그대로 둘 것.
 [출력] 순수 HTML 본문만. 코드블록 금지. <p>로 시작."""
 
-    for f in fails[:REPAIR_CAP]:
+    # 2026-12-07 코드리뷰 #11: 같은 글은 최대 2번까지만 자동 재작성(실패 글 무한 재호출·과금 방지)
+    _att_path = "data/repair_attempts.json"
+    try:
+        _att = json.load(open(_att_path, encoding="utf-8"))
+    except Exception:
+        _att = {}
+    _targets = [f for f in fails if _att.get(str(f["id"]), 0) < 2][:REPAIR_CAP]
+    for f in _targets:
+        _att[str(f["id"])] = _att.get(str(f["id"]), 0) + 1
+    try:
+        json.dump(_att, open(_att_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    except Exception as _e:
+        print(f"[repair] 시도 기록 저장 실패: {_e}")
+    for f in _targets:
         try:
             # 2026-10-12: rendered(플러그인 목차·wpautop 포함)가 아니라 raw를 읽고, 꼬리(FAQ·고지·JSON-LD)는
             # LLM에 보내지 않으며, 잘린 출력은 integrity.rewrite_guard가 버린다.
