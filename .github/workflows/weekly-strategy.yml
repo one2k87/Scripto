@@ -1,14 +1,19 @@
 name: 주간 수익 전략 분석
 
-# 매주 월요일 아침 7시(KST) = 일요일 22:00 UTC — 그날 생성(07:00)보다 먼저 돌아야
-# 새 계획이 그 주 첫날부터 적용된다.
+# 매주 월요일 05:30(KST) = 일요일 20:30 UTC — daily-blog(06:43)보다 먼저 돌아야
+# 새 계획이 그 주 첫날부터 적용된다(2026-12-07 코드리뷰 #5: 07:00→05:30).
 on:
   schedule:
-    - cron: "0 22 * * 0"
+    - cron: "30 20 * * 0"
   workflow_dispatch: {}          # 앱에서 '지금 분석' 버튼으로도 실행
 
 permissions:
   contents: write                # strategy.json 커밋
+
+# 2026-12-07 코드리뷰 #7: 같은 워크플로가 겹쳐 돌며 main 푸시가 충돌하지 않게 한 번에 하나만(대기 중 실행은 취소하지 않음)
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
 
 jobs:
   strategy:
@@ -26,7 +31,8 @@ jobs:
       - name: config.json 생성
         env:
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
+          SC_SITE_URL: ${{ secrets.SC_SITE_URL }}   # 2026-12-07 코드리뷰 #5: build_config는 SC_SITE_URL·WP_SITE만 읽는다
+          WP_SITE: ${{ secrets.WP_SITE }}
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
           ADSENSE_ACCOUNT: ${{ secrets.ADSENSE_ACCOUNT }}
           ADSENSE_REFRESH_TOKEN: ${{ secrets.ADSENSE_REFRESH_TOKEN }}

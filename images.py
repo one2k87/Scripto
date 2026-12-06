@@ -425,6 +425,13 @@ LAST_STYLE = "photo"  # generate_image가 갱신: photo/object/diagram/illust
 LAST_DESC = ""        # 마커 태그를 뗀 순수 묘사(alt/캡션용)
 LAST_ERR = ""         # 마지막 실패 사유(관측용) — status.json에 실린다
 
+
+def _mask_secret(text):
+    """예외 문구에 섞인 키·쿼리 문자열을 가린다(공개 레포 status.json 보호, 2026-12-07)."""
+    import re as _re
+    text = _re.sub(r"([?&](key|token|api_key|access_token)=)[^&\s'\"]+", r"\1***", text)
+    return _re.sub(r"AIza[0-9A-Za-z_\-]{20,}", "AIza***", text)
+
 def figure_html(src, alt, note=None):
     a = (alt or "").replace('"', "'")
     return (f'<figure style="margin:22px 0;text-align:center">'
@@ -559,9 +566,11 @@ def _gemini(prompt, cfg):
         model = cfg.get("model") or "gemini-3.1-flash-image"
         if model.startswith(("imagen", "gemini-2.")):   # 옛·종료 예정 모델이 시크릿에 남아 있어도 현행으로
             model = "gemini-3.1-flash-image"
+        # 2026-12-07 코드리뷰 #3: 키는 URL 쿼리 대신 헤더로(예외 메시지·status.json에 키가 실리지 않게)
         url = ("https://generativelanguage.googleapis.com/v1beta/models/"
-               f"{model}:generateContent?key={cfg.get('api_key','')}")
-        r = _rq.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=90)
+               f"{model}:generateContent")
+        r = _rq.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=90,
+                     headers={"x-goog-api-key": cfg.get("api_key", ""), "Content-Type": "application/json"})
         j = r.json()
         if r.status_code != 200:
             global LAST_ERR
@@ -574,6 +583,7 @@ def _gemini(prompt, cfg):
                 return base64.b64decode(blob["data"])
         print("[images] gemini 응답에 이미지 없음")
     except Exception as e:
-        globals()["LAST_ERR"] = f"gemini 예외: {str(e)[:150]}"
-        print(f"[images] gemini 생성 실패: {e}")
+        msg = _mask_secret(str(e))
+        globals()["LAST_ERR"] = f"gemini 예외: {msg[:150]}"
+        print(f"[images] gemini 생성 실패: {msg}")
     return None

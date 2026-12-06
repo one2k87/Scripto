@@ -12,6 +12,11 @@ on:
 permissions:
   contents: write
 
+# 2026-12-07 코드리뷰 #7: 같은 워크플로가 겹쳐 돌며 main 푸시가 충돌하지 않게 한 번에 하나만(대기 중 실행은 취소하지 않음)
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   autopsy:
     runs-on: ubuntu-latest
@@ -29,11 +34,13 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python scripts/autopsy.py
       - name: 커밋
+        env:
+          NOTE: ${{ github.event.inputs.note }}   # 2026-12-07 코드리뷰 #2: 입력을 셸에 직접 보간하지 않음
         run: |
           git config user.name "blog-bot"
           git config user.email "bot@users.noreply.github.com"
           git add dashboard/data/autopsy.json dashboard/data/attempts.json
-          git commit -m "부검: $(date '+%Y-%m-%d %H:%M') ${{ github.event.inputs.note }}" || { echo "변경 없음"; exit 0; }
+          git commit -m "부검: $(date '+%Y-%m-%d %H:%M') ${NOTE}" || { echo "변경 없음"; exit 0; }
           for i in 1 2 3; do
             git pull --rebase --autostash origin main && git push && exit 0
             sleep $((i*7))

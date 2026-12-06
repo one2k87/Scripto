@@ -11,6 +11,11 @@ on:
 permissions:
   contents: write
 
+# 2026-12-07 코드리뷰 #7: 같은 워크플로가 겹쳐 돌며 main 푸시가 충돌하지 않게 한 번에 하나만(대기 중 실행은 취소하지 않음)
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   diag:
     runs-on: ubuntu-latest
@@ -45,7 +50,13 @@ jobs:
           NAVER_HUB_KEY_ID: ${{ secrets.NAVER_HUB_KEY_ID }}
           NAVER_HUB_KEY: ${{ secrets.NAVER_HUB_KEY }}
           SERP_DRY: "1"   # 진단 실행에서는 serp_loop가 글을 수정하지 않는다
-        run: python scripts/${{ inputs.script }}
+          DIAG_SCRIPT: ${{ inputs.script }}
+        # 2026-12-07 코드리뷰 #2: 입력값을 셸에 직접 보간하지 않고 env로 받아 파일명 형식·존재를 검증한다
+        run: |
+          if [[ ! "$DIAG_SCRIPT" =~ ^[A-Za-z0-9_]+\.py$ ]] || [[ ! -f "scripts/$DIAG_SCRIPT" ]]; then
+            echo "허용되지 않는 스크립트 이름: $DIAG_SCRIPT"; exit 1
+          fi
+          python "scripts/$DIAG_SCRIPT"
       - name: 결과 커밋(진단 산출물)
         if: success()
         run: |

@@ -7,7 +7,7 @@ name: 네이버 신호 수집(추이·제목 격차)
 # 제목을 실제로 바꾸는 일은 기존 경로(data/retitle_queue.txt → 제목 교체 워크플로)로, 사용자 승인 뒤에만.
 on:
   schedule:
-    - cron: "43 21 * * 0"        # 매주 월요일 06:43 KST
+    - cron: "50 20 * * 0"        # 매주 월요일 05:50 KST (2026-12-07 코드리뷰 #7: daily-blog 06:43과 분리)
   push:
     branches: [main]
     # 유입 검색어를 갱신하거나 판정 코드를 고쳐 올리면 바로 다시 잰다
@@ -21,6 +21,11 @@ on:
 
 permissions:
   contents: write
+
+# 2026-12-07 코드리뷰 #7: 같은 워크플로가 겹쳐 돌며 main 푸시가 충돌하지 않게 한 번에 하나만(대기 중 실행은 취소하지 않음)
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
 
 jobs:
   signals:
@@ -53,4 +58,8 @@ jobs:
           done
           git diff --cached --quiet && exit 0
           git commit -m "네이버 신호 수집 결과"
-          git pull --rebase --autostash origin main && git push
+          for i in 1 2 3; do   # 2026-12-07 코드리뷰 #7: 다른 워크플로와 푸시가 겹치면 재시도
+            git pull --rebase --autostash origin main && git push && exit 0
+            sleep $((i*7))
+          done
+          echo "푸시 3회 실패"; exit 1

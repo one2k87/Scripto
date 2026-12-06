@@ -74,6 +74,11 @@ on:
 permissions:
   contents: write   # 결과 latest.json 을 저장소에 커밋하기 위함
 
+# 2026-12-07 코드리뷰 #7: 같은 워크플로가 겹쳐 돌며 main 푸시가 충돌하지 않게 한 번에 하나만(대기 중 실행은 취소하지 않음)
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -187,6 +192,8 @@ jobs:
       - name: 중복 실행 가드
         id: dup
         if: github.event_name == 'schedule'
+        env:
+          WP_SITE: ${{ secrets.WP_SITE }}
         run: |
           # KST 기준으로 비교한다. UTC 비교는 낮에 수동 실행이 있으면 다음 날 아침 크론(UTC로는
           # 아직 같은 날)이 "이미 생성함"으로 오판해 하루를 통째로 건너뛰었다(2026-09-09 실측).
@@ -199,6 +206,15 @@ jobs:
           if [ "$gen" = "$today" ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "오늘($today) 이미 생성 완료 — 생성 단계 건너뜀(백업 크론). 점검·색인은 계속 진행"
+            exit 0
+          fi
+          # 2026-12-07 코드리뷰 #6: latest.json push가 실패해도 이중 발행하지 않게 WP 자체를 확인한다
+          if [ -n "$WP_SITE" ]; then
+            wpd=$(curl -s -m 20 "${WP_SITE%/}/wp-json/wp/v2/posts?per_page=1&status=publish&_fields=date" | python3 -c "import json,sys;d=json.load(sys.stdin);print(d[0]['date'][:10] if d else '')" 2>/dev/null || echo "")
+            if [ "$wpd" = "$today" ]; then
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              echo "WP에 오늘($today) 글이 이미 있음 — 생성 단계 건너뜀"
+            fi
           fi
 
       - name: 프롬프트 조립 무연기 시험(생성 전 크래시 차단)

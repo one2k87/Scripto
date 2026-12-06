@@ -725,7 +725,8 @@ def _run_category(cfg, cat, hist, auto_publish, img_budget=None):
             url = publish_to_wordpress(a, wp)
             if not url:
                 a["status"] = "게시실패"
-            elif force_draft:
+            elif force_draft or a.get("integrity_hold") or a.get("wp_status") == "draft":
+                # 2026-12-07 코드리뷰 #8: 무결성 보류로 초안이 된 글을 '게시됨'으로 적지 않는다(색인 통지 제외)
                 a["status"] = "초안저장됨"
             elif scheduled:
                 a["status"] = "예약발행"

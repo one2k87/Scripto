@@ -13,6 +13,11 @@ on:
 permissions:
   contents: write   # history 재구성 결과 커밋
 
+# 2026-12-07 코드리뷰 #7: 같은 워크플로가 겹쳐 돌며 main 푸시가 충돌하지 않게 한 번에 하나만(대기 중 실행은 취소하지 않음)
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   fresh:
     runs-on: ubuntu-latest

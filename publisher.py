@@ -271,6 +271,22 @@ def publish_to_wordpress(article, wp_cfg):
     if rm:
         payload["meta"] = rm
 
+    # 2026-12-07 코드리뷰 #6: 같은 슬러그 글이 이미 있으면(재실행·백업 크론) 새로 만들지 않는다
+    if payload.get("slug"):
+        try:
+            rq = requests.get(f"{base_url}/wp-json/wp/v2/posts",
+                              params={"slug": payload["slug"], "status": "publish,future,draft,pending",
+                                      "context": "edit", "_fields": "id,link,status"},
+                              headers=headers, timeout=20)
+            if rq.status_code == 200 and rq.json():
+                ex = rq.json()[0]
+                article["post_id"] = ex.get("id")
+                article["wp_status"] = ex.get("status")
+                print(f"[wp] 같은 슬러그 글이 이미 있음(#{ex.get('id')}, {ex.get('status')}) — 중복 게시 생략")
+                return ex.get("link")
+        except Exception as _e:
+            print(f"[wp] 슬러그 중복 확인 실패(계속 진행): {_e}")
+
     try:
         r = requests.post(f"{base_url}/wp-json/wp/v2/posts",
                           json=payload, headers=headers, timeout=30)
@@ -287,6 +303,7 @@ def publish_to_wordpress(article, wp_cfg):
         if r.status_code in (200, 201):
             data = r.json()
             article["post_id"] = data.get("id")     # 나중에 '최신글 링크' 배너용
+            article["wp_status"] = data.get("status")  # 2026-12-07 코드리뷰 #8: 실제 WP 상태
             _set_featured_image(base_url, headers, data.get("id"), article)
             try:
                 import monitor
