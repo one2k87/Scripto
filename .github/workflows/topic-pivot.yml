@@ -20,8 +20,10 @@ jobs:
       TZ: Asia/Seoul
     steps:
       - name: 확인 게이트
+        env:
+          CONFIRM: ${{ github.event.inputs.confirm }}   # 2026-12-07 코드리뷰: 입력을 셸에 직접 넣지 않음
         run: |
-          if [ "${{ github.event.inputs.confirm }}" != "YES" ]; then
+          if [ "$CONFIRM" != "YES" ]; then
             echo "::error::confirm=YES 가 아니어서 중단합니다."; exit 1
           fi
       - uses: actions/checkout@v4

@@ -338,4 +338,5 @@ jobs:
             git pull --rebase --autostash origin main && git push && { echo "push 성공(${i}차)"; exit 0; }
             echo "push 경쟁 — ${i}차 재시도"; sleep $((i*7))
           done
-          echo "::warning::결과 push 3회 실패 — 이번 데이터는 다음 실행에서 재생성됩니다"
+          echo "::error::결과 push 3회 실패 — 2026-12-07 코드리뷰: 조용히 성공 처리하지 않고 실패로 표시"
+          exit 1

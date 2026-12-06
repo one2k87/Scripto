@@ -52,9 +52,11 @@ jobs:
         run: python scripts/post_patch.py
       - name: 백업 커밋
         if: success() && inputs.dry_run != 'true'
+        env:
+          POST_ID: ${{ inputs.post_id }}   # 2026-12-07 코드리뷰: 입력 셸 직접 보간 제거
         run: |
           git config user.name blog-bot; git config user.email bot@users.noreply.github.com
           git add data/patch_backup || true
           git diff --cached --quiet && exit 0
-          git commit -m "본문 수정 백업 #${{ inputs.post_id }}"
+          git commit -m "본문 수정 백업 #${POST_ID}"
           for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 5; done

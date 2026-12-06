@@ -25,8 +25,10 @@ jobs:
       TZ: Asia/Seoul   # 날짜 계산 전부 KST(UTC 날짜가 기록에 박히던 계열 버그 일괄 차단, P b156 대칭)
     steps:
       - name: 확인
+        env:
+          CONFIRM: ${{ github.event.inputs.confirm }}   # 2026-12-07 코드리뷰: 입력 셸 직접 보간 제거
         run: |
-          if [ "${{ github.event.inputs.confirm }}" != "YES" ]; then
+          if [ "$CONFIRM" != "YES" ]; then
             echo "confirm에 YES를 입력해야 실행됩니다"; exit 1; fi
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
