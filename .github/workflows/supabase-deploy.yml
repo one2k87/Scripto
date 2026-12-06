@@ -101,7 +101,7 @@ jobs:
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
           SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
-        run: supabase db push --include-all --remote   # 2026-12-07: 최신 CLI는 --remote 없으면 로컬(127.0.0.1)로 접속
+        run: supabase db push --include-all --remote --yes   # 2026-12-07: 최신 CLI는 --remote 없으면 로컬(127.0.0.1)로 접속
 
       - name: 반영된 마이그레이션 목록
         if: always()
