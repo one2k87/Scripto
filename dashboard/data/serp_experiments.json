@@ -134,5 +134,63 @@
   "added_qa": [
    "구글 가족설정"
   ]
+ },
+ {
+  "post_id": 3528,
+  "url": "https://wontheland.com/galaxy-s24-call-volume-boost-guide",
+  "type": "qa",
+  "at": "2026-12-06T11:55",
+  "before": {
+   "impr": 27,
+   "clicks": 0,
+   "ctr": 0.0,
+   "pos": 15.3
+  },
+  "queries": [
+   [
+    "갤럭시 통화 소리 안 들림",
+    1
+   ],
+   [
+    "갤럭시 통화 소리 작음 디시",
+    1
+   ],
+   [
+    "갤럭시 통화 음량 조절",
+    1
+   ],
+   [
+    "갤럭시 통화 음량 증폭",
+    1
+   ]
+  ],
+  "added_qa": [
+   "갤럭시 통화 소리 작음 디시"
+  ]
+ },
+ {
+  "post_id": 3651,
+  "url": "https://wontheland.com/iphone-13-passcode-reset-without-data-loss",
+  "type": "qa",
+  "at": "2026-12-06T11:55",
+  "before": {
+   "impr": 15,
+   "clicks": 0,
+   "ctr": 0.0,
+   "pos": 12.6
+  },
+  "queries": [
+   [
+    "아이폰 비밀번호 계속 틀리면 초기화",
+    1
+   ],
+   [
+    "아이폰 비번 분실 초기화",
+    1
+   ]
+  ],
+  "added_qa": [
+   "아이폰 비번 분실 초기화"
+  ]
  }
 ]

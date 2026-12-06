@@ -1,42 +1,42 @@
 {
- "updated_at": "2026-12-05T13:26",
+ "updated_at": "2026-12-06T11:55",
  "window": [
-  "2026-11-06",
-  "2026-12-03"
+  "2026-11-07",
+  "2026-12-04"
  ],
  "pages_with_impr": 44,
- "queries": 61,
- "total_impr": 740,
- "total_clicks": 14,
+ "queries": 72,
+ "total_impr": 883,
+ "total_clicks": 20,
  "plan": [
   {
    "id": 3541,
    "url": "https://wontheland.com/galaxy-s24-battery-replacement-cost-and-checklist",
    "title": "s24 배터리 교체 비용, 무상 수리 조건 2가지와 울트라 모델별 가격",
-   "impr": 229,
-   "clicks": 1,
-   "ctr": 0.0044,
-   "pos": 8.8,
+   "impr": 291,
+   "clicks": 3,
+   "ctr": 0.0103,
+   "pos": 8.6,
    "top_queries": [
     [
      "s24 배터리 교체 비용",
-     23
-    ],
-    [
-     "갤럭시s24 배터리 교체비용",
-     12
-    ],
-    [
-     "s24 울트라 배터리 교체 비용",
-     9
+     28
     ],
     [
      "갤럭시 s24 배터리 교체 비용",
-     8
+     14
     ],
     [
-     "s24 발열",
-     4
+     "갤럭시s24 배터리 교체비용",
+     13
+    ],
+    [
+     "s24 울트라 배터리 교체 비용",
+     12
+    ],
+    [
+     "갤럭시 s24 울트라 배터리 교체 비용",
+     6
     ]
    ],
    "action": "title"
@@ -45,26 +45,26 @@
    "id": 3514,
    "url": "https://wontheland.com/galaxy-s24-lockscreen-clock-size-setting",
    "title": "갤럭시 잠금화면 시계 크기 조절, S24 설정 3단계로 키우는 법",
-   "impr": 128,
-   "clicks": 6,
-   "ctr": 0.0469,
+   "impr": 158,
+   "clicks": 7,
+   "ctr": 0.0443,
    "pos": 7.0,
    "top_queries": [
     [
      "갤럭시 잠금화면 시계 크기",
-     10
+     12
+    ],
+    [
+     "잠금화면 시계 크기",
+     5
     ],
     [
      "갤럭시 잠금화면 시계 길게",
      5
     ],
     [
-     "잠금화면 시계 크기",
-     4
-    ],
-    [
      "갤럭시 잠금화면 시계 늘어남",
-     2
+     3
     ]
    ]
   },
@@ -72,10 +72,10 @@
    "id": 3539,
    "url": "https://wontheland.com/galaxy-s24-screen-capture-button-guide",
    "title": "갤럭시 S24 화면 캡쳐 방법, 버튼·손날·스크롤 캡처 3가지",
-   "impr": 51,
+   "impr": 56,
    "clicks": 2,
-   "ctr": 0.0392,
-   "pos": 8.8,
+   "ctr": 0.0357,
+   "pos": 8.9,
    "top_queries": [
     [
      "카톡 내용 캡쳐 알림",
@@ -94,10 +94,10 @@
    "id": 2612,
    "url": "https://wontheland.com/senior-smartphone-google-account-password-reset",
    "title": "구글 계정 비밀번호를 잊었을 때, 상황별 가장 쉬운 찾기 절차",
-   "impr": 21,
-   "clicks": 1,
-   "ctr": 0.0476,
-   "pos": 18.7,
+   "impr": 28,
+   "clicks": 2,
+   "ctr": 0.0714,
+   "pos": 18.2,
    "top_queries": [
     [
      "구글 비밀번호 찾기",
@@ -112,11 +112,11 @@
      2
     ],
     [
-     "구글 계정 비번 찾기",
+     "구글 비밀번호 잊어버림",
      1
     ],
     [
-     "구글 패스워드 찾기",
+     "구글 계정 비밀번호 보는 법",
      1
     ]
    ],
@@ -127,7 +127,45 @@
      2
     ],
     [
-     "구글 패스워드 찾기",
+     "구글 비밀번호 잊어버림",
+     1
+    ],
+    [
+     "구글 계정 비밀번호 보는 법",
+     1
+    ]
+   ]
+  },
+  {
+   "id": 3528,
+   "url": "https://wontheland.com/galaxy-s24-call-volume-boost-guide",
+   "title": "갤럭시 통화 소리 작음, 측면 버튼으로 안 커질 때 확인할 설정 3가지",
+   "impr": 27,
+   "clicks": 0,
+   "ctr": 0.0,
+   "pos": 15.3,
+   "top_queries": [
+    [
+     "갤럭시 통화 소리 안 들림",
+     1
+    ],
+    [
+     "갤럭시 통화 소리 작음 디시",
+     1
+    ],
+    [
+     "갤럭시 통화 음량 조절",
+     1
+    ],
+    [
+     "갤럭시 통화 음량 증폭",
+     1
+    ]
+   ],
+   "action": "qa",
+   "missing": [
+    [
+     "갤럭시 통화 소리 작음 디시",
      1
     ]
    ]
@@ -136,42 +174,52 @@
    "id": 3229,
    "url": "https://wontheland.com/galaxy-s24-wifi-disconnect-network-reset",
    "title": "갤럭시 S24 와이파이가 자꾸 끊길 때, 네트워크 설정으로 해결합니다",
-   "impr": 20,
+   "impr": 22,
    "clicks": 0,
    "ctr": 0.0,
-   "pos": 6.5,
+   "pos": 6.4,
    "top_queries": []
   },
   {
    "id": 3213,
    "url": "https://wontheland.com/galaxy-a15-screen-capture-senior-guide",
    "title": "갤럭시 A15 화면 캡쳐, 3초 만에 끝내는 3단계",
-   "impr": 18,
+   "impr": 20,
    "clicks": 0,
    "ctr": 0.0,
-   "pos": 4.9,
+   "pos": 4.8,
    "top_queries": []
   },
   {
-   "id": 3528,
-   "url": "https://wontheland.com/galaxy-s24-call-volume-boost-guide",
-   "title": "갤럭시 통화 소리 작음, 측면 버튼으로 안 커질 때 확인할 설정 3가지",
-   "impr": 16,
+   "id": 3490,
+   "url": "https://wontheland.com/galaxy-a15-screen-off-clock-setting",
+   "title": "갤럭시 A15 꺼진 화면 시계, AOD 없을 때 대신 켜는 2가지",
+   "impr": 18,
    "clicks": 0,
    "ctr": 0.0,
-   "pos": 11.8,
+   "pos": 6.3,
    "top_queries": [
     [
-     "갤럭시 통화 음량 조절",
+     "꺼진 화면 시계 설정",
      1
     ]
    ]
   },
   {
+   "id": 3227,
+   "url": "https://wontheland.com/galaxy-a35-software-update-auto-off-guide",
+   "title": "갤럭시 A35 업데이트 방법, 자동 설치까지 끄는 설정",
+   "impr": 18,
+   "clicks": 0,
+   "ctr": 0.0,
+   "pos": 7.1,
+   "top_queries": []
+  },
+  {
    "id": 3127,
    "url": "https://wontheland.com/senior-smartphone-google-account-main-setting",
    "title": "구글 계정이 여러 개일 때, 스마트폰 주 계정 정하는 법",
-   "impr": 16,
+   "impr": 18,
    "clicks": 0,
    "ctr": 0.0,
    "pos": 8.2,
@@ -190,23 +238,13 @@
    ]
   },
   {
-   "id": 3227,
-   "url": "https://wontheland.com/galaxy-a35-software-update-auto-off-guide",
-   "title": "갤럭시 A35 업데이트 방법, 자동 설치까지 끄는 설정",
-   "impr": 15,
-   "clicks": 0,
-   "ctr": 0.0,
-   "pos": 7.4,
-   "top_queries": []
-  },
-  {
    "id": 3526,
    "url": "https://wontheland.com/mobile-id-card-issuance-senior-guide",
    "title": "모바일 주민등록증 발급 방법, 5분 만에 끝내는 실물 확인 3단계",
-   "impr": 14,
+   "impr": 16,
    "clicks": 1,
-   "ctr": 0.0714,
-   "pos": 23.4,
+   "ctr": 0.0625,
+   "pos": 22.2,
    "top_queries": [
     [
      "모바일 신분증 발급 방법",
@@ -223,25 +261,10 @@
    ]
   },
   {
-   "id": 3490,
-   "url": "https://wontheland.com/galaxy-a15-screen-off-clock-setting",
-   "title": "갤럭시 A15 꺼진 화면 시계, AOD 없을 때 대신 켜는 2가지",
-   "impr": 14,
-   "clicks": 0,
-   "ctr": 0.0,
-   "pos": 5.1,
-   "top_queries": [
-    [
-     "꺼진 화면 시계 설정",
-     1
-    ]
-   ]
-  },
-  {
    "id": 3651,
    "url": "https://wontheland.com/iphone-13-passcode-reset-without-data-loss",
    "title": "아이폰 비밀번호 분실 초기화, 사진을 지키려면 먼저 확인할 백업과 순서",
-   "impr": 12,
+   "impr": 15,
    "clicks": 0,
    "ctr": 0.0,
    "pos": 12.6,
@@ -249,16 +272,37 @@
     [
      "아이폰 비밀번호 계속 틀리면 초기화",
      1
+    ],
+    [
+     "아이폰 비번 분실 초기화",
+     1
+    ]
+   ],
+   "action": "qa",
+   "missing": [
+    [
+     "아이폰 비번 분실 초기화",
+     1
     ]
    ]
+  },
+  {
+   "id": 3442,
+   "url": "https://wontheland.com/galaxy-quantum-lock-reset-guide",
+   "title": "갤럭시 퀀텀 화면잠김 초기화 방법, 데이터 백업 여부부터 확인",
+   "impr": 13,
+   "clicks": 2,
+   "ctr": 0.1538,
+   "pos": 7.7,
+   "top_queries": []
   },
   {
    "id": 3174,
    "url": "https://wontheland.com/galaxy-a35-photo-transfer-senior",
    "title": "갤럭시 사진을 컴퓨터로 옮길 때, 유선·무선 차이와 쉬운 3단계",
-   "impr": 11,
+   "impr": 12,
    "clicks": 1,
-   "ctr": 0.0909,
+   "ctr": 0.0833,
    "pos": 6.2,
    "top_queries": []
   },
@@ -266,10 +310,10 @@
    "id": 2580,
    "url": "https://wontheland.com/senior-pass-app-installation-guide",
    "title": "PASS 앱 설치, 혼자서도 끝까지 하는 방법",
-   "impr": 11,
+   "impr": 12,
    "clicks": 0,
    "ctr": 0.0,
-   "pos": 9.8,
+   "pos": 9.5,
    "top_queries": [
     [
      "패스 앱 설치",
@@ -316,16 +360,6 @@
      2
     ]
    ]
-  },
-  {
-   "id": 3442,
-   "url": "https://wontheland.com/galaxy-quantum-lock-reset-guide",
-   "title": "갤럭시 퀀텀 화면잠김 초기화 방법, 데이터 백업 여부부터 확인",
-   "impr": 8,
-   "clicks": 0,
-   "ctr": 0.0,
-   "pos": 8,
-   "top_queries": []
   },
   {
    "id": 3472,
@@ -406,6 +440,16 @@
    ]
   },
   {
+   "id": 2663,
+   "url": "https://wontheland.com/2026-september-senior-data-usage-check",
+   "title": "휴대폰 데이터 사용량, 걱정 없이 확인하는 방법",
+   "impr": 2,
+   "clicks": 0,
+   "ctr": 0.0,
+   "pos": 3.5,
+   "top_queries": []
+  },
+  {
    "id": 2638,
    "url": "https://wontheland.com/senior-digital-kiosk-order-2026",
    "title": "카페 키오스크 주문, 당황하지 않고 3단계로 성공합니다",
@@ -413,16 +457,6 @@
    "clicks": 0,
    "ctr": 0.0,
    "pos": 14.5,
-   "top_queries": []
-  },
-  {
-   "id": 2663,
-   "url": "https://wontheland.com/2026-september-senior-data-usage-check",
-   "title": "휴대폰 데이터 사용량, 걱정 없이 확인하는 방법",
-   "impr": 1,
-   "clicks": 0,
-   "ctr": 0.0,
-   "pos": 3,
    "top_queries": []
   }
  ],
@@ -437,7 +471,7 @@
    "id": 3458,
    "url": "https://wontheland.com/iphone-13-ringtone-change-guide",
    "title": "아이폰 13 벨소리 바꾸는 법, 설정에서 3단계로 끝내기",
-   "age": 29
+   "age": 30
   },
   {
    "id": 3456,
@@ -449,7 +483,7 @@
    "id": 3444,
    "url": "https://wontheland.com/iphone-13-kakao-alarm-fix-3-ways",
    "title": "아이폰 13 카톡 알림 안옴, 알림 설정 3곳 확인하기",
-   "age": 30
+   "age": 31
   },
   {
    "id": 3430,
@@ -461,25 +495,25 @@
    "id": 3246,
    "url": "https://wontheland.com/galaxy-s24-usb-notification-error-fix",
    "title": "갤럭시 S24 USB 알림 계속 뜰 때 충전 오류 해결하는 확인 방법",
-   "age": 32
+   "age": 33
   },
   {
    "id": 3243,
    "url": "https://wontheland.com/galaxy-s24-phone-call-error-network-reset",
    "title": "갤럭시 S24 전화 안됨·끊김, 모바일 네트워크 설정 초기화 순서",
-   "age": 33
+   "age": 34
   },
   {
    "id": 3134,
    "url": "https://wontheland.com/senior-low-cost-phone-usim-change",
    "title": "알뜰폰 유심 교체 후 등록하는 법, 새 휴대폰에 혼자서 3단계로",
-   "age": 47
+   "age": 48
   },
   {
    "id": 3116,
    "url": "https://wontheland.com/senior-kakaotalk-videocall-troubleshooting",
    "title": "카톡 영상통화 안될 때 방법, 화면 안 나옴·끊김부터 확인할 설정",
-   "age": 49
+   "age": 50
   },
   {
    "id": 3107,
@@ -503,25 +537,25 @@
    "id": 2725,
    "url": "https://wontheland.com/2026-november-senior-smartphone-app-management",
    "title": "안 쓰는 앱 숨기거나 삭제하는 가장 쉬운 방법",
-   "age": 57
+   "age": 58
   },
   {
    "id": 2706,
    "url": "https://wontheland.com/senior-smartphone-photo-tips",
    "title": "핸드폰 사진이 흔들릴 때, 선명하게 찍는 방법",
-   "age": 60
+   "age": 61
   },
   {
    "id": 2682,
    "url": "https://wontheland.com/smart-phone-dark-screen-solution-2026-10",
    "title": "핸드폰 화면이 갑자기 어두워졌을 때, 밝기보다 먼저 볼 설정",
-   "age": 64
+   "age": 65
   },
   {
    "id": 2646,
    "url": "https://wontheland.com/senior-smartphone-document-pdf-send-method",
    "title": "핸드폰으로 서류 PDF 보내는 방법",
-   "age": 69
+   "age": 70
   },
   {
    "id": 2640,
@@ -533,13 +567,13 @@
    "id": 2620,
    "url": "https://wontheland.com/senior-smartphone-notification-important-call-setting",
    "title": "중요한 전화만 울리게 하는 설정, 방해금지 모드 활용법",
-   "age": 72
+   "age": 73
   },
   {
    "id": 2602,
    "url": "https://wontheland.com/senior-express-bus-app-destination-check-2026",
    "title": "고속버스 예매 앱으로 표 끊고 목적지까지 확인하는 순서",
-   "age": 75
+   "age": 76
   },
   {
    "id": 2596,
@@ -549,10 +583,69 @@
   }
  ],
  "gaps": [],
- "acted": [],
+ "acted": [
+  {
+   "post_id": 3528,
+   "url": "https://wontheland.com/galaxy-s24-call-volume-boost-guide",
+   "type": "qa",
+   "at": "2026-12-06T11:55",
+   "before": {
+    "impr": 27,
+    "clicks": 0,
+    "ctr": 0.0,
+    "pos": 15.3
+   },
+   "queries": [
+    [
+     "갤럭시 통화 소리 안 들림",
+     1
+    ],
+    [
+     "갤럭시 통화 소리 작음 디시",
+     1
+    ],
+    [
+     "갤럭시 통화 음량 조절",
+     1
+    ],
+    [
+     "갤럭시 통화 음량 증폭",
+     1
+    ]
+   ],
+   "added_qa": [
+    "갤럭시 통화 소리 작음 디시"
+   ]
+  },
+  {
+   "post_id": 3651,
+   "url": "https://wontheland.com/iphone-13-passcode-reset-without-data-loss",
+   "type": "qa",
+   "at": "2026-12-06T11:55",
+   "before": {
+    "impr": 15,
+    "clicks": 0,
+    "ctr": 0.0,
+    "pos": 12.6
+   },
+   "queries": [
+    [
+     "아이폰 비밀번호 계속 틀리면 초기화",
+     1
+    ],
+    [
+     "아이폰 비번 분실 초기화",
+     1
+    ]
+   ],
+   "added_qa": [
+    "아이폰 비번 분실 초기화"
+   ]
+  }
+ ],
  "evaluated": 0,
  "experiments": {
-  "total": 5,
+  "total": 7,
   "improved": 0,
   "reverted": 0
  }
