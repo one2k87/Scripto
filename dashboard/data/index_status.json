@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-06T11:53:58",
+ "updated_at": "2026-12-06T13:00:06",
  "site": "https://wontheland.com",
  "checked": 27,
  "indexed": 16,
  "ghosts": [],
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-06T11:50:20\",\"link\":\"https:\\/\\/wontheland.com\\/iphone13-screen-freeze-force-restart\\/\"},{\"modified"
+  "body_head": "[{\"modified\":\"2026-12-06T11:55:37\",\"link\":\"https:\\/\\/wontheland.com\\/iphone-13-passcode-reset-without-data-loss\\/\"},{\"mo"
  },
  "posts_n": 30,
  "results": [
@@ -17,9 +17,21 @@
    "lastCrawl": "2026-12-04"
   },
   {
+   "url": "https://wontheland.com/iphone-13-passcode-reset-without-data-loss/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-12-03"
+  },
+  {
+   "url": "https://wontheland.com/galaxy-s24-call-volume-boost-guide/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-12-04"
+  },
+  {
    "url": "https://wontheland.com/iphone13-screen-freeze-force-restart/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -45,12 +57,6 @@
    "verdict": "NEUTRAL",
    "state": "Discovered - currently not indexed",
    "lastCrawl": ""
-  },
-  {
-   "url": "https://wontheland.com/iphone-13-passcode-reset-without-data-loss/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-12-03"
   },
   {
    "url": "https://wontheland.com/galaxy-quantum4-update-freeze-fix/",
@@ -91,7 +97,7 @@
   {
    "url": "https://wontheland.com/galaxy-s24-phone-call-error-network-reset/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -139,7 +145,7 @@
   {
    "url": "https://wontheland.com/iphone-call-drop-remote-fix-senior/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -165,12 +171,6 @@
    "verdict": "NEUTRAL",
    "state": "Crawled - currently not indexed",
    "lastCrawl": "2026-11-28"
-  },
-  {
-   "url": "https://wontheland.com/galaxy-s24-call-volume-boost-guide/",
-   "verdict": "PASS",
-   "state": "Submitted and indexed",
-   "lastCrawl": "2026-12-04"
   }
  ],
  "history": [
