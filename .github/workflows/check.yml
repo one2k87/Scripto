@@ -32,8 +32,8 @@ jobs:
           python -m py_compile $(git ls-files '*.py')
           echo "✅ 파이썬 문법 OK"
 
-      - name: config.json JSON 유효성
-        run: python -c "import json; json.load(open('config.json', encoding='utf-8')); print('✅ config.json JSON OK')"
+      - name: config.example.json JSON 유효성
+        run: python -c "import json; json.load(open('config.example.json', encoding='utf-8')); print('✅ config.example.json JSON OK')"   # 2026-12-07: config.json 추적 해제(코드리뷰 #4) → 견본 검사
 
       - name: 대시보드 JS 문법 검사
         run: |
