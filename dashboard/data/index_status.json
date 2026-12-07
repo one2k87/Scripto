@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T12:00:11",
+ "updated_at": "2026-12-07T13:20:34",
  "site": "https://wontheland.com",
  "checked": 30,
  "indexed": 20,
@@ -26,7 +26,7 @@
    "url": "https://wontheland.com/senior-international-call-block/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-24"
+   "lastCrawl": "2026-12-07"
   },
   {
    "url": "https://wontheland.com/senior-pass-app-installation-guide/",
@@ -91,7 +91,7 @@
   {
    "url": "https://wontheland.com/senior-smartphone-photo-tips/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {

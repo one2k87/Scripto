@@ -1,21 +1,21 @@
 {
- "updated_at": "2026-12-07T12:01",
+ "updated_at": "2026-12-07T13:21",
  "window": [
   "2026-11-08",
   "2026-12-05"
  ],
- "pages_with_impr": 44,
- "queries": 72,
- "total_impr": 883,
- "total_clicks": 20,
+ "pages_with_impr": 45,
+ "queries": 77,
+ "total_impr": 930,
+ "total_clicks": 21,
  "plan": [
   {
    "id": 3541,
    "url": "https://wontheland.com/galaxy-s24-battery-replacement-cost-and-checklist",
    "title": "s24 배터리 교체 비용, 무상 수리 조건 2가지와 울트라 모델별 가격",
-   "impr": 291,
+   "impr": 305,
    "clicks": 3,
-   "ctr": 0.0103,
+   "ctr": 0.0098,
    "pos": 8.6,
    "top_queries": [
     [
@@ -24,7 +24,7 @@
     ],
     [
      "갤럭시 s24 배터리 교체 비용",
-     14
+     15
     ],
     [
      "갤럭시s24 배터리 교체비용",
@@ -36,7 +36,7 @@
     ],
     [
      "갤럭시 s24 울트라 배터리 교체 비용",
-     6
+     8
     ]
    ],
    "action": "title"
@@ -45,14 +45,14 @@
    "id": 3514,
    "url": "https://wontheland.com/galaxy-s24-lockscreen-clock-size-setting",
    "title": "갤럭시 잠금화면 시계 크기 조절, S24 설정 3단계로 키우는 법",
-   "impr": 158,
+   "impr": 169,
    "clicks": 7,
-   "ctr": 0.0443,
+   "ctr": 0.0414,
    "pos": 7.0,
    "top_queries": [
     [
      "갤럭시 잠금화면 시계 크기",
-     12
+     13
     ],
     [
      "잠금화면 시계 크기",
@@ -65,6 +65,10 @@
     [
      "갤럭시 잠금화면 시계 늘어남",
      3
+    ],
+    [
+     "갤럭시 잠금 화면 시계",
+     1
     ]
    ]
   },
@@ -72,9 +76,9 @@
    "id": 3539,
    "url": "https://wontheland.com/galaxy-s24-screen-capture-button-guide",
    "title": "갤럭시 S24 화면 캡쳐 방법, 버튼·손날·스크롤 캡처 3가지",
-   "impr": 56,
+   "impr": 57,
    "clicks": 2,
-   "ctr": 0.0357,
+   "ctr": 0.0351,
    "pos": 8.9,
    "top_queries": [
     [
@@ -94,14 +98,14 @@
    "id": 2612,
    "url": "https://wontheland.com/senior-smartphone-google-account-password-reset",
    "title": "구글 계정 비밀번호를 잊었을 때, 상황별 가장 쉬운 찾기 절차",
-   "impr": 28,
+   "impr": 31,
    "clicks": 2,
-   "ctr": 0.0714,
-   "pos": 18.2,
+   "ctr": 0.0645,
+   "pos": 18.6,
    "top_queries": [
     [
      "구글 비밀번호 찾기",
-     4
+     5
     ],
     [
      "구글 비밀번호 찾기 디시",
@@ -140,10 +144,10 @@
    "id": 3528,
    "url": "https://wontheland.com/galaxy-s24-call-volume-boost-guide",
    "title": "갤럭시 통화 소리 작음, 측면 버튼으로 안 커질 때 확인할 설정 3가지",
-   "impr": 27,
+   "impr": 28,
    "clicks": 0,
    "ctr": 0.0,
-   "pos": 15.3,
+   "pos": 15.0,
    "top_queries": [
     [
      "갤럭시 통화 소리 안 들림",
@@ -194,13 +198,43 @@
    "id": 3490,
    "url": "https://wontheland.com/galaxy-a15-screen-off-clock-setting",
    "title": "갤럭시 A15 꺼진 화면 시계, AOD 없을 때 대신 켜는 2가지",
-   "impr": 18,
+   "impr": 19,
    "clicks": 0,
    "ctr": 0.0,
-   "pos": 6.3,
+   "pos": 6.1,
    "top_queries": [
     [
      "꺼진 화면 시계 설정",
+     1
+    ]
+   ]
+  },
+  {
+   "id": 3651,
+   "url": "https://wontheland.com/iphone-13-passcode-reset-without-data-loss",
+   "title": "아이폰 비밀번호 분실 초기화, 사진을 지키려면 먼저 확인할 백업과 순서",
+   "impr": 18,
+   "clicks": 0,
+   "ctr": 0.0,
+   "pos": 11.9,
+   "top_queries": [
+    [
+     "아이폰 비밀번호 계속 틀리면 초기화",
+     1
+    ],
+    [
+     "아이폰 비밀번호 분실 초기화",
+     1
+    ],
+    [
+     "아이폰 비번 분실 초기화",
+     1
+    ]
+   ],
+   "action": "qa",
+   "missing": [
+    [
+     "아이폰 비번 분실 초기화",
      1
     ]
    ]
@@ -241,14 +275,14 @@
    "id": 3526,
    "url": "https://wontheland.com/mobile-id-card-issuance-senior-guide",
    "title": "모바일 주민등록증 발급 방법, 5분 만에 끝내는 실물 확인 3단계",
-   "impr": 16,
+   "impr": 17,
    "clicks": 1,
-   "ctr": 0.0625,
-   "pos": 22.2,
+   "ctr": 0.0588,
+   "pos": 23.5,
    "top_queries": [
     [
      "모바일 신분증 발급 방법",
-     2
+     3
     ],
     [
      "모바일 주민등록증 발급",
@@ -261,56 +295,30 @@
    ]
   },
   {
-   "id": 3651,
-   "url": "https://wontheland.com/iphone-13-passcode-reset-without-data-loss",
-   "title": "아이폰 비밀번호 분실 초기화, 사진을 지키려면 먼저 확인할 백업과 순서",
-   "impr": 15,
-   "clicks": 0,
-   "ctr": 0.0,
-   "pos": 12.6,
-   "top_queries": [
-    [
-     "아이폰 비밀번호 계속 틀리면 초기화",
-     1
-    ],
-    [
-     "아이폰 비번 분실 초기화",
-     1
-    ]
-   ],
-   "action": "qa",
-   "missing": [
-    [
-     "아이폰 비번 분실 초기화",
-     1
-    ]
-   ]
-  },
-  {
    "id": 3442,
    "url": "https://wontheland.com/galaxy-quantum-lock-reset-guide",
    "title": "갤럭시 퀀텀 화면잠김 초기화 방법, 데이터 백업 여부부터 확인",
-   "impr": 13,
+   "impr": 14,
    "clicks": 2,
-   "ctr": 0.1538,
-   "pos": 7.7,
+   "ctr": 0.1429,
+   "pos": 7.2,
    "top_queries": []
   },
   {
    "id": 3174,
    "url": "https://wontheland.com/galaxy-a35-photo-transfer-senior",
    "title": "갤럭시 사진을 컴퓨터로 옮길 때, 유선·무선 차이와 쉬운 3단계",
-   "impr": 12,
+   "impr": 13,
    "clicks": 1,
-   "ctr": 0.0833,
-   "pos": 6.2,
+   "ctr": 0.0769,
+   "pos": 6.4,
    "top_queries": []
   },
   {
    "id": 2580,
    "url": "https://wontheland.com/senior-pass-app-installation-guide",
    "title": "PASS 앱 설치, 혼자서도 끝까지 하는 방법",
-   "impr": 12,
+   "impr": 13,
    "clicks": 0,
    "ctr": 0.0,
    "pos": 9.5,
@@ -325,10 +333,10 @@
    "id": 3640,
    "url": "https://wontheland.com/iphone13-call-reception-error-senior-guide",
    "title": "아이폰13 전화 수신 오류, 무작정 초기화하면 사진 다 날아갑니다",
-   "impr": 10,
+   "impr": 12,
    "clicks": 0,
    "ctr": 0.0,
-   "pos": 10.9,
+   "pos": 10,
    "top_queries": [
     [
      "아이폰 전화 수신 안됨",
@@ -388,10 +396,10 @@
    "id": 3187,
    "url": "https://wontheland.com/galaxy-a35-overheat-settings-2026-10",
    "title": "갤럭시 A35 업데이트 후 발열이 심할 때, 이 설정부터 점검하세요",
-   "impr": 5,
+   "impr": 6,
    "clicks": 1,
-   "ctr": 0.2,
-   "pos": 5.2,
+   "ctr": 0.1667,
+   "pos": 4.8,
    "top_queries": []
   },
   {
@@ -413,6 +421,25 @@
    "ctr": 0.0,
    "pos": 9,
    "top_queries": []
+  },
+  {
+   "id": 3798,
+   "url": "https://wontheland.com/google-account-recovery-verification-guide",
+   "title": "구글 비밀번호 찾기 인증번호 막혔을 때, 계정 복구 화면에서 할 순서",
+   "impr": 2,
+   "clicks": 0,
+   "ctr": 0.0,
+   "pos": 50.5,
+   "top_queries": [
+    [
+     "구글 비밀번호 찾기",
+     1
+    ],
+    [
+     "지메일 비밀번호 찾기",
+     1
+    ]
+   ]
   },
   {
    "id": 3151,
@@ -471,7 +498,7 @@
    "id": 3470,
    "url": "https://wontheland.com/iphone-13-wifi-fix",
    "title": "아이폰 13 와이파이 연결 안됨, 순서대로 확인할 해결 방법 3가지",
-   "age": 30
+   "age": 31
   },
   {
    "id": 3458,
@@ -483,7 +510,7 @@
    "id": 3456,
    "url": "https://wontheland.com/iphone-15-data-error-senior-guide",
    "title": "아이폰 15 데이터 안됨 증상, 무작정 통신사 전화부터 하면 안 되는 이유",
-   "age": 31
+   "age": 32
   },
   {
    "id": 3444,
@@ -495,7 +522,7 @@
    "id": 3430,
    "url": "https://wontheland.com/galaxy-folder-phone-kakaotalk-install",
    "title": "폴더폰에서 카톡이 사라질까 봐 걱정되시나요, 갤럭시 폴더폰 카톡 설치와 연동하는 실전 순서",
-   "age": 33
+   "age": 34
   },
   {
    "id": 3246,
@@ -525,7 +552,7 @@
    "id": 3107,
    "url": "https://wontheland.com/senior-smartphone-photo-backup-google-naver-2026",
    "title": "구글 포토 vs 네이버 MYBOX, 스마트폰 사진 백업 어디가 나을까",
-   "age": 51
+   "age": 52
   },
   {
    "id": 2965,
@@ -537,7 +564,7 @@
    "id": 2739,
    "url": "https://wontheland.com/senior-smartphone-joint-certificate-2026-11",
    "title": "스마트폰으로 공동인증서 발급, 더 간편해진 방법",
-   "age": 58
+   "age": 59
   },
   {
    "id": 2725,
@@ -567,7 +594,7 @@
    "id": 2640,
    "url": "https://wontheland.com/smartphone-photo-google-photos-backup-senior",
    "title": "스마트폰 사진, 구글 포토에 자동 백업하는 방법",
-   "age": 71
+   "age": 72
   },
   {
    "id": 2620,
@@ -585,10 +612,12 @@
    "id": 2596,
    "url": "https://wontheland.com/senior-train-ticket-app-reservation",
    "title": "기차표 예매 앱, 도움 없이 혼자 예매하는 방법",
-   "age": 77
+   "age": 78
   }
  ],
- "gaps": [],
+ "gaps": [
+  "모바일 신분증 발급 방법"
+ ],
  "acted": [],
  "evaluated": 0,
  "experiments": {
