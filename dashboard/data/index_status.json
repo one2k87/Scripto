@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:25:15",
+ "updated_at": "2026-12-08T17:16:14",
  "site": "https://wontheland.com",
  "checked": 30,
  "indexed": 20,
@@ -19,13 +19,13 @@
   {
    "url": "https://wontheland.com/transfer-iphone-se-photos-to-pc/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://wontheland.com/iphone-15-force-restart-senior-guide/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {

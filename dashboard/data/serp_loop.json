@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:26",
+ "updated_at": "2026-12-08T17:17",
  "window": [
   "2026-11-09",
   "2026-12-06"
@@ -532,7 +532,7 @@
    "id": 3444,
    "url": "https://wontheland.com/iphone-13-kakao-alarm-fix-3-ways",
    "title": "아이폰 13 카톡 알림 안옴, 알림 설정 3곳 확인하기",
-   "age": 33
+   "age": 34
   },
   {
    "id": 3430,
@@ -635,7 +635,7 @@
   "모바일 신분증 발급 방법"
  ],
  "acted": [],
- "evaluated": 1,
+ "evaluated": 0,
  "experiments": {
   "total": 7,
   "improved": 0,
