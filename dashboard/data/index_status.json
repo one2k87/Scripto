@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T15:17:02",
+ "updated_at": "2026-12-09T16:45:06",
  "site": "https://wontheland.com",
  "checked": 30,
  "indexed": 20,
@@ -19,7 +19,7 @@
   {
    "url": "https://wontheland.com/galaxy-a15-lock-screen-unlock-settings/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -175,13 +175,13 @@
   {
    "url": "https://wontheland.com/galaxy-s24-usb-notification-error-fix/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://wontheland.com/galaxy-folder-phone-kakaotalk-install/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {

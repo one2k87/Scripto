@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T15:17",
+ "updated_at": "2026-12-09T16:46",
  "window": [
   "2026-11-10",
   "2026-12-07"
@@ -646,7 +646,7 @@
   "모바일 신분증 발급 방법"
  ],
  "acted": [],
- "evaluated": 1,
+ "evaluated": 0,
  "experiments": {
   "total": 7,
   "improved": 0,
