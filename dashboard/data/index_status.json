@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-08T17:16:14",
+ "updated_at": "2026-12-09T15:17:02",
  "site": "https://wontheland.com",
  "checked": 30,
  "indexed": 20,
  "ghosts": [],
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-08T16:21:06\",\"link\":\"https:\\/\\/wontheland.com\\/transfer-iphone-se-photos-to-pc\\/\"},{\"modified\":\"20"
+  "body_head": "[{\"modified\":\"2026-12-09T15:12:55\",\"link\":\"https:\\/\\/wontheland.com\\/galaxy-a15-lock-screen-unlock-settings\\/\"},{\"modifi"
  },
  "posts_n": 30,
  "results": [
@@ -17,6 +17,12 @@
    "lastCrawl": "2026-12-06"
   },
   {
+   "url": "https://wontheland.com/galaxy-a15-lock-screen-unlock-settings/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
    "url": "https://wontheland.com/transfer-iphone-se-photos-to-pc/",
    "verdict": "NEUTRAL",
    "state": "Discovered - currently not indexed",
@@ -25,7 +31,7 @@
   {
    "url": "https://wontheland.com/iphone-15-force-restart-senior-guide/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -169,13 +175,13 @@
   {
    "url": "https://wontheland.com/galaxy-s24-usb-notification-error-fix/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://wontheland.com/galaxy-folder-phone-kakaotalk-install/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -183,21 +189,9 @@
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-12-02"
-  },
-  {
-   "url": "https://wontheland.com/iphone-13-kakao-alarm-fix-3-ways/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
   }
  ],
  "history": [
-  {
-   "d": "2026-11-24",
-   "posts": 30,
-   "indexed": 23,
-   "checked": 30
-  },
   {
    "d": "2026-11-25",
    "posts": 30,
@@ -272,6 +266,12 @@
   },
   {
    "d": "2026-12-08",
+   "posts": 30,
+   "indexed": 20,
+   "checked": 30
+  },
+  {
+   "d": "2026-12-09",
    "posts": 30,
    "indexed": 20,
    "checked": 30
