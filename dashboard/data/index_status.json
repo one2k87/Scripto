@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T19:04:43",
+ "updated_at": "2026-12-10T20:21:17",
  "site": "https://wontheland.com",
  "checked": 30,
  "indexed": 19,
@@ -25,7 +25,7 @@
   {
    "url": "https://wontheland.com/galaxy-a15-lock-screen-unlock-settings/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
