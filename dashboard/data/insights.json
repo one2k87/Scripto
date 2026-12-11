@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "search_console": {
     "queries": [
       {
         "query": "갤럭시 s24 울트라 배터리 교체 비용",
         "clicks": 1,
-        "impressions": 13
+        "impressions": 15
       },
       {
         "query": "갤럭시 잠금화면 시계 크기",
         "clicks": 1,
-        "impressions": 17
+        "impressions": 18
       },
       {
         "query": "구글 비밀번호 잊어버림",
@@ -57,27 +57,27 @@
       {
         "page": "https://wontheland.com/galaxy-s24-lockscreen-clock-size-setting/",
         "clicks": 7,
-        "impressions": 196
+        "impressions": 205
       },
       {
         "page": "https://wontheland.com/galaxy-s24-battery-replacement-cost-and-checklist/",
         "clicks": 4,
-        "impressions": 402
+        "impressions": 426
       },
       {
         "page": "https://wontheland.com/galaxy-quantum-lock-reset-guide/",
         "clicks": 2,
-        "impressions": 16
+        "impressions": 17
       },
       {
         "page": "https://wontheland.com/galaxy-s24-screen-capture-button-guide/",
         "clicks": 2,
-        "impressions": 71
+        "impressions": 73
       },
       {
         "page": "https://wontheland.com/senior-smartphone-google-account-password-reset/",
         "clicks": 2,
-        "impressions": 35
+        "impressions": 36
       },
       {
         "page": "https://wontheland.com/?p=2612",
@@ -97,12 +97,12 @@
       {
         "page": "https://wontheland.com/galaxy-s24-ringtone-notification-volume-settings/",
         "clicks": 1,
-        "impressions": 13
+        "impressions": 14
       },
       {
-        "page": "https://wontheland.com/iphone-13-passcode-reset-without-data-loss/",
+        "page": "https://wontheland.com/galaxy-s24-wifi-disconnect-network-reset/",
         "clicks": 1,
-        "impressions": 32
+        "impressions": 29
       }
     ]
   },
@@ -110,18 +110,23 @@
     "top_pages": [
       {
         "title": "휴대폰 터치 먹통일 때, 갑자기 안 되는 터치 먼저 확인할 것과 해결 순서 - 원더랜드 블로그",
-        "views": 71,
-        "users": 62
+        "views": 72,
+        "users": 63
       },
       {
         "title": "카톡 영상통화 안될 때 방법, 화면 안 나옴·끊김부터 확인할 설정 - 원더랜드 블로그",
-        "views": 58,
-        "users": 54
+        "views": 60,
+        "users": 56
       },
       {
         "title": "중요한 전화만 울리게 하는 설정, 방해금지 모드 활용법 - 원더랜드 블로그",
-        "views": 44,
-        "users": 38
+        "views": 48,
+        "users": 41
+      },
+      {
+        "title": "알뜰폰 유심 교체 후 등록하는 법, 새 휴대폰에 혼자서 3단계로 - 원더랜드 블로그",
+        "views": 47,
+        "users": 43
       },
       {
         "title": "국제전화 차단 방법, 해외 번호 전화가 자꾸 올 때 갤럭시에서 한 번에 막기 - 원더랜드 블로그",
@@ -129,29 +134,24 @@
         "users": 37
       },
       {
-        "title": "알뜰폰 유심 교체 후 등록하는 법, 새 휴대폰에 혼자서 3단계로 - 원더랜드 블로그",
-        "views": 42,
-        "users": 40
-      },
-      {
-        "title": "핸드폰 화면이 갑자기 어두워졌을 때, 밝기보다 먼저 볼 설정 - 원더랜드 블로그",
-        "views": 34,
-        "users": 30
-      },
-      {
         "title": "갤럭시 S24 벨소리 알림 음량 따로 조절, 전화는 크게·알림은 작게 - 원더랜드 블로그",
-        "views": 32,
-        "users": 31
+        "views": 37,
+        "users": 36
       },
       {
         "title": "국제전화 받으면 어떻게 되나요? 모르는 해외 번호 대처와 갤럭시 차단 방법 - 원더랜드 블로그",
-        "views": 28,
-        "users": 28
+        "views": 37,
+        "users": 37
+      },
+      {
+        "title": "핸드폰 화면이 갑자기 어두워졌을 때, 밝기보다 먼저 볼 설정 - 원더랜드 블로그",
+        "views": 29,
+        "users": 25
       },
       {
         "title": "카톡 영상통화가 안 될 때, 재시도보다 먼저 확인할 것 - 원더랜드 블로그",
-        "views": 28,
-        "users": 27
+        "views": 27,
+        "users": 26
       },
       {
         "title": "갤럭시 S24 벨소리와 알림 소리, 똑같이 키우면 안 되는 이유 - 원더랜드 블로그",

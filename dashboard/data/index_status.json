@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-10T20:21:17",
+ "updated_at": "2026-12-11T20:17:08",
  "site": "https://wontheland.com",
  "checked": 30,
  "indexed": 19,
  "ghosts": [],
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-10T19:00:38\",\"link\":\"https:\\/\\/wontheland.com\\/galaxy-lock-screen-clock-size-adjustment\\/\"},{\"modi"
+  "body_head": "[{\"modified\":\"2026-12-11T20:12:58\",\"link\":\"https:\\/\\/wontheland.com\\/mobile-id-issuance-preparation-parents\\/\"},{\"modifi"
  },
  "posts_n": 30,
  "results": [
@@ -17,21 +17,27 @@
    "lastCrawl": "2026-12-06"
   },
   {
-   "url": "https://wontheland.com/galaxy-lock-screen-clock-size-adjustment/",
+   "url": "https://wontheland.com/mobile-id-issuance-preparation-parents/",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
-   "url": "https://wontheland.com/galaxy-a15-lock-screen-unlock-settings/",
+   "url": "https://wontheland.com/galaxy-lock-screen-clock-size-adjustment/",
    "verdict": "NEUTRAL",
    "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
-   "url": "https://wontheland.com/transfer-iphone-se-photos-to-pc/",
+   "url": "https://wontheland.com/galaxy-a15-lock-screen-unlock-settings/",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
+   "url": "https://wontheland.com/transfer-iphone-se-photos-to-pc/",
+   "verdict": "NEUTRAL",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -183,21 +189,9 @@
    "verdict": "NEUTRAL",
    "state": "Discovered - currently not indexed",
    "lastCrawl": ""
-  },
-  {
-   "url": "https://wontheland.com/galaxy-folder-phone-kakaotalk-install/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
   }
  ],
  "history": [
-  {
-   "d": "2026-11-26",
-   "posts": 30,
-   "indexed": 22,
-   "checked": 30
-  },
   {
    "d": "2026-11-27",
    "posts": 30,
@@ -272,6 +266,12 @@
   },
   {
    "d": "2026-12-10",
+   "posts": 30,
+   "indexed": 19,
+   "checked": 30
+  },
+  {
+   "d": "2026-12-11",
    "posts": 30,
    "indexed": 19,
    "checked": 30

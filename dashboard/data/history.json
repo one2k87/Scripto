@@ -2222,6 +2222,19 @@
       "intent": "evergreen",
       "date": "2026-12-10",
       "series_id": ""
+    },
+    {
+      "title": "모바일 신분증 발급 준비물 대리 신청 막힐 때 1번 창구 가기 전 챙길 서류",
+      "slug": "mobile-id-issuance-preparation-parents",
+      "url": "https://wontheland.com/mobile-id-issuance-preparation-parents/",
+      "post_id": 3880,
+      "status": "게시됨",
+      "kind": "long",
+      "keyword": "부모님 명의 모바일 신분증 발급 방법과 주민센터 방문 시 필수 준비물 차이",
+      "category": "시니어 디지털",
+      "intent": "evergreen",
+      "date": "2026-12-11",
+      "series_id": ""
     }
   ],
   "rebased_at": "2026-09-07T13:39:30"

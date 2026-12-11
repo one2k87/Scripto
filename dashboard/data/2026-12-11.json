@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-11T20:13:07",
+  "categories": [
+    "시니어 디지털"
+  ],
+  "auto_publish": true,
+  "per_category": {
+    "시니어 디지털": 1
+  },
+  "total_all": 172,
+  "articles": [
+    {
+      "keyword": "부모님 명의 모바일 신분증 발급 방법과 주민센터 방문 시 필수 준비물 차이",
+      "kind": "long",
+      "lang": "ko",
+      "category": "시니어 디지털",
+      "title": "모바일 신분증 발급 준비물 대리 신청 막힐 때 1번 창구 가기 전 챙길 서류",
+      "meta": "부모님 명의 모바일 신분증 발급 방법과 주민센터 방문 시 필수 준비물 차이를 정리했습니다. 대리 발급 불가 조건과 본인인증 오류 시 필요한 서류를 2026년 12월 행정안전부 기준 절차로 확인해 보세요.",
+      "slug": "mobile-id-issuance-preparation-parents",
+      "focus_keyword": "모바일 신분증 발급 준비물",
+      "tags": [
+        "모바일신분증",
+        "모바일신분증준비물",
+        "주민센터신분증",
+        "부모님스마트폰",
+        "시니어디지털"
+      ],
+      "faqs": [
+        {
+          "question": "자녀가 위임장과 가족관계증명서를 들고 가면 부모님 모바일 신분증을 대신 받아올 수 있나요?",
+          "answer": "불가능합니다. 모바일 신분증은 개인 식별 장치로 취급되어 위임장을 지참한 법정대리인이나 가족이라도 대리 수령 및 대리 기기 등록이 법적으로 차단되어 있습니다."
+        },
+        {
+          "question": "부모님 알뜰폰 통신사 명의가 자녀 이름으로 되어 있으면 앱에서 발급이 안 되나요?",
+          "answer": "발급되지 않습니다. 모바일 신분증 앱의 통신사 본인확인 단계에서 주민등록번호 불일치로 차단되므로, 통신사 명의를 부모님 본인으로 변경하거나 주민센터 현장 발급을 선택해야 합니다."
+        },
+        {
+          "question": "주민센터에서 QR코드로 발급받은 모바일 신분증은 영구적으로 쓸 수 있나요?",
+          "answer": "영구적이지 않습니다. 일회성 QR 발급 방식은 유효기간이 3년이며, 스마트폰 기기를 바꾸거나 앱을 삭제하면 주민센터를 다시 방문해 QR코드를 재부여받아야 합니다."
+        },
+        {
+          "question": "집에서 스마트폰 뒤에 IC 주민등록증을 대도 인식이 안 될 때는 어떻게 하나요?",
+          "answer": "스마트폰 설정에서 NFC 모드를 '기본 모드'로 켜고, 두꺼운 폰 케이스나 카드 지갑을 벗긴 뒤 칩 위치(갤럭시 카툭튀 옆, 아이폰 상단)에 3초 이상 밀착해야 인식이 진행됩니다."
+        },
+        {
+          "question": "모바일 신분증 발급 수수료는 얼마인가요?",
+          "answer": "2026년 12월 행정안전부 기준, 주민센터 창구에서 1회용 QR코드로 스마트폰에 직접 내려받는 방식은 무료입니다. 다만 향후 재발급이 편한 IC 주민등록증으로 교체할 때는 5,000원의 발급 수수료가 듭니다."
+        }
+      ],
+      "html": "<p class=\"hook\" style=\"font-size:17px;font-weight:600\">단말기 명의와 주민등록 명의가 다르면 비대면 발급이 즉시 중단되므로 주민센터 방문 발급으로 전환해야 합니다.</p><p class=\"byline\" style=\"font-size:12px;color:#98a2b3;margin:2px 0 12px\">✍️ 이음 · 정리일 2026-12-11</p><p>부모님 명의 모바일 신분증 발급 방법과 주민센터 방문 시 필수 준비물 차이는 통신사 본인인증 일치 여부와 방문 목적에 따른 지참물에서 갈립니다. 거동이 불편하신 부모님의 은행 업무나 병원 진료를 돕기 위해 자녀가 스마트폰에 앱을 깔아드리려다 본인확인 화면에서 멈추는 일이 빈번합니다. 통신사 명의나 금융 인증 수단이 부모님 본인으로 맞춰져 있지 않다면 집에서 비대면으로 끝내는 것은 불가능합니다. 헛걸음하지 않으려면 집에서 앱으로 직접 내려받는 방식과 관할 주민센터 창구를 찾는 방식의 준비물 규격을 사전에 명확히 갈라두어야 합니다.</p>\n\n<h2 id=\"sec-1\">집에서 끝낼 수 있는 조건과 통신사 명의 충돌 문제</h2>\n<p>집에서 비대면으로 모바일 신분증을 설치하려면 부모님 명의의 스마트폰 본체, 부모님 본인 명의로 개통된 이동통신 회선, 그리고 IC 칩이 내장된 실물 주민등록증이나 운전면허증이 한자리에 있어야 합니다. 알뜰폰 요금제를 쓰면서 요금 납부 편의를 위해 자녀 명의로 개통해 드린 단말기라면 첫 화면의 통신사 본인인증 단계에서 즉시 튕겨 나옵니다. 이름과 주민등록번호, 휴대폰 명의자가 한 글자라도 다르면 전산망이 일치하지 않는 데이터로 인식해 인증 문자를 발송하지 않습니다.</p>\n<p>단말기 뒤판에 IC 실물 신분증을 접촉해 칩을 읽어내는 과정에서도 오류가 자주 납니다. 스마트폰 뒷면의 NFC 안테나 위치와 신분증 내부 칩 위치가 1cm만 어긋나도 인식 실패 문구가 뜹니다. 케이스를 벗기세요. 두꺼운 가죽 지갑형 케이스를 씌운 채로는 신호가 닿지 않습니다.</p>\n<p><figure style=\"margin:22px 0;text-align:center\"><img src=\"https://wontheland.com/wp-content/uploads/2026/12/img_1796987546965_1.png\" alt=\"거실 소파에 앉은 딸과 어머니가 스마트폰 화면을 함께 보며 신분증 실물을 손에 쥐고 차분하게 확인하는 장면\" loading=\"lazy\" style=\"max-width:100%;height:auto;border-radius:10px\"><figcaption style=\"font-size:13px;color:#98a2b3;margin-top:6px\">거실 소파에 앉은 딸과 어머니가 스마트폰 화면을 함께 보며 신분증 실물을 손에 쥐고 차분하게 확인하는 장면 — AI로 연출한 참고 이미지입니다</figcaption></figure></p>\n<p>더 많은 정보는 아래에서 확인해보세요.</p>\n\n\n<!--orig:v4--><div class=\"orig-tool\" data-mode=\"count\" style=\"margin:22px 0;padding:16px;border:2px solid #c7d2fe;border-radius:12px;background:#f5f7ff\"><p style=\"margin:0 0 10px;font-weight:700\">🧰 정부 앱 발급 전 준비물 체크 <span style=\"font-weight:400;font-size:12px;color:#667085\">— 체크하면 바로 답이 나옵니다</span></p><label style=\"display:block;margin:6px 0;font-size:14px\"><input type=\"checkbox\" data-w=\"1\" style=\"margin-right:8px\">본인 명의 휴대폰이다(가족 명의면 안 됨)</label><label style=\"display:block;margin:6px 0;font-size:14px\"><input type=\"checkbox\" data-w=\"1\" style=\"margin-right:8px\">주민등록증 또는 운전면허증이 손에 있다</label><label style=\"display:block;margin:6px 0;font-size:14px\"><input type=\"checkbox\" data-w=\"1\" style=\"margin-right:8px\">휴대폰에 PASS 또는 은행 앱이 설치돼 있다</label><label style=\"display:block;margin:6px 0;font-size:14px\"><input type=\"checkbox\" data-w=\"1\" style=\"margin-right:8px\">문자 인증번호를 받을 수 있다(수신 차단 아님)</label><label style=\"display:block;margin:6px 0;font-size:14px\"><input type=\"checkbox\" data-w=\"1\" style=\"margin-right:8px\">저장공간이 500MB 이상 남아 있다</label><button type=\"button\" data-act=\"check\" style=\"margin-top:10px;padding:8px 14px;border-radius:8px;border:0;background:#4f46e5;color:#fff;font-weight:600;cursor:pointer\">확인</button><span class=\"m\" data-min=\"all\" style=\"display:none\">✅ 준비 완료 — 보통 5~10분이면 끝납니다.</span><span class=\"m\" data-min=\"rest\" style=\"display:none\">빠진 <b>{rest}가지</b>부터 챙기세요. 특히 <b>본인 명의</b>가 아니면 발급 자체가 안 되니 가장 먼저 확인하세요.</span></div><script>(function(){if(window.__origTool)return;window.__origTool=1;document.addEventListener(\"click\",function(e){var b=e.target.closest(\"[data-act]\");if(!b)return;var r=b.closest(\".orig-tool\");if(!r)return;var act=b.getAttribute(\"data-act\");if(act===\"check\"){var s=0,n=0,t=0;r.querySelectorAll(\"input[type=checkbox]\").forEach(function(i){t++;if(i.checked){s+=parseInt(i.getAttribute(\"data-w\")||\"1\",10);n++;}});var mode=r.getAttribute(\"data-mode\")||\"score\";var best=null,bv=-1;r.querySelectorAll(\".m\").forEach(function(m){var mn=m.getAttribute(\"data-min\");if(mode===\"count\"){if(mn===\"all\"&&n===t){best=m;bv=999;}else if(mn===\"rest\"&&n!==t&&bv===-1){best=m;bv=1;}}else{var v=parseInt(mn,10);if(s>=v&&v>bv){best=m;bv=v;}}});var o=r.querySelector(\".out\");if(o){o.innerHTML=best?best.innerHTML.replace(\"{rest}\",String(t-n)):\"\";}}if(act===\"step\"){var st=parseInt(r.getAttribute(\"data-step\")||\"0\",10);var steps=r.querySelectorAll(\".st\");var q=r.querySelector(\".q\");if(st>=steps.length){r.setAttribute(\"data-step\",\"0\");q.innerHTML=r.getAttribute(\"data-q0\");b.textContent=r.getAttribute(\"data-b0\");return;}q.innerHTML=steps[st].innerHTML;b.textContent=steps[st].getAttribute(\"data-b\");r.setAttribute(\"data-step\",String(st+1));}});})();</script><h2 id=\"sec-2\">위임장 지참 시 대리 발급 가능 여부 실측 검증</h2>\n<p>흔히 헷갈리는 지점이 '자녀가 위임장과 가족관계증명서를 들고 주민센터에 가면 부모님 폰에 모바일 신분증을 대신 심어올 수 있는가' 하는 문제입니다. 결론부터 확인하면 행정안전부 모바일 신분증 운영 규정상 대리 발급은 전면 불가능합니다. 위임장이 있어도 창구에서 스마트폰 기기를 건네받아 대리로 모바일 신분증을 발급해 주지 않습니다. 실물 주민등록증 재발급 신청은 위임장으로 대리 접수가 되지만, 모바일 신분증은 모바일 기기 고유값과 본인 얼굴 대조 데이터를 실시간으로 결합하는 본인 확인 체계이기 때문입니다.</p>\n<p>부모님 스마트폰의 본인 명의 인증이 꼬여 있다면 결국 부모님을 모시고 주민센터를 직접 방문해야 합니다. 거동이 아주 불편하시더라도 창구 카메라를 통한 안면 대조와 본인 확인 지문 날인을 당사자가 직접 거쳐야 발급 처리가 완료됩니다.</p>\n<p>전화로 알려드릴 때는 이렇게 말하세요. \"엄마, 내가 대신 가서는 전화기에 신분증 못 받아오니까 같이 모시고 주민센터 한 번 가야 해요.\"</p>\n\n<h2 id=\"sec-3\">주민센터 방문 전 챙길 필수 준비물과 창구별 차이점</h2>\n<p>주민센터를 방문하기로 결정했다면 챙겨가야 할 도구는 선택하려는 발급 방식에 따라 두 갈래로 나뉩니다. 첫 번째는 당일 즉시 폰에 신분증을 내려받는 '현장 QR 발급' 방식이며, 두 번째는 추후 집에서도 쉽게 재발급받을 수 있도록 'IC 주민등록증 교체 신청'을 넣는 방식입니다. 2026년 12월 행정안전부 고시 기준 비용은 QR 직접 발급 시 무료이며, IC 카드 교체 신청 시에는 5,000원의 수수료가 발생합니다.</p>\n<p><figure style=\"margin:22px 0;text-align:center\"><img src=\"https://wontheland.com/wp-content/uploads/2026/12/img_1796987561696_2.png\" alt=\"주민센터 창구 접수부터 실물 신분증 확인 안면 촬영 일회용 큐알코드 스캔 단계로 이어지는 4단계 발급 도해\" loading=\"lazy\" style=\"max-width:100%;height:auto;border-radius:10px\"><figcaption style=\"font-size:13px;color:#98a2b3;margin-top:6px\">주민센터 창구 접수부터 실물 신분증 확인 안면 촬영 일회용 큐알코드 스캔 단계로 이어지는 4단계 발급 도해 — 이해를 돕기 위한 도해입니다</figcaption></figure></p>\n<p>현장 QR 발급을 선택할 때 챙겨야 할 것은 부모님의 실물 신분증과 배터리가 넉넉히 충전된 부모님 명의 스마트폰 본체입니다. 창구 직원이 발급해 주는 일회용 QR코드는 유효시간이 10분 안팎으로 제한되어 있습니다. 스마트폰이 꺼져 있거나 모바일 신분증 앱이 미리 설치되어 있지 않으면 창구 앞에서 시간을 허비하게 됩니다. 반면 IC 신분증으로 교체 발급받으려면 최근 6개월 이내에 촬영한 여권용 규격 사진(3.5cm x 4.5cm) 1장을 추가로 지참해야 합니다.</p>\n<p>⚠️ 여기서 멈추고 확인: 스마트폰 번호나 기기를 1~2년 내에 자주 바꾸는 편인지 점검하세요. 창구 QR 방식으로 발급받으면 스마트폰을 바꿀 때마다 매번 부모님을 모시고 주민센터를 다시 방문해야 하는 치명적인 단점이 있습니다.</p>\n\n<h2 id=\"sec-4\">방문 즉시 끝내는 창구 현장 등록 4단계 순서</h2>\n<p>주민센터 번호표를 뽑기 전 대기석에서 먼저 끝내두어야 할 사전 작업이 있습니다. 창구 직원에게 다가가기 전에 아래 순서대로 세팅을 마쳐두어야 대기 시간을 줄일 수 있습니다.</p>\n<p>1단계는 모바일 신분증 공식 앱 설치입니다. 구글 플레이스토어나 원스토어에서 정부 공식 '모바일 신분증' 앱을 찾아 설치합니다. 유사한 민간 사설 인증서 앱과 헷갈리지 않도록 게시자가 행정안전부인지 확인합니다.</p>\n<p>2단계는 앱 내부 필수 권한 승인입니다. 카메라와 전화 권한을 '앱 사용 중에만 허용'으로 켜둡니다. 권한을 거부해 두면 창구에서 QR코드를 비출 때 검은 화면만 나타납니다.</p>\n<p>3단계는 창구 방문 및 실물 확인입니다. 번호표를 뽑고 민원실 신분증 담당 창구로 가 실물 주민등록증을 제출합니다. 이때 직원이 본인 일치 여부를 육안과 지문 리더기로 대조합니다.</p>\n<p>4단계는 모니터 화면의 일회용 QR코드 촬영입니다. 직원이 단말기에 띄워준 QR코드를 부모님 스마트폰의 모바일 신분증 앱 내 'QR 발급' 카메라로 스캔합니다. 화면 안내에 따라 부모님이 얼굴을 카메라에 비추면 30초 내로 스마트폰 화면에 모바일 신분증이 등록됩니다.</p>\n<p>관련 자료가 궁금하다면 다음 내용을 참고하세요.</p>\n\n\n<h2 id=\"sec-5\">현장에서 자주 터지는 오류와 실패 방지 점검표</h2>\n<p>소요 시간은 대기 인원이 없을 때 기준 5분에서 10분 정도 걸립니다. 하지만 창구에서 예상치 못한 이유로 등록이 취소되는 사례가 적지 않습니다. 가장 흔한 원인은 스마트폰의 명의 문제입니다. 알뜰폰을 사용하면서 본인 확인 부가서비스가 차단되어 있거나, 스마트폰 기기 변경 이력이 통신사 전산에 정상 반영되지 않은 단말기는 QR코드를 찍어도 '기기 인증 실패' 팝업을 띄웁니다.</p>\n<p>또한 기존 실물 주민등록증이 너무 낡아 사진이나 주민등록번호 식별이 불가능한 수준이면 현장 접수 자체가 거부됩니다. 지문이 닳아 주민센터 전자 지문 스캐너에서 3회 이상 불일치가 뜨면 담당 공무원의 직권 확인 절차를 거쳐야 하므로 체류 시간이 20분 이상 늘어날 수 있습니다. 배터리가 10% 이하로 떨어진 상태에서는 안면 인식 카메라 구동 도중 전원이 꺼질 수 있으니 보조배터리를 챙기는 것이 안전합니다.</p>\n<p>이것만은 부모님 혼자 하지 마세요. 모바일 신분증 발급용 6자리 간편 비밀번호 설정입니다. 현장에서 급하게 누르다 평소 쓰지 않는 번호를 입력해 귀가 후 잠겨버리는 일이 속출합니다. 자녀가 옆에서 평소 기억하기 쉬운 번호로 메모해 둘 수 있도록 동행해 주는 것이 안전합니다.</p>\n<p>순서를 바꿔 스마트폰을 교체할 예정인데도 당장 주민센터에서 QR 방식으로 발급받으면, 며칠 뒤 기기 변경 즉시 신분증 데이터가 삭제되어 주민센터를 또 방문해야 합니다. 단말기 교체 계획이 있다면 5,000원을 내고 IC 주민등록증으로 재발급 신청을 먼저 걸어두세요.</p><!--tail--><h2>자주 묻는 질문</h2><h3>자녀가 위임장과 가족관계증명서를 들고 가면 부모님 모바일 신분증을 대신 받아올 수 있나요?</h3><p>불가능합니다. 모바일 신분증은 개인 식별 장치로 취급되어 위임장을 지참한 법정대리인이나 가족이라도 대리 수령 및 대리 기기 등록이 법적으로 차단되어 있습니다.</p><h3>부모님 알뜰폰 통신사 명의가 자녀 이름으로 되어 있으면 앱에서 발급이 안 되나요?</h3><p>발급되지 않습니다. 모바일 신분증 앱의 통신사 본인확인 단계에서 주민등록번호 불일치로 차단되므로, 통신사 명의를 부모님 본인으로 변경하거나 주민센터 현장 발급을 선택해야 합니다.</p><h3>주민센터에서 QR코드로 발급받은 모바일 신분증은 영구적으로 쓸 수 있나요?</h3><p>영구적이지 않습니다. 일회성 QR 발급 방식은 유효기간이 3년이며, 스마트폰 기기를 바꾸거나 앱을 삭제하면 주민센터를 다시 방문해 QR코드를 재부여받아야 합니다.</p><h3>집에서 스마트폰 뒤에 IC 주민등록증을 대도 인식이 안 될 때는 어떻게 하나요?</h3><p>스마트폰 설정에서 NFC 모드를 &#x27;기본 모드&#x27;로 켜고, 두꺼운 폰 케이스나 카드 지갑을 벗긴 뒤 칩 위치(갤럭시 카툭튀 옆, 아이폰 상단)에 3초 이상 밀착해야 인식이 진행됩니다.</p><h3>모바일 신분증 발급 수수료는 얼마인가요?</h3><p>2026년 12월 행정안전부 기준, 주민센터 창구에서 1회용 QR코드로 스마트폰에 직접 내려받는 방식은 무료입니다. 다만 향후 재발급이 편한 IC 주민등록증으로 교체할 때는 5,000원의 발급 수수료가 듭니다.</p><p class=\"verified\" style=\"margin-top:14px;padding:9px 12px;border-left:3px solid #cfc6e8;background:#faf9fe;color:#6b6386;font-size:12px;line-height:1.6\">🔎 2026년 12월 11일 기준으로 내용을 확인했습니다.</p><p class=\"freshness\" style=\"margin-top:16px;padding:10px 14px;border-left:3px solid #7c5cff;background:#f6f4ff;color:#5b53a8;font-size:13px;line-height:1.6\">🗓️ <b>기준: 2026년 12월</b> · 숫자·조건은 바뀔 수 있으니, 실제 이용 전 공식 페이지에서 한 번 더 확인하시길 권합니다.</p><p class=\"author-box\" style=\"margin:18px 0 6px;padding:10px 12px;background:#f8f9fb;border-radius:10px;font-size:13px;color:#667085;line-height:1.6\">✍️ <strong>이음</strong> — 멀리 사는 부모님의 &#x27;이거 어떻게 하니&#x27; 전화를 수년째 받아온 자녀의 마음으로 쓰는 사람. 공식 앱 안내서·통신사 고객센터 답변·실제 이용 후기들을 대조해서, 부모님이 전화 너머로도 따라 할 수 있는 순서로 다시 정리하는 것이 일이다.</p><p class=\"ai-notice\" style=\"margin:18px 0 8px;padding:8px 12px;border-left:3px solid #d0d5dd;background:#f9fafb;color:#667085;font-size:12px;line-height:1.6\">ℹ️ 이 글은 운영자(이음)가 주제를 정하고 공식 안내·고객센터 답변과 대조해 검수했으며, 본문 초안과 이미지 작성에는 생성형 AI 도구를 활용했습니다(AI 기본법 제31조에 따른 표시). 기기·통신사에 따라 화면이 다를 수 있으니 실제 적용 전 공식 출처를 한 번 더 확인하세요.</p><p class=\"disclaimer\" style=\"margin-top:22px;padding:12px 14px;border-left:3px solid #d8dbe0;background:#fafbfc;color:#6b7280;font-size:13px;line-height:1.6\">ℹ️ 참고용 글입니다. 상황에 따라 다를 수 있으니 공식 자료도 함께 확인하시길 권합니다.</p><h2>함께 보면 좋은 글</h2><ul class=\"related\"><li><a href=\"https://wontheland.com/galaxy-lock-screen-clock-size-adjustment/\">갤럭시 잠금화면 시계 크기, 3분 만에 최대로 키우는 조작법</a></li><li><a href=\"https://wontheland.com/galaxy-a15-lock-screen-unlock-settings/\">갤럭시 A15 잠금화면 해제, 무턱대고 비밀번호부터 초기화하면 안 되는 이유</a></li><li><a href=\"https://wontheland.com/transfer-iphone-se-photos-to-pc/\">아이폰 사진 컴퓨터로 옮기기, 케이블만 꽂으면 5분 안에 끝납니다</a></li></ul><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"BlogPosting\", \"headline\": \"모바일 신분증 발급 준비물 대리 신청 막힐 때 1번 창구 가기 전 챙길 서류\", \"description\": \"부모님 명의 모바일 신분증 발급 방법과 주민센터 방문 시 필수 준비물 차이를 정리했습니다. 대리 발급 불가 조건과 본인인증 오류 시 필요한 서류를 2026년 12월 행정안전부 기준 절차로 확인해 보세요.\", \"inLanguage\": \"ko\", \"datePublished\": \"2026-12-11\", \"dateModified\": \"2026-12-11\", \"author\": {\"@type\": \"Person\", \"name\": \"이음\", \"description\": \"멀리 사는 부모님의 '이거 어떻게 하니' 전화를 수년째 받아온 자녀의 마음으로 쓰는 사람. 공식 앱 안내서·통신사 고객센터 답변·실제 이용 후기들을 대조해서, 부모님이 전화 너머로도 따라 할 수 있는 순서로 다시 정리하는 것이 일이다.\"}, \"mainEntityOfPage\": {\"@type\": \"WebPage\"}, \"image\": [\"https://wontheland.com/wp-content/uploads/2026/12/img_1796987546965_1.png\"]}</script><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"자녀가 위임장과 가족관계증명서를 들고 가면 부모님 모바일 신분증을 대신 받아올 수 있나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"불가능합니다. 모바일 신분증은 개인 식별 장치로 취급되어 위임장을 지참한 법정대리인이나 가족이라도 대리 수령 및 대리 기기 등록이 법적으로 차단되어 있습니다.\"}}, {\"@type\": \"Question\", \"name\": \"부모님 알뜰폰 통신사 명의가 자녀 이름으로 되어 있으면 앱에서 발급이 안 되나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"발급되지 않습니다. 모바일 신분증 앱의 통신사 본인확인 단계에서 주민등록번호 불일치로 차단되므로, 통신사 명의를 부모님 본인으로 변경하거나 주민센터 현장 발급을 선택해야 합니다.\"}}, {\"@type\": \"Question\", \"name\": \"주민센터에서 QR코드로 발급받은 모바일 신분증은 영구적으로 쓸 수 있나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"영구적이지 않습니다. 일회성 QR 발급 방식은 유효기간이 3년이며, 스마트폰 기기를 바꾸거나 앱을 삭제하면 주민센터를 다시 방문해 QR코드를 재부여받아야 합니다.\"}}, {\"@type\": \"Question\", \"name\": \"집에서 스마트폰 뒤에 IC 주민등록증을 대도 인식이 안 될 때는 어떻게 하나요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"스마트폰 설정에서 NFC 모드를 '기본 모드'로 켜고, 두꺼운 폰 케이스나 카드 지갑을 벗긴 뒤 칩 위치(갤럭시 카툭튀 옆, 아이폰 상단)에 3초 이상 밀착해야 인식이 진행됩니다.\"}}, {\"@type\": \"Question\", \"name\": \"모바일 신분증 발급 수수료는 얼마인가요?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"2026년 12월 행정안전부 기준, 주민센터 창구에서 1회용 QR코드로 스마트폰에 직접 내려받는 방식은 무료입니다. 다만 향후 재발급이 편한 IC 주민등록증으로 교체할 때는 5,000원의 발급 수수료가 듭니다.\"}}]}</script>",
+      "links": [],
+      "_title_fallback": false,
+      "wp_category": "정부·공공 서비스",
+      "wp_category_slug": "senior-gov-apps",
+      "wp_parent_category": "시니어 디지털 가이드",
+      "wp_parent_slug": "senior-digital",
+      "volume": 360,
+      "competition": "중간",
+      "steadiness": null,
+      "interest": null,
+      "lane_reason": "계절과 무관하게 상시 발생하며 헛걸음 방지를 위한 필수 정보로 클릭 유도가 높음",
+      "quality": "통과",
+      "quality_reason": "",
+      "accuracy": "ok",
+      "ongoing": "진행중",
+      "accuracy_issues": [],
+      "accuracy_fix": "모바일 신분증 발급 시 본인 명의 일치 및 IC 신분증 필요 요건은 2026년 현재도 동일하게 유지되므로 현재 서술을 그대로 유지해도 좋습니다.",
+      "accuracy_summary": "ok·진행중",
+      "_schedule_date": "2026-12-11T20:12:47.695417",
+      "post_id": 3880,
+      "wp_status": "publish",
+      "status": "게시됨",
+      "post_url": "https://wontheland.com/mobile-id-issuance-preparation-parents/",
+      "copy_file": "/home/runner/work/Scripto/Scripto/output/20261211_시니어디지털_long_부모님 명의 모바일 신분증 발급 방법과 주민센터 방문 시 필수 준비물 차.html",
+      "date": "2026-12-11"
+    }
+  ]
+}
