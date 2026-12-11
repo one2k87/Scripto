@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:17:08",
+ "updated_at": "2026-12-11T21:06:35",
  "site": "https://wontheland.com",
  "checked": 30,
  "indexed": 19,
@@ -25,13 +25,13 @@
   {
    "url": "https://wontheland.com/galaxy-lock-screen-clock-size-adjustment/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
    "url": "https://wontheland.com/galaxy-a15-lock-screen-unlock-settings/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -115,7 +115,7 @@
   {
    "url": "https://wontheland.com/senior-smartphone-photo-tips/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -139,7 +139,7 @@
   {
    "url": "https://wontheland.com/senior-digital-photo-print-organize-202610/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
