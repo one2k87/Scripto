@@ -46,6 +46,9 @@ DASH_DATA = os.path.join(BASE, "dashboard", "data")
 HISTORY = os.path.join(DASH_DATA, "history.json")
 
 
+LOW_DEMAND_SKIPS = []   # 2026-12-13: 수요 하한 미달로 건너뛴 레인(0편 경보 문구 구분용)
+
+
 def load_config():
     path = os.path.join(BASE, "config.json")
     if not os.path.exists(path):
@@ -210,7 +213,13 @@ def collect_lane(cfg, cat, lane, n_slots, exclude):
 
         # 측정 불가(응답 없음)만 통과시키고, 응답이 왔는데 빠진 키워드는 희귀어로 탈락(2026-11-11).
         above = [x for x in ordered
-                 if (x.get("volume") is None and not x.get("measured")) or v(x) >= floor] or ordered
+                 if (x.get("volume") is None and not x.get("measured")) or v(x) >= floor]
+        # 2026-12-13 대표 결정(s-floor-1213): 하한을 넘는 후보가 없으면 그날은 발행하지 않는다
+        # (예전엔 `or ordered`로 전부 통과 → 검색량 최소값 글이 나갔다, 마크토 12/8 구멍 A).
+        if not above:
+            print(f"  · 수요 하한 {floor} 넘는 후보 0 — 오늘 이 레인은 발행 안 함")
+            LOW_DEMAND_SKIPS.append(lane)
+            return []
         # 주제 검수(2026-11-11): 클릭 매력도 2 이하는 슬롯이 남을 때만 뺀다.
         _weak = [x for x in above if 0 < (x.get("click") or 0) <= 2]
         if _weak and len(above) - len(_weak) >= n_slots:
@@ -990,7 +999,10 @@ def _save_status_and_notify(cfg, all_articles, start_t, ok=True, error=""):
         notify.send(cfg, notify.run_summary(cfg, stats))
     # 0편 경보(2026-09-17 신설) — 워크플로는 success인데 생산이 0인 날이 조용히
     # 지나가면 D-day 계산이 어긋난다. 요약 메시지와 별개로 눈에 띄게 한 번 더 알린다.
-    if not error and not all_articles:
+    if not error and not all_articles and LOW_DEMAND_SKIPS:
+        notify.send(cfg, "ℹ️ <b>오늘 발행 쉼</b> — 검색량 하한을 넘는 주제가 없어 건너뜀(정상, 2026-12-13 결정)\n"
+                         f"🕖 {monitor.now_kst()} · 레인: {', '.join(map(str, LOW_DEMAND_SKIPS))}")
+    elif not error and not all_articles:
         notify.send(cfg, "🚨 <b>오늘 발행 0편</b>\n"
                          f"🕖 {monitor.now_kst()}\n"
                          "생성 루프가 돌았지만 글이 하나도 나오지 않았습니다. "
