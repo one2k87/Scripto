@@ -22,7 +22,9 @@ import re
 import json as _json
 from datetime import date
 
-_YEAR = re.compile(r"(19|20)\d{2}")
+# 2026-12-12: base64 이미지 문자열 속 숫자(예: ...A2062b...)를 연도로 오인하던 오탐 수정(마크토 12/8 구멍 B) — 영숫자에 붙은 4자리는 연도가 아니다
+_YEAR = re.compile(r"(?<![0-9A-Za-z+/])(19|20)\d{2}(?![0-9A-Za-z+/])")
+_DATA_URI = re.compile(r"data:[^\s\"')]+")
 _NOW_WORDS = ("올해", "금년", "현재", "지금", "최신")
 
 
@@ -30,7 +32,7 @@ def heuristic(article, today=None):
     """(issues: list[str], stale: bool) — 무비용 연도 검사."""
     today = today or date.today()
     cy = today.year
-    text = re.sub(r"<[^>]+>", " ", article.get("html", "") or "")
+    text = re.sub(r"<[^>]+>", " ", _DATA_URI.sub(" ", article.get("html", "") or ""))
     title = article.get("title", "") or ""
     issues = []
     stale = False
