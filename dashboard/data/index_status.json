@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T20:37:00",
+ "updated_at": "2026-12-12T21:24:49",
  "site": "https://wontheland.com",
  "checked": 30,
  "indexed": 19,
@@ -49,7 +49,7 @@
   {
    "url": "https://wontheland.com/iphone-15-force-restart-senior-guide/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
