@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "search_console": {
     "queries": [
       {
@@ -57,7 +57,7 @@
       {
         "page": "https://wontheland.com/galaxy-s24-lockscreen-clock-size-setting/",
         "clicks": 7,
-        "impressions": 205
+        "impressions": 206
       },
       {
         "page": "https://wontheland.com/galaxy-s24-battery-replacement-cost-and-checklist/",
@@ -110,23 +110,28 @@
     "top_pages": [
       {
         "title": "휴대폰 터치 먹통일 때, 갑자기 안 되는 터치 먼저 확인할 것과 해결 순서 - 원더랜드 블로그",
-        "views": 72,
-        "users": 63
+        "views": 75,
+        "users": 66
       },
       {
         "title": "카톡 영상통화 안될 때 방법, 화면 안 나옴·끊김부터 확인할 설정 - 원더랜드 블로그",
-        "views": 60,
-        "users": 56
-      },
-      {
-        "title": "중요한 전화만 울리게 하는 설정, 방해금지 모드 활용법 - 원더랜드 블로그",
-        "views": 48,
-        "users": 41
+        "views": 62,
+        "users": 58
       },
       {
         "title": "알뜰폰 유심 교체 후 등록하는 법, 새 휴대폰에 혼자서 3단계로 - 원더랜드 블로그",
-        "views": 47,
+        "views": 52,
+        "users": 48
+      },
+      {
+        "title": "중요한 전화만 울리게 하는 설정, 방해금지 모드 활용법 - 원더랜드 블로그",
+        "views": 50,
         "users": 43
+      },
+      {
+        "title": "국제전화 받으면 어떻게 되나요? 모르는 해외 번호 대처와 갤럭시 차단 방법 - 원더랜드 블로그",
+        "views": 45,
+        "users": 44
       },
       {
         "title": "국제전화 차단 방법, 해외 번호 전화가 자꾸 올 때 갤럭시에서 한 번에 막기 - 원더랜드 블로그",
@@ -135,28 +140,23 @@
       },
       {
         "title": "갤럭시 S24 벨소리 알림 음량 따로 조절, 전화는 크게·알림은 작게 - 원더랜드 블로그",
-        "views": 37,
-        "users": 36
-      },
-      {
-        "title": "국제전화 받으면 어떻게 되나요? 모르는 해외 번호 대처와 갤럭시 차단 방법 - 원더랜드 블로그",
-        "views": 37,
+        "views": 38,
         "users": 37
       },
       {
         "title": "핸드폰 화면이 갑자기 어두워졌을 때, 밝기보다 먼저 볼 설정 - 원더랜드 블로그",
-        "views": 29,
-        "users": 25
+        "views": 28,
+        "users": 24
       },
       {
         "title": "카톡 영상통화가 안 될 때, 재시도보다 먼저 확인할 것 - 원더랜드 블로그",
-        "views": 27,
-        "users": 26
+        "views": 25,
+        "users": 25
       },
       {
         "title": "갤럭시 S24 벨소리와 알림 소리, 똑같이 키우면 안 되는 이유 - 원더랜드 블로그",
-        "views": 20,
-        "users": 18
+        "views": 19,
+        "users": 17
       }
     ]
   }

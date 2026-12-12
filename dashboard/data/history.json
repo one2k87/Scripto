@@ -2235,6 +2235,19 @@
       "intent": "evergreen",
       "date": "2026-12-11",
       "series_id": ""
+    },
+    {
+      "title": "갤럭시 S24 데이터 끊김, 무턱대고 서비스센터부터 달려가면 안 되는 이유",
+      "slug": "galaxy-s24-mobile-data-disconnect-fix",
+      "url": "https://wontheland.com/galaxy-s24-mobile-data-disconnect-fix/",
+      "post_id": 3884,
+      "status": "게시됨",
+      "kind": "long",
+      "keyword": "갤럭시 S24 데이터 끊김 해결 방법과 부모님 안심 설정 확인",
+      "category": "시니어 디지털",
+      "intent": "evergreen",
+      "date": "2026-12-12",
+      "series_id": ""
     }
   ],
   "rebased_at": "2026-09-07T13:39:30"

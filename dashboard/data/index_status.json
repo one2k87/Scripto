@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-11T21:06:35",
+ "updated_at": "2026-12-12T20:37:00",
  "site": "https://wontheland.com",
  "checked": 30,
  "indexed": 19,
  "ghosts": [],
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-11T20:12:58\",\"link\":\"https:\\/\\/wontheland.com\\/mobile-id-issuance-preparation-parents\\/\"},{\"modifi"
+  "body_head": "[{\"modified\":\"2026-12-12T20:32:57\",\"link\":\"https:\\/\\/wontheland.com\\/galaxy-s24-mobile-data-disconnect-fix\\/\"},{\"modifie"
  },
  "posts_n": 30,
  "results": [
@@ -17,6 +17,12 @@
    "lastCrawl": "2026-12-06"
   },
   {
+   "url": "https://wontheland.com/galaxy-s24-mobile-data-disconnect-fix/",
+   "verdict": "NEUTRAL",
+   "state": "URL is unknown to Google",
+   "lastCrawl": ""
+  },
+  {
    "url": "https://wontheland.com/mobile-id-issuance-preparation-parents/",
    "verdict": "NEUTRAL",
    "state": "URL is unknown to Google",
@@ -25,7 +31,7 @@
   {
    "url": "https://wontheland.com/galaxy-lock-screen-clock-size-adjustment/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -115,7 +121,7 @@
   {
    "url": "https://wontheland.com/senior-smartphone-photo-tips/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -139,7 +145,7 @@
   {
    "url": "https://wontheland.com/senior-digital-photo-print-organize-202610/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -183,21 +189,9 @@
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-11-28"
-  },
-  {
-   "url": "https://wontheland.com/galaxy-s24-usb-notification-error-fix/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
   }
  ],
  "history": [
-  {
-   "d": "2026-11-27",
-   "posts": 30,
-   "indexed": 22,
-   "checked": 30
-  },
   {
    "d": "2026-11-28",
    "posts": 0,
@@ -272,6 +266,12 @@
   },
   {
    "d": "2026-12-11",
+   "posts": 30,
+   "indexed": 19,
+   "checked": 30
+  },
+  {
+   "d": "2026-12-12",
    "posts": 30,
    "indexed": 19,
    "checked": 30
