@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T21:24:49",
+ "updated_at": "2026-12-13T18:23:15",
  "site": "https://wontheland.com",
  "checked": 30,
  "indexed": 19,
@@ -19,13 +19,13 @@
   {
    "url": "https://wontheland.com/galaxy-s24-mobile-data-disconnect-fix/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
    "url": "https://wontheland.com/mobile-id-issuance-preparation-parents/",
    "verdict": "NEUTRAL",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "lastCrawl": ""
   },
   {
@@ -121,7 +121,7 @@
   {
    "url": "https://wontheland.com/senior-smartphone-photo-tips/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -170,7 +170,7 @@
    "url": "https://wontheland.com/galaxy-a35-photo-transfer-senior/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
-   "lastCrawl": "2026-11-24"
+   "lastCrawl": "2026-12-13"
   },
   {
    "url": "https://wontheland.com/galaxy-a35-overheat-settings-2026-10/",
@@ -192,12 +192,6 @@
   }
  ],
  "history": [
-  {
-   "d": "2026-11-28",
-   "posts": 0,
-   "indexed": 1,
-   "checked": 1
-  },
   {
    "d": "2026-11-29",
    "posts": 30,
@@ -272,6 +266,12 @@
   },
   {
    "d": "2026-12-12",
+   "posts": 30,
+   "indexed": 19,
+   "checked": 30
+  },
+  {
+   "d": "2026-12-13",
    "posts": 30,
    "indexed": 19,
    "checked": 30
