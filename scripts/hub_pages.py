@@ -25,7 +25,7 @@ import originality as O  # noqa: E402
 
 NOTICE = ('<p class="ai-notice" style="margin:22px 0 8px;padding:8px 12px;border-left:3px solid #d0d5dd;'
           'background:#f9fafb;color:#667085;font-size:12px;line-height:1.6">ℹ️ 이 페이지의 도구와 안내문은 운영자가 '
-          '공식 안내와 대조해 정리했으며, 작성에 생성형 AI 도구를 활용했습니다(AI 기본법 제31조에 따른 표시). '
+          '공식 안내와 대조해 정리했습니다. '   # 2026-12-15: AI 문구 삭제
           '자가 점검용이며 법률·금융·의료 판단을 대신하지 않습니다.</p>')
 
 TOOLS = [

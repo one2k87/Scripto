@@ -134,7 +134,7 @@ def check(html, require_tail=True, min_chars=1800, min_images=1):
     if require_tail:
         if not has_blog:
             out.append(("crit", "BlogPosting JSON-LD 없음"))
-        for cls, label in (("freshness", "기준일"), ("ai-notice", "AI 고지(제31조)"), ("byline", "바이라인")):
+        for cls, label in (("freshness", "기준일"), ("byline", "바이라인")):   # 2026-12-15: AI 고지 필수 해제(대표 결정)
             if f'class="{cls}"' not in h:
                 out.append(("crit" if cls == "ai-notice" else "warn", f"{label} 블록 없음"))
     # 빈 FAQ 블록(제목만 있고 질문 없음)

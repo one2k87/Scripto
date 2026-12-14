@@ -116,7 +116,7 @@ def main():
         for pat in (r'<p class="freshness"[^>]*>.*?</p>', r'<div class="freshness"[^>]*>.*?</div>', r'<p class="disclaimer"[^>]*>', r'<div class="disclaimer"[^>]*>'):
             m = re.search(pat, html, re.S)
             if m: anchor = m; break
-        if "ai-notice" not in html:
+        if False and "ai-notice" not in html:   # 2026-12-15: AI 고지 재삽입 중지(대표 결정)
             if anchor and anchor.group(0).startswith("<p class=\"freshness\"") or (anchor and anchor.group(0).startswith("<div class=\"freshness\"")):
                 html = html[:anchor.end()] + notice + html[anchor.end():]
             elif anchor:

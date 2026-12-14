@@ -1052,6 +1052,8 @@ def _ai_notice_html(author="이음"):
     사용 고지)는 그대로 두되 ①사람(운영자)의 역할을 앞세운 사실 그대로의 문장으로 ②글 끝으로 옮긴다.
     "일부만 AI"처럼 사실과 다른 표현은 쓰지 않는다 — 본문 초안은 AI가 쓴다. 주제·페르소나 선정,
     검수, 출처 대조가 운영자 몫이라는 것도 사실이다. 두 사실을 그대로 쓴다."""
+    # 2026-12-15 대표 결정: AI 작성 고지 문구 전부 삭제(표시 의무는 AI 사업자 몫 — 정정 요구가 오면 다시 넣는다).
+    return ""
     a = html_mod.escape(author or "운영자")
     return ('<p class="ai-notice" style="margin:18px 0 8px;padding:8px 12px;border-left:3px solid #d0d5dd;'
             'background:#f9fafb;color:#667085;font-size:12px;line-height:1.6">'

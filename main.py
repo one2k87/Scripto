@@ -305,8 +305,8 @@ def make_image_resolver(cfg, auto_publish, category="", budget=None):
         # 스타일별 정직한 캡션(AI 생성 고지 유지 — 애드센스 정직성)
         _notes = {"diagram": "이해를 돕기 위한 도해입니다",
                   "illust": "내용을 표현한 일러스트입니다",
-                  "photo": "AI로 연출한 참고 이미지입니다",
-                  "object": "AI로 연출한 참고 이미지입니다"}
+                  "photo": "참고용 연출 이미지입니다",   # 2026-12-15: 'AI' 문구 삭제(대표 결정)
+                  "object": "참고용 연출 이미지입니다"}
         note = (_notes.get(_style, None) if _kind == "ai" else None)
         return images.figure_html(src, alt, note)
 
