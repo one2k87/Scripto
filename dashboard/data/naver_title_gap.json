@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30 11:58",
+ "at": "2026-12-14 18:14",
  "site": "wontheland.com",
  "seed_collected": "2026-11-26 (서치어드바이저 11/25 갱신분, 사용자 캡처)",
  "posts": [
@@ -48,9 +48,9 @@
    "gap_share": 0.51
   },
   {
-   "post_id": 3787,
-   "title": "아이폰 13 소리 조절 안됨, 센터 방문 대신 집에서 끝내는 4단계 점검법",
-   "link": "https://wontheland.com/iphone13-sound-control-fix/",
+   "post_id": 3880,
+   "title": "모바일 신분증 발급 준비물 대리 신청 막힐 때 1번 창구 가기 전 챙길 서류",
+   "link": "https://wontheland.com/mobile-id-issuance-preparation-parents/",
    "impr": 60,
    "clicks": 1,
    "gap_impr": 60,
@@ -58,7 +58,7 @@
     {
      "keyword": "혼자서끝내는법",
      "impr": 60,
-     "cover": 0.5,
+     "cover": 0.0,
      "missing": [
       "혼자서끝내는법"
      ]
@@ -68,7 +68,7 @@
   },
   {
    "post_id": 2620,
-   "title": "중요한 전화만 울리게 하는 설정, 방해금지 모드 활용법",
+   "title": "특정 전화만 소리 나게 하는 법, 방해금지 모드에서 중요한 전화만 울리기",
    "link": "https://wontheland.com/senior-smartphone-notification-important-call-setting/",
    "impr": 58,
    "clicks": 2,
@@ -114,23 +114,31 @@
   },
   {
    "post_id": 2671,
-   "title": "국제전화 차단 방법, 해외 번호 전화가 자꾸 올 때 갤럭시에서 한 번에 막기",
+   "title": "국제전화 받으면 어떻게 되나요? 모르는 해외 번호 대처와 갤럭시 차단 방법",
    "link": "https://wontheland.com/senior-international-call-block/",
    "impr": 22,
    "clicks": 4,
-   "gap_impr": 6,
+   "gap_impr": 11,
    "gap_keywords": [
     {
      "keyword": "국제전화가 자꾸와요",
      "impr": 6,
-     "cover": 0.75,
+     "cover": 0.38,
      "missing": [
       "국제전화가",
       "자꾸와요"
      ]
+    },
+    {
+     "keyword": "자꾸 국제전화",
+     "impr": 5,
+     "cover": 0.6,
+     "missing": [
+      "자꾸"
+     ]
     }
    ],
-   "gap_share": 0.27
+   "gap_share": 0.5
   },
   {
    "post_id": 2682,
@@ -157,16 +165,6 @@
    "link": "https://wontheland.com/senior-smartphone-touch-troubleshoot/",
    "impr": 64,
    "clicks": 5,
-   "gap_impr": 0,
-   "gap_keywords": [],
-   "gap_share": 0.0
-  },
-  {
-   "post_id": 3151,
-   "title": "갤럭시 A25 배터리가 빨리 닳을 때, 정품 교체 시기와 용량 비교",
-   "link": "https://wontheland.com/galaxy-a25-battery-drain-replacement-comparison/",
-   "impr": 1,
-   "clicks": 2,
    "gap_impr": 0,
    "gap_keywords": [],
    "gap_share": 0.0
@@ -269,27 +267,20 @@
    "keyword": "시니어폰으로 교체방법",
    "impr": 1,
    "clicks": 2,
-   "post_id": 3151,
-   "matched": "추정",
-   "title": "갤럭시 A25 배터리가 빨리 닳을 때, 정품 교체 시기와 용량 비교",
-   "link": "https://wontheland.com/galaxy-a25-battery-drain-replacement-comparison/",
-   "cover": 0.11,
-   "verdict": "제목에 없음",
-   "missing": [
-    "시니어폰으로",
-    "교체방법"
-   ]
+   "post_id": null,
+   "verdict": "담당 글 불명",
+   "cover": null
   },
   {
    "keyword": "혼자서끝내는법",
    "impr": 60,
    "clicks": 1,
-   "post_id": 3787,
+   "post_id": 3880,
    "matched": "추정",
-   "title": "아이폰 13 소리 조절 안됨, 센터 방문 대신 집에서 끝내는 4단계 점검법",
-   "link": "https://wontheland.com/iphone13-sound-control-fix/",
-   "cover": 0.5,
-   "verdict": "일부만",
+   "title": "모바일 신분증 발급 준비물 대리 신청 막힐 때 1번 창구 가기 전 챙길 서류",
+   "link": "https://wontheland.com/mobile-id-issuance-preparation-parents/",
+   "cover": 0.0,
+   "verdict": "제목에 없음",
    "missing": [
     "혼자서끝내는법"
    ]
@@ -300,7 +291,7 @@
    "clicks": 1,
    "post_id": 2620,
    "matched": "추정",
-   "title": "중요한 전화만 울리게 하는 설정, 방해금지 모드 활용법",
+   "title": "특정 전화만 소리 나게 하는 법, 방해금지 모드에서 중요한 전화만 울리기",
    "link": "https://wontheland.com/senior-smartphone-notification-important-call-setting/",
    "cover": 0.67,
    "verdict": "일부만",
@@ -329,7 +320,7 @@
    "clicks": 1,
    "post_id": 2620,
    "matched": "추정",
-   "title": "중요한 전화만 울리게 하는 설정, 방해금지 모드 활용법",
+   "title": "특정 전화만 소리 나게 하는 법, 방해금지 모드에서 중요한 전화만 울리기",
    "link": "https://wontheland.com/senior-smartphone-notification-important-call-setting/",
    "cover": 0.6,
    "verdict": "일부만",
@@ -405,11 +396,13 @@
    "clicks": 1,
    "post_id": 2671,
    "matched": "추정",
-   "title": "국제전화 차단 방법, 해외 번호 전화가 자꾸 올 때 갤럭시에서 한 번에 막기",
+   "title": "국제전화 받으면 어떻게 되나요? 모르는 해외 번호 대처와 갤럭시 차단 방법",
    "link": "https://wontheland.com/senior-international-call-block/",
-   "cover": 1.0,
+   "cover": 0.86,
    "verdict": "제목에 있음",
-   "missing": []
+   "missing": [
+    "국제전화차단방법"
+   ]
   },
   {
    "keyword": "휴대폰 알뜰요금제 전환 방법",
@@ -439,10 +432,10 @@
    "clicks": 1,
    "post_id": 2671,
    "matched": "추정",
-   "title": "국제전화 차단 방법, 해외 번호 전화가 자꾸 올 때 갤럭시에서 한 번에 막기",
+   "title": "국제전화 받으면 어떻게 되나요? 모르는 해외 번호 대처와 갤럭시 차단 방법",
    "link": "https://wontheland.com/senior-international-call-block/",
-   "cover": 0.75,
-   "verdict": "일부만",
+   "cover": 0.38,
+   "verdict": "제목에 없음",
    "missing": [
     "국제전화가",
     "자꾸와요"
@@ -454,11 +447,13 @@
    "clicks": 1,
    "post_id": 2671,
    "matched": "추정",
-   "title": "국제전화 차단 방법, 해외 번호 전화가 자꾸 올 때 갤럭시에서 한 번에 막기",
+   "title": "국제전화 받으면 어떻게 되나요? 모르는 해외 번호 대처와 갤럭시 차단 방법",
    "link": "https://wontheland.com/senior-international-call-block/",
-   "cover": 0.8,
-   "verdict": "제목에 있음",
-   "missing": []
+   "cover": 0.6,
+   "verdict": "일부만",
+   "missing": [
+    "자꾸"
+   ]
   },
   {
    "keyword": "알뜰폰 유심칩교체후등록하는법",
@@ -480,7 +475,7 @@
    "clicks": 1,
    "post_id": 2671,
    "matched": "추정",
-   "title": "국제전화 차단 방법, 해외 번호 전화가 자꾸 올 때 갤럭시에서 한 번에 막기",
+   "title": "국제전화 받으면 어떻게 되나요? 모르는 해외 번호 대처와 갤럭시 차단 방법",
    "link": "https://wontheland.com/senior-international-call-block/",
    "cover": 0.31,
    "verdict": "제목에 없음",
