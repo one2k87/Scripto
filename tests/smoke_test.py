@@ -19,7 +19,8 @@ def check(name, cond):
 
 
 # 1) config.json 이 유효한 JSON 이고 키가 자리표시자인지(실키 유출 방지)
-with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
+# 2026-12-14: config.json은 추적 해제(12/7 코드리뷰 #4) → CI에는 없으므로 견본 config.example.json을 검사
+with open(os.path.join(ROOT, "config.example.json"), encoding="utf-8") as f:
     cfg = json.load(f)
 check("config.json 유효", isinstance(cfg, dict))
 api = str(cfg.get("llm", {}).get("api_key", ""))
