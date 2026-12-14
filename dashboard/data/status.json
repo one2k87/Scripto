@@ -1,42 +1,40 @@
 {
-  "updated_at": "2026-12-13T18:19:21+09:00",
+  "updated_at": "2026-12-14T18:44:52+09:00",
   "last_run": {
-    "at": "2026-12-13T18:19:21+09:00",
+    "at": "2026-12-14T18:44:52+09:00",
     "ok": true,
-    "articles": 0,
-    "published": 0,
+    "articles": 1,
+    "published": 1,
     "draft": 0,
     "held": 0,
     "failed": 0,
-    "duration_s": 36,
+    "duration_s": 98,
     "cost": {
       "month_krw": 0,
-      "llm_calls": 98
+      "llm_calls": 106
     },
-    "health_bad": [
-      "wordpress"
-    ],
+    "health_bad": [],
     "image_errors": []
   },
   "health": {
     "gemini": {
-      "last_ok": "2026-12-13T18:19:16+09:00"
+      "last_ok": "2026-12-14T18:44:34+09:00"
     },
     "wordpress": {
-      "last_ok": "2026-12-12T20:33:02+09:00"
+      "last_ok": "2026-12-14T18:44:48+09:00"
     },
     "indexnow": {
-      "last_ok": "2026-12-12T20:33:09+09:00"
+      "last_ok": "2026-12-14T18:44:52+09:00"
     },
     "naver": {
-      "last_ok": "2026-12-13T18:19:17+09:00"
+      "last_ok": "2026-12-14T18:43:34+09:00"
     }
   },
   "usage": {
     "month": "2026-12",
-    "llm_calls": 98,
+    "llm_calls": 106,
     "image_paid": 0,
-    "image_free": 22,
-    "llm_today": 5
+    "image_free": 24,
+    "llm_today": 8
   }
 }
