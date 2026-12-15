@@ -142,11 +142,10 @@ def _ad_slot():
     """실제 광고 코드가 있을 때만 광고 블록을 만든다. 없으면 빈 문자열(삽입 자체를 건너뜀)."""
     if not (AD_CODE or "").strip():
         return ""
-    cta = random.choice(CTA_LINES)
+    # 2026-12-15: 광고 옆 '유도 문장'(내용 없는 빈 문장) 제거 — 광고용 글 신호
     return (
         '<div class="ad-slot" style="margin:26px 0;padding:14px;border:1px dashed #d8dbe0;'
         'border-radius:10px;text-align:center;background:#fafbfc">'
-        f'<p style="margin:0 0 8px;color:#666;font-size:14px">{cta}</p>'
         f'{AD_CODE}'
         '</div>'
     )
@@ -416,8 +415,8 @@ def _article_prompt(keyword, kind, category, links, related, insert_ads, competi
 
 [애드센스 실전 전략 5가지 — 자료 기준 그대로 반영]
 ① 클릭률 구조: 독자는 정독하지 않고 훑어본다. 이미지를 먼저 보여주고 그 아래(정보가 끝나는 문단 뒤)에
-   광고가 오게 설계. 광고 근처엔 정책 위반 없는 '무의식 유도' 문장을 둔다
-   (예: "더 많은 정보는 아래에서 확인해보세요.", "관련 자료가 궁금하다면 다음 내용을 참고하세요.").
+   광고가 오게 설계. 광고 앞뒤에 "아래에서 확인해보세요"류의 내용 없는 연결 문장은 쓰지 않는다
+   (빈 문장은 '광고용 글' 신호다 — 2026-12-15).
    ※ '광고를 클릭하라'는 직접 표현은 절대 금지.
 ② 수익 키워드는 '이 카테고리 안의 지출·선택 결정'이다(니치 밖 금융·보험으로 새지 말 것):
    독자가 돈을 쓰거나 요금제·서비스·제품·업체를 '고르기 직전'에 검색하는 순간을
