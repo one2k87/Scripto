@@ -24,7 +24,7 @@ import base64
 # ── 스타일 프리셋 4종 (2026-09-04 품질 개편) ─────────────────────────
 # 옛 방식(모든 이미지 = 납작한 도해 1종)이 저퀄 원인. 글 내용에 맞는 스타일을
 # LLM([[IMG:스타일|묘사]] 마커) 또는 휴리스틱으로 고르고, 스타일별 고품질 프롬프트를 쓴다.
-# 텍스트 정책: 짧은 한글 라벨 허용 + 생성 후 자동 검수(_check_text)로 깨짐 시 무텍스트 재생성.
+# 텍스트 정책(v4, 2026-12-15): 그림 안 글자 전면 금지 + 생성 후 자동 검수(_check_text)로 글자가 보이면 재생성.
 STYLE_PRESETS = {
     "photo": (   # 실사 사진 — 생활 장면·공간·작업 모습
         "Ultra-realistic editorial photograph for a Korean lifestyle blog. "
@@ -40,8 +40,8 @@ STYLE_PRESETS = {
         "a gentle grounded shadow — premium magazine product-page quality. "
         "No watermark, no brand logos."),
     "diagram": ( # 도해 — 구조·과정·원리·비교
-        "Premium isometric infographic-style 3D illustration that explains the concept at a "
-        "glance: rounded friendly shapes, a cohesive 3-color palette, soft shadows, clear visual "
+        "Premium isometric 3D illustration that explains the concept at a glance with icons and "
+        "arrows only (no labels or words): rounded friendly shapes, a cohesive 3-color palette, soft shadows, clear visual "
         "hierarchy and generous white space — modern tech-blog quality, not a flat clipart. "
         "No watermark, no brand logos."),
     "illust": (  # 일러스트 — 감성·비유·주의 환기
@@ -93,11 +93,11 @@ def build_prompt(desc, category, style=None):
                # 텍스트 정책(2026-09-05 v2): 짧은 한글 라벨은 허용하되, 생성 후 자동 검수로 깨짐을 잡는다
                # 텍스트 정책 v3(2026-09-16): 생성 후 비전 검수가 깨진 글자를 걸러 '대체'하므로
                # 버튼 이름 수준의 짧은 한글 라벨은 허용한다(폰 화면 그림에 필요).
-               "TEXT POLICY: short Korean labels are allowed — up to about five separate labels of "
-               "one to four syllables each (button names, step names), each rendered large, "
-               "horizontal, high-contrast and perfectly legible in correct modern Hangul. "
-               "Never dense paragraphs, sentences, receipts, or screens full of small writing. "
-               "If a label would not be clearly legible at this size, omit that label entirely.")
+               # 텍스트 정책 v4(2026-12-15 대표 지시: 그림 품질): 무료 FLUX·유료 모두 한글을 자주 깨뜨려
+               # 발행본 55장 중 14장이 깨진 글자였다 → 그림 안 글자는 전면 금지(설명은 본문·캡션이 맡는다).
+               "TEXT POLICY: render absolutely NO written characters of any kind — no text, letters, "
+               "numbers, labels, captions, logos, signs or UI words. Phone screens show only simple "
+               "blank colored shapes and plain icons.")
     return f"{STYLE_PRESETS[key]} {subject}"
 
 
@@ -159,6 +159,78 @@ def _check_text(img_bytes, cfg):
         return None
 
 
+def _cf_has_text(img_bytes, cfg):
+    """무료 글자 검수(2026-12-15): Cloudflare Workers AI 비전 모델(LLaVA, 무료 뉴런 한도 안).
+    반환 True(글자 있음)/False(없음)/None(검사 불가 → 다음 방법으로)."""
+    if not _cf_ready(cfg):
+        return None
+    try:
+        import requests as _rq
+        acc = cfg.get("cf_account_id") or os.getenv("CF_ACCOUNT_ID")
+        tok = cfg.get("cf_api_token") or os.getenv("CF_API_TOKEN")
+        model = os.getenv("CF_VISION_MODEL") or "@cf/llava-hf/llava-1.5-7b-hf"
+        r = _rq.post(f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{model}",
+                     headers={"Authorization": f"Bearer {tok}"},
+                     json={"image": list(img_bytes), "max_tokens": 8,
+                           "prompt": "Does this image contain any written letters, words, numbers or "
+                                     "characters (any language), including on screens or signs? "
+                                     "Answer with exactly one word: yes or no."}, timeout=90)
+        if r.status_code != 200:
+            print(f"[images] 무료 글자 검수 HTTP {r.status_code}")
+            return None
+        ans = str(((r.json() or {}).get("result") or {}).get("description", "")).strip().lower()
+        if ans.startswith("yes"):
+            return True
+        if ans.startswith("no"):
+            return False
+        print(f"[images] 무료 글자 검수 응답 해석 불가: {ans[:40]!r}")
+    except Exception as e:
+        print(f"[images] 무료 글자 검수 실패: {type(e).__name__}: {str(e)[:80]}")
+    return None
+
+
+def _ocr_has_text(img_bytes):
+    """보조 검수: tesseract 한국어 모델이 있을 때만. 신뢰도 70 이상 2글자+ 단어가 2개 이상이면 글자 있음."""
+    import shutil, subprocess, tempfile
+    if not shutil.which("tesseract"):
+        return None
+    try:
+        langs = subprocess.run(["tesseract", "--list-langs"], capture_output=True, text=True).stdout
+        if "kor" not in langs:
+            return None
+        with tempfile.NamedTemporaryFile(suffix=".png") as f:
+            f.write(img_bytes); f.flush()
+            out = subprocess.run(["tesseract", f.name, "-", "-l", "kor+eng", "--psm", "11", "tsv"],
+                                 capture_output=True, text=True, timeout=60).stdout
+        n = 0
+        for line in out.splitlines()[1:]:
+            c = line.split("\t")
+            if len(c) == 12 and c[11].strip():
+                try:
+                    conf = float(c[10])
+                except ValueError:
+                    continue
+                if conf >= 70 and len(re.sub(r"[^0-9A-Za-z가-힣]", "", c[11])) >= 2:
+                    n += 1
+        return n >= 2
+    except Exception as e:
+        print(f"[images] OCR 검수 실패: {str(e)[:80]}")
+        return None
+
+
+def text_verdict(img_bytes, cfg):
+    """'clean'(글자 없음) / 'text'(글자 있음) / None(검사 수단 없음). 유료 허용 시 Gemini 우선."""
+    if os.getenv("IMAGE_ALLOW_PAID") == "1" and cfg.get("api_key"):
+        v = _check_text(img_bytes, cfg)
+        if v is not None:
+            return "clean" if v == "none" else "text"
+    for fn in (lambda: _cf_has_text(img_bytes, cfg), lambda: _ocr_has_text(img_bytes)):
+        v = fn()
+        if v is not None:
+            return "text" if v else "clean"
+    return None
+
+
 def generate_image(desc, cfg_images, out_dir, idx=0, category=""):
     """desc(한국어 설명)로 이미지 1장 생성 → 저장 경로 반환(실패 시 None)."""
     cfg_images = cfg_images or {}
@@ -187,9 +259,9 @@ def generate_image(desc, cfg_images, out_dir, idx=0, category=""):
         if not data and os.getenv("IMAGE_FREE_POLLINATIONS") == "1":
             data = _pollinations(build_prompt(_en_scene(desc), category, style), size)
             if data: LAST_KIND = "ai"
-        if not data and idx <= 1:
-            # 글자 썸네일은 대표 1장만, 글 제목으로(본문에 같은 제목 카드를 반복하면 오히려 저품질 신호)
-            data = _thumbnail(THUMB_TITLE or desc, category, size)
+        if not data and idx <= 1 and THUMB_TITLE:
+            # 글자 썸네일은 대표 1장만, 글 제목으로만(2026-12-15: 묘사문이 찍힌 카드 2장 발견 → 제목 없으면 만들지 않음)
+            data = _thumbnail(THUMB_TITLE, category, size)
         if not data and _image_paid_ok(cfg_images):
             data = _gemini(build_prompt(desc, category, style), cfg_images)
             if data: LAST_KIND = "ai"
@@ -208,26 +280,31 @@ def generate_image(desc, cfg_images, out_dir, idx=0, category=""):
     # 자동 확대검수(2026-09-16 개편): 글자가 멀쩡하면 그대로 쓰고, 깨졌으면 '대체'한다.
     # 종전 버그 — 재생성 결과를 다시 검수하지 않았고, 재생성이 실패하면 깨진 이미지를
     # 그대로 발행했다. 이제 통과할 때까지 교체하고, 끝내 안 되면 그 이미지는 버린다.
-    if data and LAST_KIND == "ai" and os.getenv("IMAGE_ALLOW_PAID") == "1":
-        v = _check_text(data, cfg_images)
+    # 자동 글자 검수 v4(2026-12-15): 무료 경로에도 적용(종전엔 유료일 때만 돌아 깨진 글자가 그대로 발행됐다).
+    # 글자가 보이면 무텍스트·구도 변경으로 최대 2회 재생성, 끝내 남으면 그 그림은 버린다(본문은 그림 없이 발행).
+    if data and LAST_KIND == "ai":
+        v = text_verdict(data, cfg_images)
         tries = 0
-        while v == "broken" and tries < 2:
+        while v == "text" and tries < 2:
             tries += 1
             extra = NO_TEXT_RETRY if tries == 1 else (NO_TEXT_RETRY + REFRAME_RETRY)
-            print(f"[images] 🔍 글자 깨짐 감지 → 대체 생성 {tries}/2")
-            _p2 = build_prompt(desc, category, style) + extra
-            d2 = (_gemini(_p2, cfg_images) if _image_paid_ok(cfg_images) else None) or (_cloudflare(build_prompt(_en_scene(desc), category, style) + extra, cfg_images, size) if _cf_ready(cfg_images) else None)
+            print(f"[images] 🔍 그림 속 글자 감지 → 재생성 {tries}/2")
+            d2 = None
+            if _cf_ready(cfg_images):
+                d2 = _cloudflare(build_prompt(_en_scene(desc), category, style) + extra, cfg_images, size)
+            if not d2 and _image_paid_ok(cfg_images):
+                d2 = _gemini(build_prompt(desc, category, style) + extra, cfg_images)
             if not d2:
                 break
-            data, v = d2, _check_text(d2, cfg_images)
-        if v == "broken":
-            print("[images] ⚠️ 2회 대체에도 글자 깨짐 → AI 이미지 폐기, 대체 경로로")
-            alt = _thumbnail(desc, category, size)
-            if alt:
-                data, LAST_KIND = alt, "photo"
-            else:
-                globals()["LAST_ERR"] = "글자 깨짐 반복 — 대체 이미지 없음(이미지 생략)"
-                data = None
+            data, v = d2, text_verdict(d2, cfg_images)
+        if v == "text":
+            print("[images] ⚠️ 재생성에도 글자 남음 → 이 그림은 쓰지 않음")
+            globals()["LAST_ERR"] = "그림 속 글자 반복 — 그림 생략"
+            data = _thumbnail(THUMB_TITLE, category, size) if (idx <= 1 and THUMB_TITLE) else None
+            if data:
+                LAST_KIND = "photo"
+        elif v is None:
+            print("[images] ⚠️ 글자 검수 수단 없음(무검수 통과)")
 
     if not data:
         globals()["LAST_ERR"] = globals().get("LAST_ERR") or f"provider '{provider}' 결과 없음(스톡 키·Pillow 확인)"
@@ -401,10 +478,10 @@ def _thumbnail(desc, category, size):
             draw.text((x, y), ln, font=font, fill=(255, 255, 255))
             y += line_h
         # 상단 카테고리 태그
-        tag = f"{category}".strip() or "Scripto"
+        tag = f"{category}".strip() or "원더랜드"
         draw.text((int(w * 0.06), int(h * 0.06)), tag, font=small, fill=(255, 255, 255))
         # 하단 브랜드
-        draw.text((int(w * 0.06), int(h * 0.90)), "Scripto", font=small, fill=(255, 255, 255))
+        draw.text((int(w * 0.06), int(h * 0.90)), "원더랜드", font=small, fill=(255, 255, 255))   # 2026-12-15: 도구 이름(Scripto) 대신 사이트 이름
     else:
         print("[images] 한글 폰트 없음 → 글자 없는 배경 썸네일 생성")
 

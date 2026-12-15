@@ -172,6 +172,16 @@ def collect_lane(cfg, cat, lane, n_slots, exclude):
     cand = _kept
     if len(cand) < before:
         print(f"  · 기종+주제 중복 {before - len(cand)}개 제외")
+    # 같은 검색 의도 차단(2026-12-15 대표 지시: 합치기 5쌍 재발 방지) — 공개 글 전체 대비, LLM 판정 + 규칙 백업
+    try:
+        import intent_guard
+        before = len(cand)
+        cand = intent_guard.filter_candidates(cand, extra_titles=list(exclude or []), chat=chat, llm_cfg=cfg.get("llm"),
+                                              site=((cfg.get("wordpress") or {}).get("site_url") or "https://wontheland.com").rstrip("/"))
+        if len(cand) < before:
+            print(f"  · 같은 의도 {before - len(cand)}개 제외")
+    except Exception as e:
+        print(f"  · 의도 중복 검사 건너뜀: {e}")
     # 형제 사이트(픽담) 동일 제목 회피(2026-09-08): 9/1 두 사이트가 완전히 같은 제목을
     # 생성한 실측 사고의 대칭 방어. 공개 제목만 사용, 회피 전용(내부링크 등 불사용).
     try:
@@ -692,7 +702,7 @@ def _run_category(cfg, cat, hist, auto_publish, img_budget=None):
                 "- 자주 나는 실수·실패 시나리오·조건 분기(예: '벽이 석고보드라면 A, 콘크리트라면 B')·"
                 "방법 2가지 장단 비교 중 3개 이상 포함 (겪지 않은 1인칭 경험담은 창작 금지)\n"
                 "- 실측형 수치 4개 이상(규격·가격대·시간·개수). 원문에 없는 수치는 범위로\n"
-                "- 분량 절대 기준: 본문 텍스트 1,800자 이상(원문이 짧아도 반드시 늘릴 것), H2 소제목 4개 이상\n"
+                "- 분량 절대 기준: 본문 텍스트 2,200자 이상(원문이 짧아도 반드시 늘릴 것), H2 소제목 4개 이상\n"
                 "- 소제목(h2/h3)·이미지·광고 자리(<div class=\"ad-slot\">)는 그대로 유지\n"
                 "[출력] 순수 HTML 본문만. 코드블록 금지. <p>로 시작.\n\n[원문]\n" + __import__("integrity").split_tail(a.get("html", ""))[0])
             neo = chat(fix_prompt, cfg["llm"], max_tokens=16000, temperature=0.7)

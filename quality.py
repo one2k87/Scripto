@@ -157,12 +157,13 @@ def check(article, other_texts, safety, recent=None):
     words = _words(t)
     reasons = []
 
-    min_chars = int(safety.get("min_chars", 1000))
+    # 2026-12-15 대표 지시(높은 품질): 하한 2,000자·H2 4개 — 설정값이 더 낮아도 이 아래로는 내려가지 않는다
+    min_chars = max(2000, int(safety.get("min_chars", 2000)))
     if len(t) < min_chars:
         reasons.append(f"분량부족({len(t)}자<{min_chars})")
 
-    if html.count("<h2") < int(safety.get("min_h2", 3)):
-        reasons.append("소제목부족(H2<3)")
+    if html.count("<h2") < max(4, int(safety.get("min_h2", 4))):
+        reasons.append("소제목부족(H2<4)")
 
     # 키워드 스터핑
     fk = (article.get("focus_keyword") or "").strip()
