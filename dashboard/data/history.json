@@ -1448,13 +1448,14 @@
       "slug": "senior-smartphone-photo-backup-google-naver-2026",
       "url": "https://wontheland.com/?p=3107",
       "post_id": 3107,
-      "status": "예약발행",
+      "status": "통합됨(비공개)",
       "kind": "long",
       "keyword": "시니어 스마트폰, 구글 포토와 네이버 MYBOX 중 어떤 사진 백업 서비스가 더 편할까요?",
       "category": "시니어 디지털",
       "intent": "evergreen",
       "date": "2026-10-16",
-      "series_id": ""
+      "series_id": "",
+      "merged_1215": true
     },
     {
       "title": "시니어 카카오톡 영상통화, 연결 안 될 때 재시도부터 하면 안 됩니다",
@@ -1721,13 +1722,14 @@
       "slug": "iphone-13-kakao-alarm-fix-3-ways",
       "url": "https://wontheland.com/?p=3444",
       "post_id": 3444,
-      "status": "예약발행",
+      "status": "통합됨(비공개)",
       "kind": "long",
       "keyword": "아이폰 13 카톡 알림 안옴 현상 해결하는 3가지 방법 (자녀가 알려드리는)",
       "category": "시니어 디지털",
       "intent": "evergreen",
       "date": "2026-11-04",
-      "series_id": ""
+      "series_id": "",
+      "merged_1215": true
     },
     {
       "title": "아이폰 15 데이터 안됨 증상, 무작정 통신사 전화부터 하면 안 되는 이유",
@@ -1864,13 +1866,14 @@
       "slug": "galaxy-s24-lockscreen-clock-size-setting",
       "url": "https://wontheland.com/galaxy-s24-lockscreen-clock-size-setting/",
       "post_id": 3514,
-      "status": "게시됨",
+      "status": "통합됨(비공개)",
       "kind": "long",
       "keyword": "갤럭시 s24 잠금 화면 설정 시계와 위젯 글자 크기 키우는 방법 3단계",
       "category": "시니어 디지털",
       "intent": "evergreen",
       "date": "2026-11-11",
-      "series_id": ""
+      "series_id": "",
+      "merged_1215": true
     },
     {
       "title": "원격제어 앱 사기 대처, 당장 전원부터 꺼야 할까요?",
@@ -2046,13 +2049,14 @@
       "slug": "iphone13-sound-control-fix",
       "url": "https://wontheland.com/iphone13-sound-control-fix/",
       "post_id": 3787,
-      "status": "게시됨",
+      "status": "통합됨(비공개)",
       "kind": "long",
       "keyword": "부모님 아이폰 13 소리 조절 안됨 문제 해결하는 4단계 방법",
       "category": "시니어 디지털",
       "intent": "evergreen",
       "date": "2026-11-26",
-      "series_id": ""
+      "series_id": "",
+      "merged_1215": true
     },
     {
       "title": "아이폰 벨소리 안남, 3단계로 바로 푸는 설정 점검",
@@ -2176,13 +2180,14 @@
       "slug": "iphone-15-force-restart-senior-guide",
       "url": "https://wontheland.com/iphone-15-force-restart-senior-guide/",
       "post_id": 3863,
-      "status": "게시됨",
+      "status": "통합됨(비공개)",
       "kind": "long",
       "keyword": "아이폰 15 화면 갑자기 꺼짐 현상 발생 시 시니어 부모님 폰 강제 재부팅 해결 방법",
       "category": "시니어 디지털",
       "intent": "evergreen",
       "date": "2026-12-07",
-      "series_id": ""
+      "series_id": "",
+      "merged_1215": true
     },
     {
       "title": "아이폰 사진 컴퓨터로 옮기기, 케이블만 꽂으면 5분 안에 끝납니다",
