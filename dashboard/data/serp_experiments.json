@@ -320,5 +320,65 @@
   "new_title": "갤럭시 꺼진 화면 시계 설정, AOD 없는 A15 커버 화면 위젯 켜기",
   "old_meta": "",
   "new_meta": "꺼진 화면 시계 설정은 설정의 Always On Display를 켜면 됩니다. AOD 기능이 없는 갤럭시 A15에서 커버 화면 위젯과 잠금화면 시계를 켜는 방법을 3단계로 명확하게 알려드립니다."
+ },
+ {
+  "post_id": 3539,
+  "url": "https://wontheland.com/galaxy-s24-screen-capture-button-guide",
+  "type": "title",
+  "at": "2026-12-18T11:28",
+  "before": {
+   "impr": 86,
+   "clicks": 2,
+   "ctr": 0.0233,
+   "pos": 8.9
+  },
+  "queries": [
+   [
+    "카톡 내용 캡쳐 알림",
+    1
+   ]
+  ],
+  "old_title": "갤럭시 S24 화면 캡쳐 방법, 버튼·손날·스크롤 캡처 3가지",
+  "new_title": "카톡 내용 캡쳐 알림 없이 갤럭시 S24 버튼·손날 캡처 방법",
+  "old_meta": "",
+  "new_meta": "카톡 내용 캡쳐 시 상대방에게 알림은 가지 않으며, 갤럭시 S24에서 버튼과 손날 제스처로 화면을 캡처하는 2가지 방법을 각각 2단계 설정과 사용법으로 나누어 정리해 드립니다."
+ },
+ {
+  "post_id": 3526,
+  "url": "https://wontheland.com/mobile-id-card-issuance-senior-guide",
+  "type": "qa",
+  "at": "2026-12-18T11:29",
+  "before": {
+   "impr": 33,
+   "clicks": 1,
+   "ctr": 0.0303,
+   "pos": 25.6
+  },
+  "queries": [
+   [
+    "모바일 신분증 발급 방법",
+    3
+   ],
+   [
+    "모바일 주민등록증",
+    2
+   ],
+   [
+    "ic 주민등록증 발급",
+    1
+   ],
+   [
+    "ic 주민등록증 발급 방법",
+    1
+   ],
+   [
+    "ic주민등록증 발급방법",
+    1
+   ]
+  ],
+  "added_qa": [
+   "모바일 신분증 만드는법",
+   "모바일 신분증 온라인 발급 방법"
+  ]
  }
 ]
