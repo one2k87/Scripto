@@ -163,7 +163,24 @@
   ],
   "added_qa": [
    "패스 앱 설치"
-  ]
+  ],
+  "eval": {
+   "before": {
+    "impr": 0,
+    "clicks": 0,
+    "ctr": 0.0,
+    "pos": 0.0
+   },
+   "after": {
+    "impr": 0,
+    "clicks": 0,
+    "ctr": 0.0,
+    "pos": 0.0
+   },
+   "days": 12,
+   "at": "2026-12-18"
+  },
+  "result": "표본부족"
  },
  {
   "post_id": 3127,
@@ -243,5 +260,65 @@
   "added_qa": [
    "아이폰 비번 분실 초기화"
   ]
+ },
+ {
+  "post_id": 3541,
+  "url": "https://wontheland.com/galaxy-s24-battery-replacement-cost-and-checklist",
+  "type": "title",
+  "at": "2026-12-18T10:13",
+  "before": {
+   "impr": 475,
+   "clicks": 5,
+   "ctr": 0.0105,
+   "pos": 8.6
+  },
+  "queries": [
+   [
+    "s24 배터리 교체 비용",
+    47
+   ],
+   [
+    "갤럭시 s24 배터리 교체 비용",
+    23
+   ],
+   [
+    "갤럭시s24 배터리 교체비용",
+    20
+   ],
+   [
+    "갤럭시 s24 울트라 배터리 교체 비용",
+    16
+   ],
+   [
+    "s24 울트라 배터리 교체 비용",
+    15
+   ]
+  ],
+  "old_title": "s24 배터리 교체 비용, 무상 수리 조건 2가지와 울트라 모델별 가격",
+  "new_title": "s24 배터리 교체 비용, 울트라 모델별 가격과 2가지 무상 수리 조건",
+  "old_meta": "",
+  "new_meta": "갤럭시 S24 배터리 교체 비용은 모델별로 약 5만 원대에서 울트라 6만 원대이며, 기본·플러스·울트라 모델별 공식 수리비와 보증기간 및 성능 기준에 따른 2가지 무상 교체 조건을 3단계로 정리해 알려드립니다."
+ },
+ {
+  "post_id": 3490,
+  "url": "https://wontheland.com/galaxy-a15-screen-off-clock-setting",
+  "type": "title",
+  "at": "2026-12-18T10:13",
+  "before": {
+   "impr": 35,
+   "clicks": 0,
+   "ctr": 0.0,
+   "pos": 5.7
+  },
+  "queries": [
+   [
+    "꺼진 화면 시계 설정",
+    1
+   ]
+  ],
+  "old_title": "갤럭시 A15 꺼진 화면 시계, AOD 없을 때 대신 켜는 2가지",
+  "new_title": "갤럭시 꺼진 화면 시계 설정, AOD 없는 A15 커버 화면 위젯 켜기",
+  "old_meta": "",
+  "new_meta": "꺼진 화면 시계 설정은 설정의 Always On Display를 켜면 됩니다. AOD 기능이 없는 갤럭시 A15에서 커버 화면 위젯과 잠금화면 시계를 켜는 방법을 3단계로 명확하게 알려드립니다."
  }
 ]
