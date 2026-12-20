@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14 18:14",
+ "at": "2026-12-21 08:58",
  "site": "wontheland.com",
  "seed_collected": "2026-11-26 (서치어드바이저 11/25 갱신분, 사용자 캡처)",
  "posts": [
@@ -170,6 +170,16 @@
    "gap_share": 0.0
   },
   {
+   "post_id": 3151,
+   "title": "갤럭시 A25 배터리 빨리 닳음, 정품 교체 시기와 용량 비교",
+   "link": "https://wontheland.com/galaxy-a25-battery-drain-replacement-comparison/",
+   "impr": 1,
+   "clicks": 2,
+   "gap_impr": 0,
+   "gap_keywords": [],
+   "gap_share": 0.0
+  },
+  {
    "post_id": 3134,
    "title": "알뜰폰 유심 교체 후 등록하는 법, 새 휴대폰에 혼자서 3단계로",
    "link": "https://wontheland.com/senior-low-cost-phone-usim-change/",
@@ -267,9 +277,16 @@
    "keyword": "시니어폰으로 교체방법",
    "impr": 1,
    "clicks": 2,
-   "post_id": null,
-   "verdict": "담당 글 불명",
-   "cover": null
+   "post_id": 3151,
+   "matched": "추정",
+   "title": "갤럭시 A25 배터리 빨리 닳음, 정품 교체 시기와 용량 비교",
+   "link": "https://wontheland.com/galaxy-a25-battery-drain-replacement-comparison/",
+   "cover": 0.11,
+   "verdict": "제목에 없음",
+   "missing": [
+    "시니어폰으로",
+    "교체방법"
+   ]
   },
   {
    "keyword": "혼자서끝내는법",
