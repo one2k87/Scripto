@@ -508,5 +508,27 @@
    "구글 계정 본인 인증을 할 수 없습니다",
    "구글 비번 까먹었을때"
   ]
+ },
+ {
+  "post_id": 3229,
+  "url": "https://wontheland.com/galaxy-s24-wifi-disconnect-network-reset",
+  "type": "title",
+  "at": "2026-12-22T13:06",
+  "before": {
+   "impr": 41,
+   "clicks": 1,
+   "ctr": 0.0244,
+   "pos": 6.7
+  },
+  "queries": [
+   [
+    "s24 ultra",
+    1
+   ]
+  ],
+  "old_title": "갤럭시 S24 와이파이 끊김, 네트워크 설정으로 해결하는 법",
+  "new_title": "S24 Ultra 와이파이 끊김, 네트워크 초기화 3단계 해결법",
+  "old_meta": "",
+  "new_meta": "S24 Ultra 와이파이 끊김 현상은 네트워크 설정 오류가 주원인입니다. 본문에서 네트워크 초기화, Wi-Fi 7 설정 변경, 공유기 재부팅의 3단계 해결법을 정리해 드립니다."
  }
 ]

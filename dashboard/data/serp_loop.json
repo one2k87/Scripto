@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T12:04",
+ "updated_at": "2026-12-22T13:06",
  "window": [
   "2026-11-23",
   "2026-12-20"
@@ -44,7 +44,7 @@
   {
    "id": 3876,
    "url": "https://wontheland.com/galaxy-lock-screen-clock-size-adjustment",
-   "title": "갤럭시 잠금화면 시계 크기, 3분 만에 최대로 키우는 조작법",
+   "title": "갤럭시 잠금화면 시계 길게 늘리고 크기 키우는 설정 3단계",
    "impr": 108,
    "clicks": 1,
    "ctr": 0.0093,
@@ -244,15 +244,7 @@
    "action": "qa",
    "missing": [
     [
-     "지메일 비밀번호 찾기",
-     2
-    ],
-    [
-     "구글 계정 본인 인증을 할 수 없습니다",
-     1
-    ],
-    [
-     "구글 비번 까먹었을때",
+     "google 계정 복구 페이지 접속",
      1
     ]
    ]
@@ -598,7 +590,7 @@
    "id": 3470,
    "url": "https://wontheland.com/iphone-13-wifi-fix",
    "title": "아이폰 13 와이파이 연결 안됨, 순서대로 확인할 해결 방법 3가지",
-   "age": 45
+   "age": 46
   },
   {
    "id": 3458,
@@ -610,13 +602,13 @@
    "id": 3456,
    "url": "https://wontheland.com/iphone-15-data-error-senior-guide",
    "title": "아이폰 15 데이터 안됨 증상, 무작정 통신사 전화부터 하면 안 되는 이유",
-   "age": 46
+   "age": 47
   },
   {
    "id": 3430,
    "url": "https://wontheland.com/galaxy-folder-phone-kakaotalk-install",
    "title": "갤럭시 폴더폰 카톡 설치 방법, 설치와 연동 실전 순서",
-   "age": 48
+   "age": 49
   },
   {
    "id": 3243,
@@ -646,7 +638,7 @@
    "id": 2739,
    "url": "https://wontheland.com/senior-smartphone-joint-certificate-2026-11",
    "title": "공동인증서 스마트폰 발급 방법, 더 간편해진 순서",
-   "age": 73
+   "age": 74
   },
   {
    "id": 2725,
@@ -670,7 +662,7 @@
    "id": 2673,
    "url": "https://wontheland.com/senior-hospital-kiosk-registration",
    "title": "병원 키오스크 접수, 혼자서도 어렵지 않은 순서",
-   "age": 82
+   "age": 83
   },
   {
    "id": 2646,
@@ -682,7 +674,7 @@
    "id": 2640,
    "url": "https://wontheland.com/smartphone-photo-google-photos-backup-senior",
    "title": "구글 포토 자동 백업 방법, 스마트폰 사진 저장하는 순서",
-   "age": 86
+   "age": 87
   },
   {
    "id": 2620,
@@ -700,7 +692,7 @@
    "id": 2596,
    "url": "https://wontheland.com/senior-train-ticket-app-reservation",
    "title": "기차표 예매 앱, 도움 없이 혼자 예매하는 방법",
-   "age": 92
+   "age": 93
   }
  ],
  "gaps": [
@@ -709,86 +701,31 @@
  ],
  "acted": [
   {
-   "post_id": 3876,
-   "url": "https://wontheland.com/galaxy-lock-screen-clock-size-adjustment",
+   "post_id": 3229,
+   "url": "https://wontheland.com/galaxy-s24-wifi-disconnect-network-reset",
    "type": "title",
-   "at": "2026-12-22T12:04",
-   "before": {
-    "impr": 108,
-    "clicks": 1,
-    "ctr": 0.0093,
-    "pos": 6.8
-   },
-   "queries": [
-    [
-     "갤럭시 잠금화면 시계 길게",
-     5
-    ],
-    [
-     "갤럭시 잠금화면 시계 늘어남",
-     4
-    ],
-    [
-     "갤럭시 잠금화면 시계 크기",
-     3
-    ],
-    [
-     "홈 화면 시계 크게",
-     3
-    ],
-    [
-     "잠금화면 시계 크기",
-     2
-    ]
-   ],
-   "old_title": "갤럭시 잠금화면 시계 크기, 3분 만에 최대로 키우는 조작법",
-   "new_title": "갤럭시 잠금화면 시계 길게 늘리고 크기 키우는 설정 3단계",
-   "old_meta": "",
-   "new_meta": "갤럭시 잠금화면 시계는 편집 모드에서 모서리 조절점을 당겨 크기를 키우고 길게 늘릴 수 있습니다. 기본 설정에서 시계 스타일을 선택하고, 크기를 조절한 뒤 저장하는 3단계 방법을 구체적으로 알려드립니다."
-  },
-  {
-   "post_id": 3798,
-   "url": "https://wontheland.com/google-account-recovery-verification-guide",
-   "type": "qa",
-   "at": "2026-12-22T12:04",
+   "at": "2026-12-22T13:06",
    "before": {
     "impr": 41,
-    "clicks": 0,
-    "ctr": 0.0,
-    "pos": 15.1
+    "clicks": 1,
+    "ctr": 0.0244,
+    "pos": 6.7
    },
    "queries": [
     [
-     "구글 비밀번호 찾기",
-     7
-    ],
-    [
-     "구글 비밀번호 찾기 안됨",
-     5
-    ],
-    [
-     "구글 계정 비밀번호 찾기",
-     2
-    ],
-    [
-     "지메일 비밀번호 찾기",
-     2
-    ],
-    [
-     "google 계정 복구 페이지 접속",
+     "s24 ultra",
      1
     ]
    ],
-   "added_qa": [
-    "지메일 비밀번호 찾기",
-    "구글 계정 본인 인증을 할 수 없습니다",
-    "구글 비번 까먹었을때"
-   ]
+   "old_title": "갤럭시 S24 와이파이 끊김, 네트워크 설정으로 해결하는 법",
+   "new_title": "S24 Ultra 와이파이 끊김, 네트워크 초기화 3단계 해결법",
+   "old_meta": "",
+   "new_meta": "S24 Ultra 와이파이 끊김 현상은 네트워크 설정 오류가 주원인입니다. 본문에서 네트워크 초기화, Wi-Fi 7 설정 변경, 공유기 재부팅의 3단계 해결법을 정리해 드립니다."
   }
  ],
- "evaluated": 3,
+ "evaluated": 0,
  "experiments": {
-  "total": 13,
+  "total": 14,
   "improved": 0,
   "reverted": 0
  }
