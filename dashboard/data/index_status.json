@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-25T10:54:26",
+ "updated_at": "2026-12-25T12:07:55",
  "site": "https://wontheland.com",
  "checked": 30,
- "indexed": 22,
+ "indexed": 23,
  "ghosts": [],
  "posts_diag": {
   "http": 200,
-  "body_head": "[{\"modified\":\"2026-12-22T13:06:37\",\"link\":\"https:\\/\\/wontheland.com\\/galaxy-s24-wifi-disconnect-network-reset\\/\"},{\"modi"
+  "body_head": "[{\"modified\":\"2026-12-25T11:02:32\",\"link\":\"https:\\/\\/wontheland.com\\/iphone13-call-reception-error-senior-guide\\/\"},{\"mo"
  },
  "posts_n": 30,
  "results": [
@@ -17,7 +17,7 @@
    "lastCrawl": "2026-12-23"
   },
   {
-   "url": "https://wontheland.com/galaxy-s24-wifi-disconnect-network-reset/",
+   "url": "https://wontheland.com/iphone13-call-reception-error-senior-guide/",
    "verdict": "PASS",
    "state": "Submitted and indexed",
    "lastCrawl": "2026-12-20"
@@ -145,7 +145,7 @@
   {
    "url": "https://wontheland.com/senior-low-cost-phone-usim-change/",
    "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "lastCrawl": ""
   },
   {
@@ -185,10 +185,10 @@
    "lastCrawl": "2026-12-20"
   },
   {
-   "url": "https://wontheland.com/galaxy-s24-phone-call-error-network-reset/",
-   "verdict": "NEUTRAL",
-   "state": "Discovered - currently not indexed",
-   "lastCrawl": ""
+   "url": "https://wontheland.com/galaxy-s24-wifi-disconnect-network-reset/",
+   "verdict": "PASS",
+   "state": "Submitted and indexed",
+   "lastCrawl": "2026-12-20"
   }
  ],
  "history": [
@@ -273,9 +273,9 @@
   {
    "d": "2026-12-25",
    "posts": 30,
-   "indexed": 22,
+   "indexed": 23,
    "checked": 30
   }
  ],
- "post_indexed": 21
+ "post_indexed": 22
 }

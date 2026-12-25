@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T11:02",
+ "updated_at": "2026-12-25T12:17",
  "window": [
   "2026-11-26",
   "2026-12-23"
@@ -734,38 +734,7 @@
   "홈 화면 시계 크게",
   "아이폰 비밀번호 초기화"
  ],
- "acted": [
-  {
-   "post_id": 3640,
-   "url": "https://wontheland.com/iphone13-call-reception-error-senior-guide",
-   "type": "qa",
-   "at": "2026-12-25T11:02",
-   "before": {
-    "impr": 34,
-    "clicks": 0,
-    "ctr": 0.0,
-    "pos": 15.0
-   },
-   "queries": [
-    [
-     "아이폰 전화 수신 안됨",
-     6
-    ],
-    [
-     "아이폰 전화 안옴",
-     1
-    ],
-    [
-     "아이폰 지금 거신 전화는 발신이 금지 되어 있습니다",
-     1
-    ]
-   ],
-   "added_qa": [
-    "아이폰 전화 안옴",
-    "아이폰 지금 거신 전화는 발신이 금지 되어 있습니다"
-   ]
-  }
- ],
+ "acted": [],
  "evaluated": 0,
  "experiments": {
   "total": 15,
