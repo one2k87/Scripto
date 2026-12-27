@@ -295,6 +295,13 @@ jobs:
         continue-on-error: true
         run: python scripts/serp_loop.py
 
+      # 사이트 탭 자동 구성(2026-12-28 대표 지시): 글이 쌓인 영역은 메뉴 탭, 15편 넘게 몰린 영역은 하위 탭으로 분할.
+      # 이 스크립트가 만든 메뉴 항목(auto-tab)만 관리한다. 맨 위 탭 수는 data/site_categories.json tabs.max_top.
+      - name: 사이트 탭 자동 구성
+        if: always()
+        continue-on-error: true
+        run: python scripts/site_structure.py
+
       # 키트 기술 게이트(로드맵 v3): 매일 자동 발행 성공/실패 한 줄. 스크립토 세션이 _Master_Context/kit_gate_log.md로 옮긴다.
       - name: 키트 가동 기록
         if: always() && github.event_name == 'schedule'

@@ -368,13 +368,32 @@ def _pick_subtopics(cat, n=0):
     return [subs[(start + i) % len(subs)] for i in range(min(k, len(subs)))]
 
 
+def _inject_areas(cat, subs, orig_desc):
+    """세부 영역 목록을 카테고리 설명에 넣어 주제 생성이 그 영역 안에서 나오게 한다."""
+    out = dict(cat)
+    if not subs:
+        return out
+    _focus = "\n".join(f"{i+1}) {s['name']} — {s['focus']}" for i, s in enumerate(subs))
+    out["desc"] = (f"{orig_desc}\n\n"
+                   "[세부 영역 — 아래 전부가 이 사이트의 범위다]\n"
+                   f"{_focus}\n"
+                   "※ 오늘 뽑는 주제들은 '서로 다른 영역'에서 하나씩 고른다. "
+                   "한 영역에서 둘 이상 뽑지 말 것(같은 날 비슷한 글이 나와 중복으로 폐기된다). "
+                   f"※ 앞번호({subs[0]['name']})를 우선 고려하되 거기서 좋은 주제가 "
+                   "없으면 주저 말고 다른 영역으로 넘어갈 것.")
+    print(f"  · 세부 영역 {len(subs)}개 개방 (오늘 선두: {subs[0]['name']})")
+    return out
+
+
 def _match_subtopic(text, subs):
     """생성된 글을 어느 하위 카테고리에 넣을지 판정(제목·키워드 기준, 실패 시 None=상위)."""
     t = str(text or "")
     best, score = None, 0
     for s in subs:
-        words = [w for w in re.split(r"[,·\s]+", (s.get("focus") or "") + " " + s.get("name", "")) if len(w) >= 2]
-        hit = sum(1 for w in words if w in t)
+        words = [w for w in re.split(r"[,·\s]+", (s.get("focus") or "") + " " + s.get("name", "") + " "
+                                     + " ".join(s.get("seeds") or [])) if len(w) >= 2]
+        hit = sum(1 for w in set(words) if w in t)
+        hit += 0.5 if (hit and s.get("parent")) else 0   # 동점이면 더 좁은(하위) 영역
         if hit > score:
             best, score = s, hit
     return best if score else None
@@ -522,19 +541,43 @@ def _run_category(cfg, cat, hist, auto_publish, img_budget=None):
     resolver = make_image_resolver(cfg, auto_publish, name, img_budget)
 
     # 오늘의 하위 영역 주입(토픽 클러스터) — 주제 생성이 이 영역 안에서 나오게 한다
-    _subs_today = _pick_subtopics(cat)          # 전 영역 개방(순서만 날짜로 회전)
+    # 2026-12-28: 영역 목록은 topic_frontier가 관리한다(고갈 영역 휴식·금지어 영역 제외·새 영역 자동 발견).
     _orig_desc = cat.get("desc", "")
-    if _subs_today:
-        _focus = "\n".join(f"{i+1}) {s['name']} — {s['focus']}" for i, s in enumerate(_subs_today))
+    _base_cat = dict(cat)
+    _frontier, _tf = None, None
+    _ban = (cfg.get("safety", {}) or {}).get("blocklist_extra", []) or []
+    _site_url = ((cfg.get("wordpress") or {}).get("site_url") or "https://wontheland.com").rstrip("/")
+    _titles_hist = [a.get("title", "") for a in hist["articles"] if a.get("category") == name][-60:]
+
+    def _expand(empty_today=False):
+        if _tf.need_expand(_frontier, empty_today=empty_today):
+            print("  · 주제 영역 자동 확장 시도" + (" (오늘 주제 0개)" if empty_today else ""))
+            _tf.expand(_frontier, _base_cat, chat, cfg["llm"], cfg.get("metrics", {}), _ban, _titles_hist,
+                       blocked=lambda t: topics.is_blocked(t, _ban), offniche=topics.is_offniche)
+
+    try:
+        import topic_frontier as _tf
+        _frontier = _tf.load()
+        _tf.sync(_frontier, cat.get("subtopics") or [], _ban)
+        _tf.refresh_counts(_frontier, _site_url)
+        _expand()
+        _subs_today = _tf.as_subtopics(_tf.order_today(_frontier))
         cat = dict(cat)
-        cat["desc"] = (f"{cat.get('desc','')}\n\n"
-                       "[세부 영역 — 아래 전부가 이 사이트의 범위다]\n"
-                       f"{_focus}\n"
-                       "※ 오늘 뽑는 주제들은 '서로 다른 영역'에서 하나씩 고른다. "
-                       "한 영역에서 둘 이상 뽑지 말 것(같은 날 비슷한 글이 나와 중복으로 폐기된다). "
-                       f"※ 앞번호({_subs_today[0]['name']})를 우선 고려하되 거기서 좋은 주제가 "
-                       "없으면 주저 말고 다른 영역으로 넘어갈 것.")
-        print(f"  · 세부 영역 {len(_subs_today)}개 개방 (오늘 선두: {_subs_today[0]['name']})")
+        cat["subtopics"] = _tf.as_subtopics(_tf.usable(_frontier))   # 글 배치(하위 카테고리)에도 같은 목록
+        _base_cat["subtopics"] = cat["subtopics"]
+        _pol = [a["name"] for a in _frontier["areas"] if a.get("status") == "policy"]
+        _sat = [a["name"] for a in _frontier["areas"] if a.get("status") == "saturated"]
+        if _pol or _sat:
+            print(f"  · 제외 영역 — 금지어: {_pol or '없음'} · 휴식: {_sat or '없음'}")
+    except Exception as e:
+        print(f"  · 주제 영역 관리 건너뜀(기존 순환 사용): {e}")
+        _frontier = None
+        _subs_today = _pick_subtopics(cat)          # 전 영역 개방(순서만 날짜로 회전)
+    _subs_today = _subs_today[:6]
+    if _subs_today:
+        _keep_subs = cat.get("subtopics")
+        cat = _inject_areas(_base_cat, _subs_today, _orig_desc)
+        cat["subtopics"] = _keep_subs
 
     # 이 카테고리의 과거 글만으로 중복방지 + 내부링크
     cat_hist = [a for a in hist["articles"] if a.get("category") == name]
@@ -569,9 +612,30 @@ def _run_category(cfg, cat, hist, auto_publish, img_budget=None):
             if _more:
                 print(f"  · 보충 {len(_more)}건(영역 제한 없이 재수집)")
                 got = got + _more
+        # 2026-12-28: 이 레인이 빈손이면 앞에 선 영역을 기록하고, 새 영역을 찾아 같은 실행 안에서 한 번 더 시도
+        if not got and _frontier is not None and _subs_today:
+            try:
+                _tf.on_empty_run(_frontier, _subs_today[0])
+                _expand(empty_today=True)
+                _retry_subs = _tf.as_subtopics(_tf.order_today(_frontier))[:6]
+                if _retry_subs and _retry_subs[0]["slug"] != _subs_today[0]["slug"]:
+                    _subs_today = _retry_subs
+                    cat = _inject_areas(_base_cat, _subs_today, _orig_desc)
+                    cat["subtopics"] = _tf.as_subtopics(_tf.usable(_frontier))
+                    print(f"  · 영역을 바꿔 재시도 (선두: {_subs_today[0]['name']})")
+                    got = collect_lane(cfg, cat, lane, need[lane], exclude)
+            except Exception as e:
+                print(f"  · 영역 재시도 건너뜀: {e}")
+        if _frontier is not None:
+            _tf.on_topics(_frontier, got, lambda k: _match_subtopic(k, cat.get("subtopics") or []))
         topic_q[lane] = got
         print(f"  · 주제:", [t["keyword"] for t in got])
         exclude += [t["keyword"] for t in got]
+    if _frontier is not None:
+        try:
+            _tf.save(_frontier)
+        except Exception as e:
+            print(f"  · 영역 상태 저장 실패: {e}")
 
     # 슬롯 → 작업 목록 구성(주제 배정). 내부링크는 과거 글 기준(병렬 안전).
     related = [{"title": r["title"], "slug": r.get("slug", ""),
@@ -617,8 +681,9 @@ def _run_category(cfg, cat, hist, auto_publish, img_budget=None):
             # 하위 카테고리 배치(상위는 그대로 유지 — 사이트 구조만 깊어진다)
             _sub = _match_subtopic(f"{a.get('title','')} {a.get('keyword','')}", cat.get("subtopics") or [])
             if _sub:
-                a["wp_parent_category"] = cat.get("wp_category", name)
-                a["wp_parent_slug"] = cat.get("wp_slug", "")
+                _par = next((x for x in (cat.get("subtopics") or []) if _sub.get("parent") and x["slug"] == _sub["parent"]), None)
+                a["wp_parent_category"] = _par["name"] if _par else cat.get("wp_category", name)
+                a["wp_parent_slug"] = _par["slug"] if _par else cat.get("wp_slug", "")
                 a["wp_category"] = _sub["name"]
                 a["wp_category_slug"] = _sub.get("slug", "")
             # 독창성 층(2026-10-10): 하위 영역에 맞는 실측 표·도구·공공 화면을 본문에 끼운다.

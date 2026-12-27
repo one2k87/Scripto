@@ -1,0 +1,45 @@
+name: 사이트 탭 구성 (수동·주간)
+# 2026-12-28: 탭 자동 구성을 발행과 따로 돌려 볼 수 있게(시험 실행 dry=true). 발행 작업(daily-blog)에도 같은 단계가 들어 있다.
+on:
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "시험만(true) / 적용(false)"
+        default: "true"
+  schedule:
+    - cron: "17 22 * * 0"   # 매주 월 07:17 KST
+permissions:
+  contents: write
+concurrency:
+  group: scripto-site-structure
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: config.json 생성 (시크릿에서)
+        env:
+          LLM_PROVIDER: ${{ secrets.LLM_PROVIDER }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_API_KEY_PAID: ${{ secrets.LLM_API_KEY_PAID }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          WP_ENABLED: "1"
+          WP_SITE: ${{ secrets.WP_SITE }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          BLOCKLIST_EXTRA: ${{ secrets.BLOCKLIST_EXTRA }}
+        run: python build_config.py && python scripts/apply_site_categories.py
+      - name: 탭 구성
+        run: python scripts/site_structure.py ${{ (github.event_name == 'workflow_dispatch' && github.event.inputs.dry != 'false') && '--dry' || '' }}
+      - name: 결과 커밋
+        if: github.event_name == 'schedule' || github.event.inputs.dry == 'false'
+        run: |
+          git config user.name "scripto-bot"; git config user.email "bot@users.noreply.github.com"
+          git add dashboard/data/topic_frontier.json dashboard/data/site_structure.json 2>/dev/null || true
+          git commit -m "사이트 탭 구성: $(date -u '+%Y-%m-%d %H:%M')" || exit 0
+          git pull --rebase -q && git push -q
