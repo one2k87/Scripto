@@ -179,6 +179,18 @@ def sync_tabs(wp, st, cats, dry):
         want.append((a, "area", a["parent"]))
     print(f"[탭] 원하는 탭 {len(want)}개 · 현재 자동 탭 {len(mine)}개 · 맨 위 {min(len(top), max_top)}개")
 
+    # 법적 페이지 묶기(12/28 대표 결정 「맨 위로 올리기」): 문의·개인정보처리방침·이용약관·면책조항을
+    # 「소개」 펼침 메뉴 아래로 옮겨 맨 위 자리를 영역 탭에 준다. 페이지 자체는 그대로 열린다.
+    legal = [int(x) for x in (TABS.get("legal_items") or [])] if TABS.get("group_legal") else []
+    legal_parent = int(TABS.get("legal_parent") or 0)
+    if legal and legal_parent:
+        for n, it in enumerate([x for x in others if x["id"] in legal]):
+            want_order = 50 + legal.index(it["id"])
+            if it.get("parent") != legal_parent or it.get("menu_order") != want_order:
+                print(f"[탭] 법적 페이지 → 소개 아래: {re.sub(r'<[^>]+>', '', it.get('title', {}).get('rendered', ''))}{' [DRY]' if dry else ''}")
+                if not dry:
+                    wp.post(f"menu-items/{it['id']}", {"parent": legal_parent, "menu_order": want_order})
+                it["parent"] = legal_parent
     # 맨 위 순서(12/28 정정): 기존 항목 순서는 tabs.top_order(메뉴 항목 id 목록)로 고정한다.
     # 첫 적용 때 API 순서로 다시 매기다 「도구 모음」이 HOME 앞으로 간 사고가 있었다.
     fixed = [int(x) for x in (TABS.get("top_order") or [])]
