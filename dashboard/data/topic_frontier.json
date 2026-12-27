@@ -57,7 +57,7 @@
       "posts": 3
     },
     {
-      "name": "화면소리설정",
+      "name": "화면·소리 설정",
       "slug": "senior-display-sound-settings",
       "focus": "화면 밝기, 시계 위젯, 캡처 및 벨소리와 알림음 조절",
       "parent": "senior-smartphone-guide",
@@ -68,7 +68,7 @@
       "posts": 11
     },
     {
-      "name": "오류먹통해결",
+      "name": "오류·먹통 해결",
       "slug": "senior-troubleshooting-repair",
       "focus": "화면 멈춤, 터치 먹통, 잠금 해제 및 기기 초기화 문제 해결",
       "parent": "senior-smartphone-guide",
@@ -79,7 +79,7 @@
       "posts": 7
     },
     {
-      "name": "사진데이터관리",
+      "name": "사진·데이터 관리",
       "slug": "senior-photo-data-management",
       "focus": "사진 백업 및 PC 전송, 파일 정리와 인화 방법",
       "parent": "senior-smartphone-guide",
@@ -90,7 +90,7 @@
       "posts": 6
     },
     {
-      "name": "앱계정활용",
+      "name": "앱·계정 활용",
       "slug": "senior-apps-and-accounts",
       "focus": "구글 계정 관리, 필수 앱 설치 및 인증서 발급",
       "parent": "senior-smartphone-guide",

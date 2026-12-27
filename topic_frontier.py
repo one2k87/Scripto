@@ -183,7 +183,7 @@ def expand(st, cat, chat, llm_cfg, mcfg, ban, titles, blocked=None, offniche=Non
         "조건: 위 니치 안에서 아직 다루지 않은 생활 장면이어야 한다(예: 은행·병원·교통·쇼핑·사진·영상통화·"
         "TV·생활기기처럼 어르신이 실제로 막히는 디지털 상황). 금융 상품 추천·건강 치료·투자·사기 대응은 제외.\n"
         "각 영역마다 실제 사람들이 검색할 짧은 검색어 5개(2~4단어)를 함께 낸다.\n"
-        '다른 말 없이 JSON 배열만: [{"name":"영역 이름(2~8자)","slug":"english-slug","focus":"다룰 장면 나열",'
+        '다른 말 없이 JSON 배열만: [{"name":"영역 이름(띄어쓰기·가운뎃점을 살린 자연스러운 한국어, 예: 은행 앱, 병원·약국)","slug":"english-slug","focus":"다룰 장면 나열",'
         '"seeds":["검색어1","검색어2","검색어3","검색어4","검색어5"]}] — 6개.')
     try:
         raw = chat(prompt, llm_cfg, max_tokens=1600, temperature=0.8)

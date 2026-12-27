@@ -95,7 +95,7 @@ def split_one(wp, st, cats, chat, llm_cfg, ban, dry):
     print(f"[분할] {area['name']} {len(rows)}편 → 하위 영역 제안 요청")
     prompt = (
         f"블로그 '{area['name']}' 분류에 글이 {len(rows)}편 몰려 있다. 독자가 메뉴에서 찾기 쉽게 하위 분류 2~4개로 나눈다.\n"
-        "조건: 하위 분류마다 글이 3편 이상, 이름은 2~8자 한국어, 서로 겹치지 않게. 어디에도 안 맞는 글은 넣지 않는다.\n"
+        "조건: 하위 분류마다 글이 3편 이상, 이름은 띄어쓰기·가운뎃점을 살린 자연스러운 한국어(예: 화면·소리 설정, 사진 백업), 서로 겹치지 않게. 어디에도 안 맞는 글은 넣지 않는다.\n"
         f"쓰지 않는 단어: {', '.join(ban)}\n"
         "글 목록(번호: 제목):\n" + "\n".join(f"{i}: {t}" for i, t in rows) +
         '\n\n다른 말 없이 JSON만: {"subareas":[{"name":"이름","slug":"english-slug","focus":"다루는 장면","posts":[글번호들]}]}')
@@ -136,6 +136,18 @@ def split_one(wp, st, cats, chat, llm_cfg, ban, dry):
     return True
 
 
+def sync_names(wp, st, cats, dry):
+    """영역 이름(topic_frontier.json)과 WP 카테고리 이름을 맞춘다 — 이름을 고치면 다음 실행에 탭·분류명이 따라간다."""
+    by_slug = {c["slug"]: c for c in cats}
+    for a in st["areas"]:
+        c = by_slug.get(a["slug"])
+        if c and c["name"] != a["name"]:
+            print(f"[이름] {c['name']} → {a['name']}{' [DRY]' if dry else ''}")
+            if not dry:
+                wp.post(f"categories/{c['id']}", {"name": a["name"]})
+                c["name"] = a["name"]
+
+
 def sync_tabs(wp, st, cats, dry):
     """영역 탭을 메인 메뉴에 맞춘다. 만든 항목(auto-tab)만 관리."""
     r = requests.get(f"{wp.base}/wp-json/wp/v2/menu-locations", headers=wp.h, timeout=30)
@@ -167,18 +179,23 @@ def sync_tabs(wp, st, cats, dry):
         want.append((a, "area", a["parent"]))
     print(f"[탭] 원하는 탭 {len(want)}개 · 현재 자동 탭 {len(mine)}개 · 맨 위 {min(len(top), max_top)}개")
 
-    # 맨 위 순서: HOME 다음에 영역 탭, 그 뒤에 기존 항목(소개 등)
-    top_others = sorted([it for it in others if it.get("parent") == 0], key=lambda x: x.get("menu_order", 0))
-    order = {}
-    seq = 1
+    # 맨 위 순서(12/28 정정): 기존 항목 순서는 tabs.top_order(메뉴 항목 id 목록)로 고정한다.
+    # 첫 적용 때 API 순서로 다시 매기다 「도구 모음」이 HOME 앞으로 간 사고가 있었다.
+    fixed = [int(x) for x in (TABS.get("top_order") or [])]
+    top_others = [it for it in others if it.get("parent") == 0]
+    if fixed:
+        top_others.sort(key=lambda x: fixed.index(x["id"]) if x["id"] in fixed else len(fixed) + x.get("menu_order", 0))
+    else:
+        top_others.sort(key=lambda x: x.get("menu_order", 0))
+    order, top_slots, seq = {}, {}, 1
     for it in top_others[:1]:
         order[it["id"]] = seq; seq += 1
-    top_slots = {}
     for a, kind, _ in want:
         if kind == "top":
             top_slots[a["slug"]] = seq; seq += 1
     for it in top_others[1:]:
         order[it["id"]] = seq; seq += 1
+    reorder = bool(fixed) or bool(top_slots)
 
     made = {}
     def upsert(a, parent_item_id, menu_order):
@@ -208,8 +225,8 @@ def sync_tabs(wp, st, cats, dry):
             pid = made.get(ref)
             if pid and pid > 0:
                 upsert(a, pid, 200 + len(made))
-    if not dry:
-        for it in top_others:                       # 기존 맨 위 항목은 순서만 뒤로 민다(내용은 그대로)
+    if not dry and reorder:
+        for it in top_others:                       # 기존 맨 위 항목은 순서만 맞춘다(내용은 그대로)
             if order.get(it["id"]) and order[it["id"]] != it.get("menu_order"):
                 wp.post(f"menu-items/{it['id']}", {"menu_order": order[it["id"]]})
     keep = {by_slug[a["slug"]]["id"] for a, _, _ in want}
@@ -241,6 +258,7 @@ def main():
     if split_one(wp, st, cats, chat, cfg["llm"], ban, dry):
         cats = wp.get("categories", _fields="id,name,slug,parent,count")
     tf.refresh_counts(st, wp.base)
+    sync_names(wp, st, cats, dry)
     sync_tabs(wp, st, cats, dry)
     if not dry:
         tf.save(st)
