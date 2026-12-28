@@ -60,6 +60,13 @@ def main():
         m = TAIL.search(raw)
         body, tail = (raw[:m.start()], raw[m.start():]) if m else (raw, "")
         mode = it.get("mode")
+        if mode == "set_categories":
+            old_c, new_c = p.get("categories", []), [int(c) for c in it["categories"]]
+            print(f"[{pid}] 분류 {old_c} → {new_c}{'' if apply else ' [시험]'}")
+            if apply and old_c != new_c:
+                w = requests.post(f"{site}/wp-json/wp/v2/posts/{pid}", headers=H, json={"categories": new_c}, timeout=60)
+                print(f"[{pid}] 저장 {w.status_code}")
+            continue
         if mode == "replace_body":
             # keep the related-posts block (internal links) that sits before the tail
             rel = re.search(r"<h2[^>]*>(?:(?!</h2>).)*?함께 보면 좋은 글", body, re.S)
