@@ -28,7 +28,8 @@ TAIL = re.compile(r'<p class="(?:verified|freshness|author-box|ai-notice)')
 
 # stale "as of" filler: "2026년 10월 기준, ..." adds no fact and ages the post.
 # Sentences with prices/fees/percent keep their date (the date qualifies a number) and are only flagged.
-_STALE = re.compile(r"(?:(?<=[\s>(])|^)(20\d\d)년\s?(?:\d{1,2}월\s?)?(?:기준|현재)(?:으로|에도|도)?(?:,\s?|\s(?!확인|이며|입니다|의\s))")
+_STALE = re.compile(r"(?:(?<=[\s>(])|^)(20\d\d)년\s?(?:\d{1,2}월\s?)?(?:현재\s?기준|기준|현재)(?:으로|에도|도)?(?:,\s?|\s(?!확인|이며|입니다|의\s|작성))")
+_SELF_DATED = re.compile(r"이 글은 [^.]*20\d\d년[^.]*(?:기준|현재)[^.]*작성")
 _STALE_PAREN = re.compile(r"\s?\(20\d\d년\s?(?:\d{1,2}월\s?)?기준\)")
 _STALE_TAIL = re.compile(r",\s?20\d\d년\s?(?:\d{1,2}월\s?)?기준\)")
 _NUMERIC = re.compile(r"\d[\d,]*\s?(?:원|만\s?원|%|GB|기가)|요금|비용|가격|수수료")
@@ -38,6 +39,9 @@ def strip_stale_filler(body, pid):
     parts = re.split(r"(?<=[.!?])(\s+)", body)
     out = []
     for s in parts:
+        if _SELF_DATED.search(s) and "<" not in s:
+            print(f"  [{pid}] 문장 삭제: {s.strip()[:90]}")
+            continue
         if not (_STALE.search(s) or _STALE_PAREN.search(s) or _STALE_TAIL.search(s)):
             out.append(s)
             continue
@@ -48,7 +52,7 @@ def strip_stale_filler(body, pid):
         t = _STALE.sub("", _STALE_TAIL.sub(")", _STALE_PAREN.sub("", s)))
         print(f"  [{pid}] - {re.sub(r'<[^>]+>', '', s).strip()[:90]}\n  [{pid}] + {re.sub(r'<[^>]+>', '', t).strip()[:90]}")
         out.append(t)
-    return "".join(out)
+    return re.sub(r"(?<=[.!?]) {2,}", " ", "".join(out))
 
 
 def main():
