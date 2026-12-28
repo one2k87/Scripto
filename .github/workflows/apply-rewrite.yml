@@ -1,0 +1,42 @@
+name: 글 수정안 적용 (수동)
+# 2026-12-28: 승인된 수정안(data/rewrite/manifest_*.json)을 한 번에 적용. 기본은 시험(apply=false) — 바꾸지 않고 글자 수만 보여 준다.
+on:
+  workflow_dispatch:
+    inputs:
+      manifest:
+        description: "수정안 목록 파일"
+        default: "data/rewrite/manifest_1228.json"
+      apply:
+        description: "실제 적용(true) / 시험(false)"
+        default: "false"
+permissions:
+  contents: write
+concurrency:
+  group: scripto-apply-rewrite
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: config.json 생성 (시크릿에서)
+        env:
+          WP_ENABLED: "1"
+          WP_SITE: ${{ secrets.WP_SITE }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: python build_config.py
+      - name: 적용
+        run: python scripts/apply_rewrite.py "${{ github.event.inputs.manifest }}" ${{ github.event.inputs.apply == 'true' && '--apply' || '' }}
+      - name: 원본 백업 커밋
+        if: github.event.inputs.apply == 'true'
+        run: |
+          git config user.name "scripto-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data/rewrite/backup 2>/dev/null || true
+          git commit -m "글 수정안 적용 백업: $(date -u '+%Y-%m-%d %H:%M')" || exit 0
+          git pull --rebase -q && git push -q

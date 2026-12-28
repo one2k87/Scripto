@@ -1,0 +1,13 @@
+{"_설명": "2026-12-28 스크립토 작성 · 승인 전 초안. 적용: python scripts/apply_rewrite.py data/rewrite/manifest_1228.json --apply",
+ "items": [
+  {"id": 3442, "mode": "replace_body", "html": "data/rewrite/fix_3442_1228.html",
+   "title": "갤럭시 퀀텀 화면잠김 초기화, 패턴 잊었을 때 백업·계정부터 확인",
+   "_이유": "원격 잠금 해제(2023-12-04 종료)를 '데이터 손실 없음'으로 안내한 오류, 근거 없는 '2026년 8월 공식 안내 기준', 카톡 알림 도해 오삽입 정정",
+   "_근거": ["https://www.samsungsvc.co.kr/solution/37608", "https://www.samsungsvc.co.kr/solution/4577709", "https://www.samsungsvc.co.kr/solution/40217"]},
+  {"id": 2688, "mode": "insert_before", "html": "data/rewrite/add_2688_1228.html", "before": "함께 보면 좋은 글",
+   "_근거": ["https://www.samsungsvc.co.kr/solution/39691", "https://www.samsungsvc.co.kr/solution/1086672"]},
+  {"id": 3528, "mode": "insert_before", "html": "data/rewrite/add_3528_1228.html", "before": "검색으로 많이 찾는 질문",
+   "_근거": ["https://www.samsungsvc.co.kr/solution/34460", "https://www.samsungsvc.co.kr/solution/39458"]},
+  {"id": 3172, "mode": "insert_before", "html": "data/rewrite/add_3172_1228.html", "before": "자주 묻는 질문",
+   "_근거": ["https://www.samsungsvc.co.kr/solution/1123287", "https://www.samsungsvc.co.kr/solution/39531"]}
+ ]}
