@@ -1,0 +1,97 @@
+{
+ "_설명": "2026-12-28 초안 · 오래된 「YYYY년 M월 기준/현재」 군더더기 삭제(수치 문장은 날짜 유지). 시험 실행으로 바뀌는 문장을 먼저 확인할 것",
+ "items": [
+  {
+   "id": 3187,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 3174,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 3151,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 3134,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 3127,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 3116,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2965,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2739,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2725,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2714,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2706,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2688,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2673,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2671,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2663,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2646,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2640,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2638,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2620,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2612,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2602,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2596,
+   "mode": "strip_stale_filler"
+  },
+  {
+   "id": 2580,
+   "mode": "strip_stale_filler"
+  }
+ ]
+}

@@ -26,6 +26,31 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAIL = re.compile(r'<p class="(?:verified|freshness|author-box|ai-notice)')
 
 
+# stale "as of" filler: "2026년 10월 기준, ..." adds no fact and ages the post.
+# Sentences with prices/fees/percent keep their date (the date qualifies a number) and are only flagged.
+_STALE = re.compile(r"(?:(?<=[\s>(])|^)(20\d\d)년\s?(?:\d{1,2}월\s?)?(?:기준|현재)(?:으로|에도|도)?(?:,\s?|\s(?!확인|이며|입니다|의\s))")
+_STALE_PAREN = re.compile(r"\s?\(20\d\d년\s?(?:\d{1,2}월\s?)?기준\)")
+_STALE_TAIL = re.compile(r",\s?20\d\d년\s?(?:\d{1,2}월\s?)?기준\)")
+_NUMERIC = re.compile(r"\d[\d,]*\s?(?:원|만\s?원|%|GB|기가)|요금|비용|가격|수수료")
+
+
+def strip_stale_filler(body, pid):
+    parts = re.split(r"(?<=[.!?])(\s+)", body)
+    out = []
+    for s in parts:
+        if not (_STALE.search(s) or _STALE_PAREN.search(s) or _STALE_TAIL.search(s)):
+            out.append(s)
+            continue
+        if _NUMERIC.search(re.sub(r"<[^>]+>", "", s)):
+            print(f"  [{pid}] 유지(수치 문장): {re.sub(r'<[^>]+>', '', s)[:90]}")
+            out.append(s)
+            continue
+        t = _STALE.sub("", _STALE_TAIL.sub(")", _STALE_PAREN.sub("", s)))
+        print(f"  [{pid}] - {re.sub(r'<[^>]+>', '', s).strip()[:90]}\n  [{pid}] + {re.sub(r'<[^>]+>', '', t).strip()[:90]}")
+        out.append(t)
+    return "".join(out)
+
+
 def main():
     if len(sys.argv) < 2:
         print(__doc__)
@@ -79,6 +104,8 @@ def main():
                 print(f"[{pid}] 넣을 자리(제목 '{it.get('before')}') 없음 — 건너뜀")
                 continue
             new_body = body[:hm.start()] + add + body[hm.start():]
+        elif mode == "strip_stale_filler":
+            new_body = strip_stale_filler(body, pid)
         elif mode == "replace_text":
             new_body = body
             for a, b in it.get("pairs", []):
