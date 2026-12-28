@@ -17,6 +17,7 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import date
 
 import requests
@@ -35,17 +36,26 @@ def main():
     wp = cfg.get("wordpress") or {}
     site = (wp.get("site_url") or "").rstrip("/")
     tok = base64.b64encode(f"{wp.get('username','')}:{wp.get('app_password','')}".encode()).decode()
-    H = {"Authorization": f"Basic {tok}"}
+    H = {"Authorization": f"Basic {tok}", "User-Agent": "Mozilla/5.0 (ScriptoBot)"}
     bdir = os.path.join(BASE, "data", "rewrite", "backup")
     os.makedirs(bdir, exist_ok=True)
     done, urls = [], []
     for it in man.get("items", []):
         pid = int(it["id"])
-        r = requests.get(f"{site}/wp-json/wp/v2/posts/{pid}", headers=H, params={"context": "edit"}, timeout=30)
-        if r.status_code != 200:
-            print(f"[{pid}] 읽기 실패 {r.status_code}")
+        p = None
+        for k in range(3):
+            r = requests.get(f"{site}/wp-json/wp/v2/posts/{pid}", headers=H, params={"context": "edit"}, timeout=30)
+            try:
+                p = r.json() if r.status_code == 200 else None
+            except ValueError:
+                p = None
+            if p and "content" in p:
+                break
+            print(f"[{pid}] 읽기 재시도 {k + 1} ({r.status_code}, {r.headers.get('content-type', '')})")
+            time.sleep(5 + k * 5)
+        if not (p and "content" in p):
+            print(f"[{pid}] 읽기 실패 — 건너뜀")
             continue
-        p = r.json()
         raw = p["content"]["raw"]
         m = TAIL.search(raw)
         body, tail = (raw[:m.start()], raw[m.start():]) if m else (raw, "")
