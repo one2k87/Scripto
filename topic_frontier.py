@@ -118,7 +118,10 @@ def usable(st):
 
 def order_today(st):
     """오늘 영역 순서: 새 영역(trial) → 글 적은 영역. 같은 조건이면 날짜로 회전."""
-    us = usable(st)
+    # 하위 영역으로 나뉜 부모는 순서에서 뺀다(12/28 모의 실행: 분할 뒤 자기 글 0편이라 맨 앞에 섰다).
+    # 부모 주제는 하위 영역이 나눠 받는다 — 글 배치용 목록(usable)에는 그대로 남는다.
+    split_parents = {a.get("parent") for a in st.get("areas", []) if a.get("parent")}
+    us = [a for a in usable(st) if a["slug"] not in split_parents]
     if not us:
         return []
     doy = date.today().timetuple().tm_yday
