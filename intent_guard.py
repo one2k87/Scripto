@@ -9,6 +9,7 @@
 """
 import json
 import re
+import time
 import urllib.request
 
 _CACHE = {}
@@ -23,19 +24,26 @@ def live_titles(site="https://wontheland.com"):
     """공개 글 제목(+id). 실행당 1회만 가져온다. 실패하면 빈 목록(→ 기존 history 기반 검사만)."""
     if site in _CACHE:
         return _CACHE[site]
+    # 2026-12-28: 호스팅 봇 확인 화면이 가끔 JSON 대신 나와(클라우드 실측) 한 번 실패하면 검사 전체가 조용히 축소됐다 → 재시도
+    ua = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 ScriptoBot"}
     out = []
-    try:
-        for page in range(1, 6):
-            u = f"{site}/wp-json/wp/v2/posts?per_page=100&page={page}&_fields=id,title"
-            req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
-            rows = json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8"))
-            if not rows:
-                break
-            out += [(r["id"], re.sub(r"<[^>]+>", "", r["title"]["rendered"])) for r in rows]
-            if len(rows) < 100:
-                break
-    except Exception as e:
-        print(f"  · 공개 글 제목 조회 실패(의도 검사 축소): {str(e)[:80]}")
+    for attempt in range(3):
+        out = []
+        try:
+            for page in range(1, 6):
+                u = f"{site}/wp-json/wp/v2/posts?per_page=100&page={page}&_fields=id,title"
+                rows = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=ua), timeout=30).read().decode("utf-8"))
+                if not rows:
+                    break
+                out += [(r["id"], re.sub(r"<[^>]+>", "", r["title"]["rendered"])) for r in rows]
+                if len(rows) < 100:
+                    break
+            break
+        except Exception as e:
+            print(f"  · 공개 글 제목 조회 실패 {attempt + 1}/3: {str(e)[:80]}")
+            time.sleep(8 * (attempt + 1))
+    if not out:
+        print("  · 공개 글 제목을 못 가져옴 — 의도 검사가 history 기준으로만 동작")
     _CACHE[site] = out
     return out
 
