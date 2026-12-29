@@ -53,7 +53,7 @@
       "status": "active",
       "born": "2026-12-27",
       "source": "site_categories",
-      "empty_runs": 0,
+      "empty_runs": 1,
       "posts": 3
     },
     {
@@ -99,11 +99,50 @@
       "source": "split",
       "empty_runs": 0,
       "posts": 7
+    },
+    {
+      "name": "지도·길찾기·택시 호출",
+      "slug": "senior-map-navigation-taxi",
+      "focus": "카카오맵 도보 길안내 큰 글씨 설정, 버스 도착 시간 실시간 조회, 카카오택시 직접 부르기, 자녀가 부모님 위치로 택시 불러드리기",
+      "seeds": [
+        "카카오택시 부르는법",
+        "네이버 지도 길찾기",
+        "버스 도착 시간 조회",
+        "자녀가 대신 택시 부르기",
+        "스마트폰 도보 내비게이션"
+      ],
+      "parent": null,
+      "status": "trial",
+      "born": "2026-12-29",
+      "source": "frontier",
+      "empty_runs": 0,
+      "demand": 3
+    },
+    {
+      "name": "스마트TV·OTT 연결",
+      "slug": "senior-smart-tv-ott",
+      "focus": "스마트폰 화면 TV로 크게 보기(미러링), 유튜브 TV 연동, 넷플릭스 자막 글자 크기 키우기, TV 외부입력 리모컨 전환",
+      "seeds": [
+        "스마트폰 TV 연결",
+        "갤럭시 스마트뷰 미러링",
+        "넷플릭스 자막 크기",
+        "유튜브 TV 연결법",
+        "스마트TV 외부입력 변경"
+      ],
+      "parent": null,
+      "status": "trial",
+      "born": "2026-12-29",
+      "source": "frontier",
+      "empty_runs": 0,
+      "demand": 3
     }
   ],
   "log": [
     "2026-12-27 통신비·요금제: 금지어 영역 → policy(주제 프롬프트에서 제외)",
     "2026-12-27 사기 예방: 금지어 영역 → policy(주제 프롬프트에서 제외)",
-    "2026-12-27 스마트폰 기초 분할 → 화면소리설정, 오류먹통해결, 사진데이터관리, 앱계정활용"
-  ]
+    "2026-12-27 스마트폰 기초 분할 → 화면소리설정, 오류먹통해결, 사진데이터관리, 앱계정활용",
+    "2026-12-29 새 영역 지도·길찾기·택시 호출(senior-map-navigation-taxi) 추가 — 수요 3/5",
+    "2026-12-29 새 영역 스마트TV·OTT 연결(senior-smart-tv-ott) 추가 — 수요 3/5"
+  ],
+  "last_expand": "2026-12-29"
 }
