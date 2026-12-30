@@ -126,6 +126,25 @@ def collect_lane(cfg, cat, lane, n_slots, exclude):
             print(f"  · 기종+증상 자동완성 후보 {len(_lt)}개" + (f" (예: {_lt[0]})" if _lt else ""))
         except Exception as e:
             print(f"  · 자동완성 건너뜀: {e}")
+    # 2026-12-29 실측: 이미 글이 있는 씨앗(지메일 비밀번호 찾기 등)이 매번 후보를 독차지해 같은 의도로 전부 막혔다
+    # → 공개 글과 가까운 씨앗은 미리 빼고, 영역을 바꾼 재시도에서는 씨앗 없이 새 영역만 보게 한다.
+    if _lt:
+        try:
+            import intent_guard
+            _titles = [t for _, t in intent_guard.live_titles(
+                ((cfg.get("wordpress") or {}).get("site_url") or "https://wontheland.com").rstrip("/"))]
+            _before = len(_lt)
+            def _covered(q):
+                gq = intent_guard._grams(q)
+                return bool(gq) and any(len(gq & intent_guard._grams(t)) / len(gq) >= 0.6 for t in _titles)
+            _lt = [q for q in _lt if not _covered(q)]
+            if len(_lt) < _before:
+                print(f"  · 이미 글이 있는 씨앗 {_before - len(_lt)}개 제외(남은 씨앗 {len(_lt)}개)")
+        except Exception as e:
+            print(f"  · 씨앗 중복 정리 건너뜀: {e}")
+    if cat.get("_area_focus"):
+        _lt = []
+        print("  · 영역 재시도: 검색어 씨앗 없이 새 영역 중심으로 후보 생성")
     raw = chat(topics.build_topic_prompt(cat["name"], cat["desc"], lane, pool, exclude=exclude,
                                          winners=cfg.get("_insight_hints"),
                                          intent=cfg.get("_today_intent"), longtail=_lt),
@@ -622,6 +641,7 @@ def _run_category(cfg, cat, hist, auto_publish, img_budget=None):
                     _subs_today = _retry_subs
                     cat = _inject_areas(_base_cat, _subs_today, _orig_desc)
                     cat["subtopics"] = _tf.as_subtopics(_tf.usable(_frontier))
+                    cat["_area_focus"] = True
                     print(f"  · 영역을 바꿔 재시도 (선두: {_subs_today[0]['name']})")
                     got = collect_lane(cfg, cat, lane, need[lane], exclude)
             except Exception as e:
