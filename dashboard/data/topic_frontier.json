@@ -115,7 +115,7 @@
       "status": "trial",
       "born": "2026-12-29",
       "source": "frontier",
-      "empty_runs": 0,
+      "empty_runs": 1,
       "demand": 3
     },
     {
@@ -144,5 +144,5 @@
     "2026-12-29 새 영역 지도·길찾기·택시 호출(senior-map-navigation-taxi) 추가 — 수요 3/5",
     "2026-12-29 새 영역 스마트TV·OTT 연결(senior-smart-tv-ott) 추가 — 수요 3/5"
   ],
-  "last_expand": "2026-12-29"
+  "last_expand": "2027-01-01"
 }
