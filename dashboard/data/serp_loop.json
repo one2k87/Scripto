@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T11:21",
+ "updated_at": "2027-01-01T13:03",
  "window": [
   "2026-12-03",
   "2026-12-30"
@@ -422,7 +422,7 @@
   {
    "id": 2688,
    "url": "https://wontheland.com/senior-smartphone-touch-troubleshoot",
-   "title": "휴대폰 터치 먹통일 때, 갑자기 안 되는 터치 먼저 확인할 것과 해결 순서",
+   "title": "스마트폰 터치 먹통일 때 강제 재부팅부터 점검하는 3단계 해결법",
    "impr": 34,
    "clicks": 0,
    "ctr": 0.0,
@@ -593,13 +593,13 @@
    "id": 3823,
    "url": "https://wontheland.com/iphone13-screen-freeze-force-restart",
    "title": "아이폰 13·15 화면 멈춤 강제 재부팅, 버튼 3개 누르는 순서",
-   "age": 25
+   "age": 26
   },
   {
    "id": 3818,
    "url": "https://wontheland.com/iphone-sound-suddenly-changes-attention-aware",
    "title": "아이폰 소리 갑자기 커짐, 3분 만에 해결하는 주시 인지 차단법",
-   "age": 26
+   "age": 27
   },
   {
    "id": 3813,
@@ -629,7 +629,7 @@
    "id": 3470,
    "url": "https://wontheland.com/iphone-13-wifi-fix",
    "title": "아이폰 13 와이파이 연결 안됨, 순서대로 확인할 해결 방법 3가지",
-   "age": 55
+   "age": 56
   },
   {
    "id": 3458,
@@ -641,13 +641,13 @@
    "id": 3456,
    "url": "https://wontheland.com/iphone-15-data-error-senior-guide",
    "title": "아이폰 15 데이터 안됨 증상, 무작정 통신사 전화부터 하면 안 되는 이유",
-   "age": 56
+   "age": 57
   },
   {
    "id": 3430,
    "url": "https://wontheland.com/galaxy-folder-phone-kakaotalk-install",
    "title": "갤럭시 폴더폰 카톡 설치 방법, 설치와 연동 실전 순서",
-   "age": 58
+   "age": 59
   },
   {
    "id": 3243,
@@ -677,7 +677,7 @@
    "id": 2739,
    "url": "https://wontheland.com/senior-smartphone-joint-certificate-2026-11",
    "title": "공동인증서 스마트폰 발급 방법, 더 간편해진 순서",
-   "age": 83
+   "age": 84
   },
   {
    "id": 2706,
@@ -695,7 +695,7 @@
    "id": 2673,
    "url": "https://wontheland.com/senior-hospital-kiosk-registration",
    "title": "병원 키오스크 접수, 혼자서도 어렵지 않은 순서",
-   "age": 92
+   "age": 93
   },
   {
    "id": 2646,
@@ -707,7 +707,7 @@
    "id": 2640,
    "url": "https://wontheland.com/smartphone-photo-google-photos-backup-senior",
    "title": "구글 포토 자동 백업 방법, 스마트폰 사진 저장하는 순서",
-   "age": 96
+   "age": 97
   },
   {
    "id": 2620,
@@ -725,7 +725,7 @@
    "id": 2596,
    "url": "https://wontheland.com/senior-train-ticket-app-reservation",
    "title": "기차표 예매 앱, 도움 없이 혼자 예매하는 방법",
-   "age": 102
+   "age": 103
   }
  ],
  "gaps": [
@@ -735,31 +735,8 @@
   "갤럭시 통화 음량 조절",
   "아이폰 비밀번호 초기화"
  ],
- "acted": [
-  {
-   "post_id": 2688,
-   "url": "https://wontheland.com/senior-smartphone-touch-troubleshoot",
-   "type": "title",
-   "at": "2027-01-01T11:21",
-   "before": {
-    "impr": 34,
-    "clicks": 0,
-    "ctr": 0.0,
-    "pos": 10.1
-   },
-   "queries": [
-    [
-     "스마트폰 터치 먹통",
-     1
-    ]
-   ],
-   "old_title": "휴대폰 터치 먹통일 때, 갑자기 안 되는 터치 먼저 확인할 것과 해결 순서",
-   "new_title": "스마트폰 터치 먹통일 때 강제 재부팅부터 점검하는 3단계 해결법",
-   "old_meta": "",
-   "new_meta": "스마트폰 터치 먹통 시 기종별 강제 재부팅을 먼저 시도해야 하며, 이후 화면 이물질 제거와 안전모드 부팅을 통한 앱 충돌 확인까지 이어지는 3단계 자가 점검 및 해결 방법을 구체적으로 안내합니다."
-  }
- ],
- "evaluated": 4,
+ "acted": [],
+ "evaluated": 0,
  "experiments": {
   "total": 16,
   "improved": 0,
